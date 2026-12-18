@@ -1,7 +1,6 @@
 ---
 title: Peptides Explained: What They Are and What the Evidence Says
 date: 2026-11-29
-status: draft
 cornerstone: yes
 category: Peptides
 description: Peptides are everywhere online. Here is what they are, which ones have real human data, which are early research, and how to think about safety.
@@ -37,7 +36,7 @@ You will hear that peptides are safe because the body already makes them. That l
 
 First, the dose and the route are not natural. An injection delivers far more than your body would make on its own.
 
-Second, quality varies. The FDA keeps a list of substances that may pose safety risks when compounded. As of 2026, that list includes BPC-157, MOTS-c, and injectable GHK-Cu [6]. The concerns include immune reactions, impurities, and limited human safety data [6].
+Second, quality and oversight matter. The FDA keeps a list of substances that may pose safety risks when compounded. As of 2026, that list includes BPC-157, MOTS-c, and injectable GHK-Cu [6]. The concerns it names are immune reactions, impurities, and limited human safety data [6]. That is why the source and the supervision matter. A physician should review your history and labs first, the medicine should come from a licensed US pharmacy, and you should be followed for side effects. Product sold online as a "research chemical" has none of those checks.
 
 Third, products sold online as "not for human use" are a real problem. There is no way to know what is in the vial. I tell patients to avoid them, full stop.
 

@@ -1,7 +1,6 @@
 ---
 title: BPC-157: Big Claims, Early Evidence, and What We Really Know
 date: 2026-12-19
-status: draft
 cornerstone: no
 category: Peptides
 description: BPC-157 is popular for injury recovery. Here is what animal studies show, how little human data exist, and how to think about safety before you try it.
@@ -37,7 +36,7 @@ The bladder pain pilot is a good example. Twelve women with a painful bladder co
 
 The early human reports did not show serious harm [3]. That is reassuring but limited. Thirty people is not enough to see rare side effects. We have no long-term human safety data at all [1, 2].
 
-The FDA has also flagged BPC-157 on its list of substances that may pose safety risks when compounded [5]. Its concerns include immune reactions, impurities, and limited safety data for the routes people use [5].
+The FDA has also placed BPC-157 on its list of substances that may pose safety risks when compounded [5]. The concerns it names are immune reactions, impurities, and limited safety data for the routes people use [5]. That is why the source and the supervision matter. A physician should review your history and labs first, the medicine should come from a licensed US pharmacy, and you should be followed for side effects. Product sold online as a "research chemical" has none of those checks.
 
 There is one more theoretical concern. BPC-157 appears to boost new blood vessel growth. That helps healing. It could, in theory, also help an existing tumor grow its blood supply. That has not been shown in people. But it is a reason to be careful in anyone with active cancer or a strong cancer history.
 

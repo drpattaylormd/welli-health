@@ -1,7 +1,6 @@
 ---
 title: Clients Asking About Peptides? What Coaches Should Know First
 date: 2027-01-15
-status: draft
 cornerstone: no
 category: For Coaches
 description: Clients are asking coaches about BPC-157 and other peptides. Here is what the evidence shows, where the risks are, and how to answer without overstepping.
@@ -29,7 +28,7 @@ That does not mean peptides never help. Some people report real benefit, and a f
 
 **Unknown products.** Vials labeled "not for human use" may contain the wrong compound, the wrong amount, or contaminants. There is no way to know.
 
-**Safety gaps.** The FDA lists several popular peptides, including BPC-157, CJC-1295, ipamorelin, and MOTS-c, as substances that may pose safety risks when compounded [3]. Concerns include immune reactions, impurities, and limited human safety data [3].
+**Safety and oversight.** The FDA lists several popular peptides, including BPC-157, CJC-1295, ipamorelin, and MOTS-c, as substances that may pose safety risks when compounded [3]. The concerns it names are immune reactions, impurities, and limited human safety data [3]. That is why the best answer for a client is a physician visit, not a website. A physician can review their history and labs, prescribe through a licensed US pharmacy if it fits, and watch for side effects. "Research chemical" products skip every one of those checks.
 
 **Sport rules.** BPC-157 is banned under anti-doping rules [1]. Many other peptides are too. If your client competes in a tested sport, a peptide could end their season.
 
