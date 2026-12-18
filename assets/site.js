@@ -44,7 +44,7 @@
     document.querySelectorAll('a[href^="' + consult + '"]').forEach(function (a) {
       var h = a.getAttribute('href');
       if (h.indexOf('metadata[ref]=') > -1) return;
-      a.setAttribute('href', h + (h.indexOf('?') > -1 ? '&' : '?') + 'metadata[ref]=' + ref);
+      a.setAttribute('href', h + (h.indexOf('?') > -1 ? '&' : '?') + 'metadata[ref]=' + ref + '&referred-by=' + ref);
     });
   }
 
