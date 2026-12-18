@@ -14,7 +14,7 @@ const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const DIST = path.join(ROOT, "docs");
 const SITE_URL = "https://welli.health"; // used for canonical links only
 // The one booking link for the whole site (product pages, treatments index, /consult/, header, home).
-const CONSULT_URL = "https://cal.com/drpattaylor/consult";
+const CONSULT_URL = "https://cal.com/drpattaylor/welli-consult";
 // Kit form "Welli Health coach partners". Set to "PENDING" to show the form with "Applications open soon".
 const KIT_PARTNER_FORM_ID = "10354254";
 // Unlisted journal previews (drafts, future and TBD dates) live at journal/preview/<PREVIEW_TOKEN>/.
