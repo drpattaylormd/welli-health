@@ -1,5 +1,5 @@
 ---
-title: Sleep and Metabolism: How Short Nights Raise Blood Sugar and Hunger
+title: How Short Nights Raise Blood Sugar and Hunger
 date: 2026-12-31
 cornerstone: no
 category: Metabolic Health

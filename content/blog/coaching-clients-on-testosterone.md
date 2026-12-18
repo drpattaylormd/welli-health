@@ -1,5 +1,5 @@
 ---
-title: Coaching a Client on Testosterone: What Trainers Need to Know
+title: Coaching a Client on Testosterone: What to Know
 date: 2027-01-04
 cornerstone: no
 category: For Coaches

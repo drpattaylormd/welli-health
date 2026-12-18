@@ -1,5 +1,5 @@
 ---
-title: Training Clients Through Menopause: A Physician's Guide for Coaches
+title: Training Clients Through Menopause: A Coach Guide
 date: 2027-01-08
 cornerstone: no
 category: For Coaches

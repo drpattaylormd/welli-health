@@ -1,5 +1,5 @@
 ---
-title: Low Testosterone in Men: The Real Signs, the Right Labs, the Risks
+title: Low Testosterone in Men: Signs, Labs, and Risks
 date: 2026-12-24
 cornerstone: no
 category: Hormone Health

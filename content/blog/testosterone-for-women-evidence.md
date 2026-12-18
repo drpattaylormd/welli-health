@@ -1,5 +1,5 @@
 ---
-title: Testosterone for Women: What the Evidence Shows and What It Doesn't
+title: Testosterone for Women: What the Evidence Shows
 date: 2027-01-10
 cornerstone: no
 category: Hormone Health

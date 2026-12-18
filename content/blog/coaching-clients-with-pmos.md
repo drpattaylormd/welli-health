@@ -1,5 +1,5 @@
 ---
-title: Coaching Clients With PMOS: Training, Food, and Mindset That Fit
+title: Coaching Clients With PMOS: Training, Food, Mindset
 date: 2027-01-11
 cornerstone: no
 category: For Coaches

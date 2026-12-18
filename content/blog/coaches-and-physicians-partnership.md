@@ -1,5 +1,5 @@
 ---
-title: Coaches and Physicians: Why Your Clients Need Both on the Same Team
+title: Coaches and Physicians: Why Clients Need Both
 date: 2026-10-06
 cornerstone: yes
 category: For Coaches

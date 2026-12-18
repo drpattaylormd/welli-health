@@ -1,5 +1,5 @@
 ---
-title: Lp(a): The Genetic Heart Risk Test Most Adults Have Never Had
+title: Lp(a): The Genetic Heart Risk Test Most People Skip
 date: 2027-01-02
 cornerstone: no
 category: Labs and Testing

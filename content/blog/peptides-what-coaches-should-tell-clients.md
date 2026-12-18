@@ -1,5 +1,5 @@
 ---
-title: Clients Asking About Peptides? What Coaches Should Know First
+title: Clients Asking About Peptides? What Coaches Should Know
 date: 2027-01-15
 cornerstone: no
 category: For Coaches

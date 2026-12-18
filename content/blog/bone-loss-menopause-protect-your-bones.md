@@ -1,5 +1,5 @@
 ---
-title: Bone Loss Starts Before Your Last Period. Here Is How to Fight It.
+title: Bone Loss Starts Before Your Last Period. Here Is the Fix.
 date: 2026-09-27
 cornerstone: yes
 category: Longevity

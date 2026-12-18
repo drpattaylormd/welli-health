@@ -1,5 +1,5 @@
 ---
-title: What Is Metabolic Health? The Numbers That Actually Define It
+title: What Is Metabolic Health? The Numbers That Define It
 date: 2026-12-17
 cornerstone: yes
 category: Metabolic Health

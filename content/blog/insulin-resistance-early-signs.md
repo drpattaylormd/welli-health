@@ -1,5 +1,5 @@
 ---
-title: Insulin Resistance: The Early Warning Your Blood Sugar Test Misses
+title: Insulin Resistance: The Warning Your Glucose Test Misses
 date: 2026-12-23
 cornerstone: no
 category: Metabolic Health

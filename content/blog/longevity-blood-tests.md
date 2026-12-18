@@ -1,5 +1,5 @@
 ---
-title: The Blood Tests I Order for Longevity, and What Each One Tells Me
+title: The Blood Tests I Order for Longevity, and Why
 date: 2026-11-11
 cornerstone: yes
 category: Labs and Testing

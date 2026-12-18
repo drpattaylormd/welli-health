@@ -1,5 +1,5 @@
 ---
-title: Muscle Is a Longevity Organ: Why Strength Matters More Every Year
+title: Muscle Is a Longevity Organ: Why Strength Matters
 date: 2026-11-20
 cornerstone: yes
 category: Strength and Body Composition

@@ -1,5 +1,5 @@
 ---
-title: How Hormones Shape Your Client's Recovery: A Guide for Coaches
+title: How Hormones Shape Recovery: A Guide for Coaches
 date: 2027-01-13
 cornerstone: no
 category: For Coaches

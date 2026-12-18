@@ -1,5 +1,5 @@
 ---
-title: VO2 Max and Zone 2: What Actually Builds Fitness for a Longer Life
+title: VO2 Max and Zone 2: What Builds Fitness for Life
 date: 2027-01-05
 cornerstone: no
 category: Longevity

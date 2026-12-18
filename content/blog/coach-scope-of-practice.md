@@ -1,5 +1,5 @@
 ---
-title: Scope of Practice for Coaches: What You Can and Cannot Advise
+title: Scope of Practice: What Coaches Can and Cannot Advise
 date: 2026-12-20
 cornerstone: no
 category: For Coaches
