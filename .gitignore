@@ -1,4 +1,6 @@
 # Internal working notes and clinical review items stay local (the repo is public for GitHub Pages)
-content/
+content/*
+# Journal posts must be in the repo so the daily GitHub Action can publish them
+!content/blog/
 .DS_Store
 node_modules/

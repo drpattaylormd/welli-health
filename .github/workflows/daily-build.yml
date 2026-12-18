@@ -1,0 +1,34 @@
+# Daily publish: rebuilds docs/ at 6 am Mountain Standard Time so journal posts dated today go live.
+name: Daily build
+on:
+  schedule:
+    - cron: "0 13 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: daily-build
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install dependencies
+        run: if [ -f package-lock.json ]; then npm ci; elif [ -f package.json ]; then npm install; fi
+      - name: Build
+        run: TZ=America/Denver node build.mjs
+      - name: Commit and push if docs/ changed
+        run: |
+          git add -A docs
+          if git diff --cached --quiet -- docs; then
+            echo "No changes to docs/"
+            exit 0
+          fi
+          git config user.name "Welli Bot"
+          git config user.email "welli-bot@users.noreply.github.com"
+          git commit -m "Daily publish"
+          git push

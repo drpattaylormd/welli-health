@@ -1,0 +1,48 @@
+<section class="jr-hero">
+  <div class="wrap">
+    <p class="eyebrow">{{eyebrow}}</p>
+    <h1>{{heading}}</h1>
+    <p class="jr-lead">{{lead}}</p>
+  </div>
+</section>
+{{featured}}
+<section class="jr-list" aria-label="All articles">
+  <div class="wrap">
+{{chips}}
+    <div class="jr-grid" id="jr-grid">
+{{cards}}
+    </div>
+    <p class="jr-empty" id="jr-empty"{{emptyHidden}}>{{emptyText}}</p>
+  </div>
+</section>
+<section class="cta-band on-dark">
+  <div class="wrap">
+    <p class="eyebrow">Physician-led care</p>
+    <h2>Want a plan built around your own labs?</h2>
+    <p>Book a consult with a licensed clinician. A consult may or may not lead to a prescription.</p>
+    <div class="cta-row"><a class="btn btn-sky" href="{{consultUrl}}" target="_blank" rel="noopener">Book a consult</a></div>
+  </div>
+</section>
+<script>
+/* Category chips: filter the grid. "All" also shows the featured block. */
+(function () {
+  var chips = document.querySelectorAll('.jr-chip'); if (!chips.length) return;
+  var cards = document.querySelectorAll('#jr-grid .jr-card'), feat = document.querySelector('.jr-featured'), empty = document.getElementById('jr-empty');
+  function set(cat) {
+    var shown = 0;
+    chips.forEach(function (c) { c.setAttribute('aria-pressed', String(c.getAttribute('data-cat') === cat)); });
+    cards.forEach(function (el) {
+      var on = cat === 'all' ? !el.classList.contains('is-featured') : el.getAttribute('data-cat') === cat;
+      el.hidden = !on; if (on) shown++;
+    });
+    if (feat) feat.hidden = cat !== 'all';
+    if (empty) empty.hidden = shown > 0 || (cat === 'all' && feat);
+  }
+  chips.forEach(function (c) { c.addEventListener('click', function () {
+    var cat = c.getAttribute('data-cat'); set(cat);
+    history.replaceState(null, '', cat === 'all' ? location.pathname : '?cat=' + cat);
+  }); });
+  var q = new URLSearchParams(location.search).get('cat');
+  set(q && document.querySelector('.jr-chip[data-cat="' + q + '"]') ? q : 'all');
+})();
+</script>

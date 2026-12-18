@@ -5,16 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{title}}</title>
 <meta name="description" content="{{description}}">
-<meta name="robots" content="noindex, nofollow">
+<meta name="robots" content="{{robots}}">
+{{head}}
 <link rel="canonical" href="{{canonical}}">
 <meta property="og:title" content="{{title}}">
 <meta property="og:description" content="{{description}}">
-<meta property="og:type" content="website">
+<meta property="og:type" content="{{ogType}}">
+<meta property="og:url" content="{{canonical}}">
+<meta property="og:image" content="{{ogImage}}">
+<meta property="og:site_name" content="Welli Health">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#F7F2E8">
 <link rel="icon" href="{{root}}assets/brand/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@1,8..60,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@1,8..60,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{root}}assets/site.css">
 <link rel="stylesheet" href="{{root}}assets/welli.css">
 </head>
@@ -23,9 +28,14 @@
   <div class="wrap">
     <a class="brand" href="{{root}}" aria-label="Welli Health home">{{logo}}<span class="brand-sub">Health</span></a>
     <nav class="nav" aria-label="Main">
-      <a href="{{root}}#drivers">Longevity</a>
-      <a class="nav-treat" href="{{root}}treatments/"{{navTreatCurrent}}>Treatments</a>
-      <a class="btn btn-sky btn-sm" href="{{root}}#waitlist">Join the waitlist</a>
+      <div class="nav-links" id="nav-links">
+        <a href="{{root}}#partner">For coaches</a>
+        <a href="{{root}}treatments/"{{navTreatCurrent}}>Treatments</a>
+        <a href="{{root}}treatments/blood-testing/">Blood testing</a>
+        <a href="{{root}}journal/"{{navJournalCurrent}}>Journal</a>
+      </div>
+      <a class="btn btn-sky btn-sm nav-cta" href="{{consultUrl}}" target="_blank" rel="noopener">Book a consult</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu"><span></span><span></span></button>
     </nav>
   </div>
 </header>
@@ -37,7 +47,7 @@
     <div class="footer-grid">
       <div>
         <a class="brand footer-brand" href="{{root}}" aria-label="Welli Health home">{{logo}}<span class="brand-sub">Health</span></a>
-        <p>Physician-led longevity care by telehealth, with medical direction by Dr. Pat Taylor, MD.</p>
+        <p>Physician-led optimization for the clients of coaches and personal trainers, by telehealth, with medical direction by Dr. Pat Taylor, MD.</p>
       </div>
       <div>
         <h4>Treatments</h4>
@@ -48,9 +58,11 @@
       <div>
         <h4>Welli Health</h4>
         <ul>
-          <li><a href="{{root}}#drivers">The four drivers</a></li>
+          <li><a href="{{root}}#partner">Become a coach partner</a></li>
+          <li><a href="{{root}}consult/">Book a consult</a></li>
           <li><a href="{{root}}treatments/">All treatments</a></li>
-          <li><a href="{{root}}#waitlist">Join the waitlist</a></li>
+          <li><a href="{{root}}journal/">The Welli Health Journal</a></li>
+          <li><a href="{{root}}#drivers">The four drivers of aging</a></li>
         </ul>
       </div>
     </div>
@@ -62,6 +74,6 @@
     </div>
   </div>
 </footer>
-<script src="{{root}}assets/waitlist.js" defer></script>
+<script src="{{root}}assets/site.js" defer></script>
 </body>
 </html>

@@ -1,6 +1,6 @@
-<!-- Welli Health landing page (Pat, 2026-12-17). Longevity first: brain, muscle and bone, chronic
-     disease; then the four drivers Pat names: insulin resistance, inflammation, hormone dysfunction,
-     cellular dysfunction. This site never names the parent club brand. -->
+<!-- Welli Health home (Pat, 2026-12-18). Built for coaches and personal trainers: they refer clients,
+     the client books a physician consult. Coaches never diagnose, prescribe, or give medical advice.
+     This site never names the parent club brand. -->
 <section class="wh-hero on-dark" aria-labelledby="wh-hero-h">
   <div class="wh-hero-media" aria-hidden="true">
     <video class="wh-clip is-on" src="{{root}}assets/video/hero-1.mp4" poster="{{root}}assets/video/hero-poster.jpg" muted playsinline autoplay preload="auto"></video>
@@ -8,11 +8,13 @@
     <video class="wh-clip" src="{{root}}assets/video/hero-3.mp4" muted playsinline preload="none"></video>
   </div>
   <div class="wrap wh-hero-copy">
-    <p class="eyebrow">Physician-led longevity care</p>
-    <h1 id="wh-hero-h">Stay sharp, strong, and well for the years ahead.</h1>
-    <p class="wh-sub">Welli Health looks at the root causes of aging, so you can protect your brain, your body, and your long-term health.</p>
-    <form class="waitlist" data-kit-form="10350925"><input type="email" name="email" placeholder="Your email" aria-label="Email address" required><button class="btn btn-cream" type="submit">Join the waitlist</button></form>
-    <p class="wh-fine"><a class="textlink" href="{{root}}treatments/">Explore treatments</a> &middot; Opening soon</p>
+    <p class="eyebrow">For coaches and personal trainers</p>
+    <h1 id="wh-hero-h">You coach the work. <span class="lite">We bring the medicine.</span></h1>
+    <p class="wh-sub">Welli Health is built to help coaches and personal trainers bring personalized, physician-led optimization to their clients.</p>
+    <div class="cta-row">
+      <a class="btn btn-cream" href="#partner">Become a coach partner</a>
+      <a class="btn btn-ghost-dark" href="{{consultUrl}}" target="_blank" rel="noopener">Book a consult</a>
+    </div>
   </div>
 </section>
 
@@ -21,34 +23,94 @@
     <ul>
       <li>Medical direction by Dr. Pat Taylor, MD</li>
       <li>Licensed clinicians</li>
-      <li>At-home blood testing</li>
       <li>Licensed US pharmacies</li>
-      <li>Care by telehealth</li>
+      <li>At-home blood testing</li>
     </ul>
   </div>
 </section>
 
-<section class="section wh-pillars" aria-labelledby="pillars-h">
+<section class="section wh-intro" aria-labelledby="intro-h">
+  <div class="wrap wh-intro-grid">
+    <div>
+      <p class="eyebrow">Why Welli Health</p>
+      <h2 id="intro-h">Your clients trust you. Some of what they need comes from a doctor.</h2>
+    </div>
+    <div class="wh-intro-copy">
+      <p>You see your clients every week. You know when they sleep badly, stall, or lose steam. What you cannot do is order labs, find a medical cause, or prescribe.</p>
+      <p>Welli Health fills that gap. Your client meets a licensed clinician, gets real lab data, and leaves with a plan. You keep coaching them, now with better information.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section wh-how" id="how" aria-labelledby="how-h">
   <div class="wrap">
-    <p class="eyebrow">Longevity, made practical</p>
-    <h2 id="pillars-h">Three things we protect</h2>
-    <p class="lead">Living longer only matters if you feel good doing it. Our care focuses on the three areas that shape how well you age.</p>
-    <div class="wh-pillar-grid">
-      <article class="wh-pillar">
-        <img src="{{root}}assets/photos/w/focus-woman.jpg" alt="Woman focused at a desk near a window" loading="lazy" width="1400" height="933">
-        <div><p class="wh-kicker">01</p><h3>Cognitive performance</h3>
-        <p>Brain fog, poor focus, and trouble finding words are not just "getting older." Blood sugar, inflammation, hormones, and cell energy all shape how your brain works. Caring for them may help you stay clear and focused for years to come.</p></div>
-      </article>
-      <article class="wh-pillar">
-        <img src="{{root}}assets/photos/w/strength-woman.jpg" alt="Woman lifting a kettlebell in a bright gym" loading="lazy" width="1400" height="933">
-        <div><p class="wh-kicker">02</p><h3>Musculoskeletal performance</h3>
-        <p>Muscle is one of the best signs of how well you will age. More muscle is linked to lower risk of heart disease, diabetes, weak bones, and memory loss. We look at what may be wearing down your muscles, bones, and joints, so you can keep moving with ease.</p></div>
-      </article>
-      <article class="wh-pillar">
-        <img src="{{root}}assets/photos/w/meal-group.jpg" alt="Friends sharing a healthy dinner outdoors" loading="lazy" width="1400" height="933">
-        <div><p class="wh-kicker">03</p><h3>Preventing chronic disease</h3>
-        <p>Heart disease and type 2 diabetes often start years before a diagnosis. Early clues can show up in labs like fasting insulin, A1c, cholesterol, and markers of inflammation. Finding them early gives you more time to act.</p></div>
-      </article>
+    <p class="eyebrow">How it works for coaches</p>
+    <h2 id="how-h">Four steps. You stay the coach.</h2>
+    <div class="wh-how-grid">
+      <figure class="wh-tile wh-tile-tall">
+        <img src="{{root}}assets/photos/coach-1.jpg" alt="Personal trainer coaching a woman on barbell technique in a bright gym" loading="lazy" width="1600" height="1067">
+        <figcaption><span class="wh-tile-eyebrow">Coach and clinician</span><span class="wh-tile-title">One plan, built on the same data</span></figcaption>
+      </figure>
+      <ol class="wh-steps">
+        <li><span class="wh-step-n">01</span><div><h3>Refer a client</h3><p>Share your partner link with a client who wants more than training alone can give.</p></div></li>
+        <li><span class="wh-step-n">02</span><div><h3>They book a physician consult</h3><p>Your client meets a licensed clinician by video. The visit covers goals, health history, and current medicines.</p></div></li>
+        <li><span class="wh-step-n">03</span><div><h3>Labs and a personal plan</h3><p>At-home blood testing shows what is going on inside. The clinician builds a plan, which may or may not include a prescription.</p></div></li>
+        <li><span class="wh-step-n">04</span><div><h3>You keep training them</h3><p>With your client's okay, you see the parts of the plan that shape training. Better data, better coaching.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="section wh-offer" aria-labelledby="offer-h">
+  <div class="wrap">
+    <div class="wh-head-row">
+      <div>
+        <p class="eyebrow">What clients can get</p>
+        <h2 id="offer-h">Care that fits the work you already do</h2>
+      </div>
+      <a class="textlink" href="{{root}}treatments/">See all treatments</a>
+    </div>
+    <div class="wh-tiles">
+      <a class="wh-tile" href="{{root}}treatments/#metabolic">
+        <img src="{{root}}assets/photos/cat-metabolic.jpg" alt="" loading="lazy" width="1600" height="1067">
+        <span class="wh-tile-eyebrow">Metabolic health</span><span class="wh-tile-title">GLP-1 medicines that may help with appetite and blood sugar</span>
+      </a>
+      <a class="wh-tile" href="{{root}}treatments/#testosterone">
+        <img src="{{root}}assets/photos/cat-hormones.jpg" alt="" loading="lazy" width="1600" height="1067">
+        <span class="wh-tile-eyebrow">Hormone health</span><span class="wh-tile-title">Lab-guided hormone care for women and men</span>
+      </a>
+      <a class="wh-tile" href="{{root}}treatments/#recovery">
+        <img src="{{root}}assets/photos/cat-recovery.jpg" alt="" loading="lazy" width="1600" height="1067">
+        <span class="wh-tile-eyebrow">Recovery</span><span class="wh-tile-title">Investigational peptides studied for tissue repair</span>
+      </a>
+      <a class="wh-tile" href="{{root}}treatments/#energy-cognition">
+        <img src="{{root}}assets/photos/cat-energy.jpg" alt="" loading="lazy" width="1600" height="1067">
+        <span class="wh-tile-eyebrow">Energy and focus</span><span class="wh-tile-title">Support for cell energy, focus, and calm</span>
+      </a>
+      <a class="wh-tile wh-tile-wide" href="{{root}}treatments/blood-testing/">
+        <img src="{{root}}assets/photos/labs-calm.jpg" alt="" loading="lazy" width="1600" height="1067">
+        <span class="wh-tile-eyebrow">At-home blood testing</span><span class="wh-tile-title">Collect at home with the press of a button. A clinician reviews every result.</span>
+      </a>
+    </div>
+    <p class="wh-fine-dark">Some medicines are compounded and are not FDA-approved. Peptides listed here are investigational. A clinician decides what is right for each person.</p>
+  </div>
+</section>
+
+<section class="section wh-safe" aria-labelledby="safe-h">
+  <div class="wrap wh-safe-grid">
+    <figure class="wh-doc-photo">
+      <img src="{{root}}assets/team/dr-pat-taylor.jpg" alt="Dr. Pat Taylor, MD" width="1080" height="1080" loading="lazy">
+      <figcaption>Dr. Pat Taylor, MD<span>Medical director</span></figcaption>
+    </figure>
+    <div>
+      <p class="eyebrow">Why it is safe</p>
+      <h2 id="safe-h">Medicine stays with doctors. Coaching stays with you.</h2>
+      <ul class="wh-safe-list">
+        <li><h3>Licensed clinicians</h3><p>Every client is seen by a clinician licensed in their state. Nothing is prescribed unless it is right for them.</p></li>
+        <li><h3>Licensed US pharmacies</h3><p>Prescriptions are filled by licensed US pharmacies. Compounded medicines are described as compounded.</p></li>
+        <li><h3>Physician medical direction</h3><p>Dr. Pat Taylor, MD, leads medical direction, with a focus on metabolic health, hormones, and longevity.</p></li>
+        <li><h3>Privacy first</h3><p>Health information stays between your client and the care team. You only see what your client chooses to share.</p></li>
+      </ul>
     </div>
   </div>
 </section>
@@ -59,7 +121,7 @@
       <div>
         <p class="eyebrow">The root causes</p>
         <h2 id="drivers-h">Four drivers of aging</h2>
-        <p class="lead">Most of what we call aging traces back to four connected problems. When one goes wrong, it tends to pull the others with it. That is why we look at all four together.</p>
+        <p class="lead">Most of what we call aging traces back to four connected problems. When one goes wrong, it tends to pull the others with it. That is why the clinician looks at all four together.</p>
       </div>
       <div class="wh-explainer">
         <video src="{{root}}assets/video/drivers.mp4" poster="{{root}}assets/video/drivers-poster.jpg" muted playsinline autoplay loop preload="metadata" aria-label="Animation showing how insulin resistance, inflammation, hormone dysfunction and cellular dysfunction feed each other and affect the brain, muscle and bone, and heart and metabolism"></video>
@@ -98,48 +160,51 @@
   </div>
 </section>
 
-<section class="section wh-how" aria-labelledby="how-h">
-  <div class="wrap">
-    <p class="eyebrow">How Welli Health works</p>
-    <h2 id="how-h">Start with real numbers</h2>
-    <ol class="wh-steps">
-      <li><span class="wh-num">1</span><h3>Test at home</h3><p>Collect your blood test at home with the press of a button. No clinic visit and no vein draw.</p></li>
-      <li><span class="wh-num">2</span><h3>Meet your clinician</h3><p>A licensed clinician reviews your labs, history, and goals, and builds a plan around the four drivers.</p></li>
-      <li><span class="wh-num">3</span><h3>Follow up and adjust</h3><p>Repeat labs show what is working. Your plan changes as your numbers do.</p></li>
-    </ol>
-  </div>
-</section>
-
-<section class="section wh-featured" aria-labelledby="feat-h">
-  <div class="wrap">
-    <p class="eyebrow">Treatments</p>
-    <h2 id="feat-h">Care for each driver</h2>
-    <p class="lead">Depending on your labs and goals, your clinician may talk with you about lifestyle changes, prescription options, and investigational peptide therapies, which are not FDA-approved for these uses. Pricing is coming soon.</p>
-    <div class="cards">
-{{treatments}}
-    </div>
-    <p style="margin-top:28px"><a class="btn btn-sky" href="{{root}}treatments/">See all treatments</a></p>
-  </div>
-</section>
-
-<section class="section wh-doc" aria-labelledby="doc-h">
-  <div class="wrap wh-doc-grid">
-    <img src="{{root}}assets/team/dr-pat-taylor.jpg" alt="Dr. Pat Taylor, MD" width="1080" height="1080" loading="lazy">
+<section class="section wh-faq" id="faq" aria-labelledby="faq-h">
+  <div class="wrap wh-faq-grid">
     <div>
-      <p class="eyebrow">Physician-led</p>
-      <h2 id="doc-h">Medical direction by Dr. Pat Taylor, MD</h2>
-      <p>Dr. Taylor is a physician focused on metabolic health, hormones, and longevity. Welli Health is built around one idea: treat the causes of aging, not just the symptoms.</p>
-      <p>Every Welli Health plan starts with your labs and a review by a licensed clinician. Nothing is prescribed unless it is right for you.</p>
+      <p class="eyebrow">Questions from coaches</p>
+      <h2 id="faq-h">Know your lane. We will cover ours.</h2>
+      <figure class="wh-tile wh-faq-photo">
+        <img src="{{root}}assets/photos/coach-tablet.jpg" alt="Coach showing a client his workout data on a phone in a bright gym" loading="lazy" width="1600" height="1067">
+      </figure>
+    </div>
+    <div class="accordions">
+      <details name="coach-faq"><summary>Will I be giving medical advice?<span class="plus" aria-hidden="true"></span></summary><div class="acc-body"><p>No. Coaches never diagnose, prescribe, or give medical advice. You keep doing what you do best: training, habits, and accountability. Any medical question goes to the Welli Health clinician.</p></div></details>
+      <details name="coach-faq"><summary>What is inside my scope of practice?<span class="plus" aria-hidden="true"></span></summary><div class="acc-body"><p>Training plans, general healthy eating, sleep habits, and support. Reading labs as a medical opinion, or suggesting someone start or stop a medicine, is not. If a client asks about a treatment, point them to a consult.</p></div></details>
+      <details name="coach-faq"><summary>What information is shared with me?<span class="plus" aria-hidden="true"></span></summary><div class="acc-body"><p>Only what your client agrees to share, and only with their written consent. That is usually the parts of the plan that shape training, like a lab trend or an activity limit. Without consent, nothing is shared. Your client can take back consent at any time.</p></div></details>
+      <details name="coach-faq"><summary>Does every client get a prescription?<span class="plus" aria-hidden="true"></span></summary><div class="acc-body"><p>No. A consult may or may not lead to a prescription. The clinician decides based on the client's goals, history, and labs. Many plans start with lifestyle changes alone.</p></div></details>
+      <details name="coach-faq"><summary>Do I need a medical license to partner?<span class="plus" aria-hidden="true"></span></summary><div class="acc-body"><p>No. Partners are coaches and personal trainers. All medical care is given by licensed clinicians.</p></div></details>
+      <details name="coach-faq"><summary>How do my clients get started?<span class="plus" aria-hidden="true"></span></summary><div class="acc-body"><p>They book a consult online. A licensed clinician meets them by video and orders at-home labs if they are needed.</p></div></details>
     </div>
   </div>
 </section>
 
-<section class="cta-band on-dark" id="waitlist" aria-labelledby="wl-h">
+<section class="section wh-partner" id="partner" aria-labelledby="partner-h">
+  <div class="wrap wh-partner-grid">
+    <div class="wh-partner-copy">
+      <p class="eyebrow">Coach partner application</p>
+      <h2 id="partner-h">Become a coach partner</h2>
+      <p>Tell us about you and the people you coach. We review every application and reply by email.</p>
+      <figure class="wh-tile">
+        <img src="{{root}}assets/photos/coach-outdoor.jpg" alt="Trainer correcting a woman's form during an outdoor dumbbell workout" loading="lazy" width="1600" height="1067">
+      </figure>
+    </div>
+    {{partnerForm}}
+  </div>
+</section>
+
+{{journalTeaser}}
+
+<section class="cta-band wh-client on-dark" aria-labelledby="client-h">
   <div class="wrap">
-    <p class="eyebrow">Opening soon</p>
-    <h2 id="wl-h">Be first in line for Welli Health</h2>
-    <p>Join the waitlist and we will let you know when treatments and pricing go live.</p>
-    <form class="waitlist" data-kit-form="10350925"><input type="email" name="email" placeholder="Your email" aria-label="Email address" required><button class="btn btn-sky" type="submit">Join the waitlist</button></form>
+    <p class="eyebrow">For clients</p>
+    <h2 id="client-h">Did your coach send you here?</h2>
+    <p>Book a consult with a licensed clinician. They review your goals, history, and labs. A consult may or may not lead to a prescription.</p>
+    <div class="cta-row">
+      <a class="btn btn-sky" href="{{consultUrl}}" target="_blank" rel="noopener">Book a consult</a>
+      <a class="btn btn-ghost-dark" href="{{root}}consult/">What to expect</a>
+    </div>
   </div>
 </section>
 
