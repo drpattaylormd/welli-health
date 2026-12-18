@@ -3677,8 +3677,8 @@
     "name": "Estradiol",
     "shortName": "Estradiol",
     "category": "Women's Hormone Therapy",
-    "form": "Patch, gel, cream or pill",
-    "formatTag": "Patch, gel, cream or pill",
+    "form": "Patch, pill, cream or injection",
+    "formatTag": "Patch, pill, cream or injection",
     "audience": "Women",
     "audienceNote": "For women in perimenopause or menopause.",
     "intake": "#coming-soon",
@@ -3743,7 +3743,7 @@
       }
     ],
     "usage": {
-      "route": "Patch, gel, cream, or pill",
+      "route": "Patch, pill, cream, or injection",
       "frequency": "Daily, or twice a week for a patch",
       "where": "At home",
       "included": "Ships discreetly to your door"
