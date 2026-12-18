@@ -1,564 +1,564 @@
 {
- "_note": "Sexual health comparison. 'launch' = Strive, Optimal Balance and Hillstone products live now (Strive names and formulas). 'future' = Pat's Hillstone lineup, built and ready but not linked until Hillstone carries every product. 'fit' lines are drafts for Pat's approval. No prices (Pat).",
- "tabs": [
-  {
-   "id": "oral",
-   "label": "Oral options",
-   "order": [
-    "tadalafil",
-    "sildenafil",
-    "rapid-response",
-    "vast",
-    "deep-connect",
-    "olympus-max",
-    "olympus-peak",
-    "olympus-max-peak"
-   ],
-   "picks": {
-    "speed": "rapid-response",
-    "window": "tadalafil",
-    "erection": "vast",
-    "desire": "olympus-max-peak"
-   }
+  "_note": "Sexual health comparison. 'launch' = Strive, Optimal Balance and Hillstone products live now (Strive names and formulas). 'future' = Pat's Hillstone lineup, built and ready but not linked until Hillstone carries every product. 'fit' lines are drafts for Pat's approval. No prices (Pat).",
+  "tabs": [
+    {
+      "id": "oral",
+      "label": "Oral options",
+      "order": [
+        "tadalafil",
+        "sildenafil",
+        "rapid-response",
+        "vast",
+        "deep-connect",
+        "olympus-max",
+        "olympus-peak",
+        "olympus-max-peak"
+      ],
+      "picks": {
+        "speed": "rapid-response",
+        "window": "tadalafil",
+        "erection": "vast",
+        "desire": "olympus-max-peak"
+      }
+    },
+    {
+      "id": "erections",
+      "label": "Erections",
+      "picks": {
+        "speed": "rapid-response",
+        "window": "tadalafil",
+        "erection": "vast",
+        "desire": "olympus-max-peak"
+      }
+    },
+    {
+      "id": "desire",
+      "label": "Desire and arousal",
+      "picks": {
+        "speed": "deep-connect",
+        "window": "olympus-max-peak",
+        "desire": "olympus-max-peak"
+      },
+      "hideDims": [
+        "erection"
+      ]
+    },
+    {
+      "id": "lasting",
+      "label": "Lasting longer"
+    }
+  ],
+  "launch": {
+    "tadalafil": {
+      "tabs": [
+        "oral",
+        "erections"
+      ],
+      "generic": "Tadalafil 5 mg",
+      "form": "Daily tablet",
+      "when": "Once a day",
+      "lasts": "Always on",
+      "fit": "You want to be ready any time without planning.",
+      "ratings": {
+        "speed": null,
+        "window": 5,
+        "erection": 2,
+        "desire": 0,
+        "timing": 0
+      },
+      "why": [
+        "No timing: one tablet a day keeps you ready.",
+        "A steady low dose, not a large dose before sex."
+      ]
+    },
+    "vast": {
+      "tabs": [
+        "oral",
+        "erections"
+      ],
+      "generic": "Apomorphine 3 mg / tadalafil 20 mg / vardenafil 15 mg",
+      "form": "Dissolving tablet",
+      "when": "30 to 60 minutes before",
+      "lasts": "Up to 36 hours",
+      "fit": "You want a fast, strong option that works on erections in three ways.",
+      "ratings": {
+        "speed": 5,
+        "window": 5,
+        "erection": 5,
+        "desire": 0,
+        "timing": 0
+      },
+      "why": [
+        "Three erection medicines in one tablet.",
+        "Fast start, with a window up to 36 hours."
+      ]
+    },
+    "olympus-peak": {
+      "tabs": [
+        "oral",
+        "erections",
+        "desire"
+      ],
+      "generic": "Oxytocin 20 IU / bremelanotide (PT-141) 1 mg / tadalafil 20 mg",
+      "form": "Dissolving tablet",
+      "when": "30 to 60 minutes before",
+      "lasts": "Up to 36 hours",
+      "fit": "You want help with both desire and erections.",
+      "ratings": {
+        "speed": 3,
+        "window": 5,
+        "erection": 3,
+        "desire": 4,
+        "timing": 0
+      },
+      "why": [
+        "Desire, closeness and erection support in one tablet.",
+        "Start with half a tablet and adjust."
+      ]
+    },
+    "olympus-max-peak": {
+      "tabs": [
+        "oral",
+        "erections",
+        "desire"
+      ],
+      "generic": "Oxytocin 40 IU / bremelanotide (PT-141) 2 mg / tadalafil 20 mg",
+      "form": "Dissolving tablet",
+      "when": "30 to 60 minutes before",
+      "lasts": "Up to 36 hours",
+      "fit": "You want the strongest support for both desire and erections.",
+      "ratings": {
+        "speed": 3,
+        "window": 5,
+        "erection": 3,
+        "desire": 5,
+        "timing": 0
+      },
+      "why": [
+        "The highest desire strength, plus tadalafil 20 mg.",
+        "Covers desire and erections in one tablet."
+      ]
+    },
+    "olympus-max": {
+      "tabs": [
+        "oral",
+        "desire"
+      ],
+      "generic": "Oxytocin 40 IU / bremelanotide (PT-141) 2 mg",
+      "form": "Dissolving tablet",
+      "when": "30 to 60 minutes before",
+      "lasts": "Several hours",
+      "fit": "Low desire is the main issue, not erections.",
+      "ratings": {
+        "speed": 3,
+        "window": 3,
+        "erection": 0,
+        "desire": 5,
+        "timing": 0
+      },
+      "why": [
+        "Targets desire without an erection medicine.",
+        "PT-141 2 mg plus oxytocin 40 IU."
+      ]
+    },
+    "pt-141": {
+      "tabs": [
+        "desire"
+      ],
+      "generic": "Bremelanotide (PT-141)",
+      "form": "Nasal spray",
+      "when": "30 to 60 minutes before",
+      "lasts": "Several hours",
+      "fit": "You prefer a spray that targets desire on its own.",
+      "ratings": {
+        "speed": 3,
+        "window": 3,
+        "erection": 1,
+        "desire": 3,
+        "timing": 0
+      },
+      "why": [
+        "Desire support with no pill to swallow.",
+        "Easy to adjust: 1 or 2 sprays."
+      ]
+    },
+    "pt-141-troche": {
+      "tabs": [
+        "desire"
+      ],
+      "generic": "Bremelanotide (PT-141) 2 mg",
+      "form": "Troche",
+      "when": "30 to 60 minutes before",
+      "lasts": "Several hours",
+      "fit": "You want desire support with a dose you can adjust.",
+      "ratings": {
+        "speed": 3,
+        "window": 3,
+        "erection": 1,
+        "desire": 4,
+        "timing": 0
+      },
+      "why": [
+        "Dose by half or whole troche.",
+        "No needle and no spray."
+      ]
+    },
+    "pt-141-injection": {
+      "tabs": [
+        "desire"
+      ],
+      "generic": "Bremelanotide (PT-141)",
+      "form": "Injection",
+      "when": "30 to 60 minutes before",
+      "lasts": "Several hours",
+      "fit": "You are comfortable with a small needle and want the most studied form.",
+      "ratings": {
+        "speed": 3,
+        "window": 3,
+        "erection": 1,
+        "desire": 4,
+        "timing": 0
+      },
+      "why": [
+        "The form PT-141 was studied in.",
+        "Reliable absorption under the skin."
+      ]
+    },
+    "oxytocin": {
+      "tabs": [
+        "desire"
+      ],
+      "generic": "Oxytocin",
+      "form": "Nasal spray",
+      "when": "30 to 60 minutes before",
+      "lasts": "A few hours",
+      "fit": "You want to feel more connected and present.",
+      "ratings": {
+        "speed": 4,
+        "window": 1,
+        "erection": 0,
+        "desire": 1,
+        "timing": 0
+      },
+      "why": [
+        "Supports closeness and connection.",
+        "Can pair with other treatments if your provider approves."
+      ]
+    },
+    "endurapro": {
+      "tabs": [
+        "lasting"
+      ],
+      "generic": "Paroxetine 20 mg / tadalafil 5 mg / L-theanine",
+      "form": "Daily tablet",
+      "when": "Once a day",
+      "lasts": "Steady daily effect",
+      "fit": "You finish sooner than you want and want more control.",
+      "ratings": {
+        "speed": null,
+        "window": 5,
+        "erection": 2,
+        "desire": 0,
+        "timing": 5
+      },
+      "why": [
+        "Daily tablet for finishing too soon.",
+        "Low-dose tadalafil for firmness, too."
+      ]
+    },
+    "sildenafil": {
+      "tabs": [
+        "oral",
+        "erections"
+      ],
+      "generic": "Sildenafil 20, 50 or 100 mg",
+      "form": "Tablet",
+      "when": "30 to 60 minutes before",
+      "lasts": "About 4 hours",
+      "fit": "You want a simple, proven option for planned sex.",
+      "ratings": {
+        "speed": 3,
+        "window": 2,
+        "erection": 3,
+        "desire": 0,
+        "timing": 0
+      },
+      "why": [
+        "Short-acting: effects fade in about 4 hours.",
+        "Widely used, with 3 strengths to choose from."
+      ]
+    },
+    "rapid-response": {
+      "tabs": [
+        "oral",
+        "erections"
+      ],
+      "generic": "Sildenafil 100 mg / apomorphine 6 mg",
+      "form": "Troche",
+      "when": "30 to 60 minutes before",
+      "lasts": "About 4 hours",
+      "fit": "You want a fast-acting option for planned sex.",
+      "ratings": {
+        "speed": 5,
+        "window": 2,
+        "erection": 4,
+        "desire": 0,
+        "timing": 0
+      },
+      "why": [
+        "Apomorphine starts the erection signal in the brain.",
+        "Dissolves under the tongue for a fast start."
+      ]
+    },
+    "deep-connect": {
+      "tabs": [
+        "oral",
+        "erections",
+        "desire"
+      ],
+      "generic": "Oxytocin 100 IU / tadalafil 20 mg / apomorphine 6 mg",
+      "form": "Troche",
+      "when": "30 to 60 minutes before",
+      "lasts": "Up to 36 hours",
+      "fit": "You want strong erections and a deeper sense of connection.",
+      "ratings": {
+        "speed": 5,
+        "window": 5,
+        "erection": 4,
+        "desire": 1,
+        "timing": 0
+      },
+      "why": [
+        "Erection support plus oxytocin for closeness.",
+        "Fast start, with a window up to 36 hours."
+      ]
+    }
   },
-  {
-   "id": "erections",
-   "label": "Erections",
-   "picks": {
-    "speed": "rapid-response",
-    "window": "tadalafil",
-    "erection": "vast",
-    "desire": "olympus-max-peak"
-   }
+  "future": {
+    "tadalafil": {
+      "tabs": [
+        "erections"
+      ],
+      "generic": "Tadalafil 5 mg",
+      "form": "Daily tablet",
+      "when": "Once a day",
+      "lasts": "Always on",
+      "fit": "You want to be ready any time without planning.",
+      "ratings": {
+        "speed": null,
+        "window": 5,
+        "erection": 2,
+        "desire": 0,
+        "timing": 0
+      },
+      "why": [
+        "No timing: one tablet a day keeps you ready.",
+        "A steady low dose, not a large dose before sex."
+      ]
+    },
+    "sildenafil": {
+      "tabs": [
+        "oral",
+        "erections"
+      ],
+      "generic": "Sildenafil 20, 50 or 100 mg",
+      "form": "Tablet",
+      "when": "30 to 60 minutes before",
+      "lasts": "About 4 hours",
+      "fit": "You want a simple, proven option for planned sex.",
+      "ratings": {
+        "speed": 3,
+        "window": 2,
+        "erection": 3,
+        "desire": 0,
+        "timing": 0
+      },
+      "why": [
+        "Short-acting: effects fade in about 4 hours.",
+        "Widely used, with 3 strengths to choose from."
+      ]
+    },
+    "rapid-response": {
+      "tabs": [
+        "erections"
+      ],
+      "generic": "Sildenafil 100 mg / apomorphine 6 mg",
+      "form": "Troche",
+      "when": "30 to 60 minutes before",
+      "lasts": "About 4 hours",
+      "fit": "You want a fast-acting option for planned sex.",
+      "ratings": {
+        "speed": 5,
+        "window": 2,
+        "erection": 4,
+        "desire": 0,
+        "timing": 0
+      },
+      "why": [
+        "Apomorphine starts the erection signal in the brain.",
+        "Dissolves under the tongue for a fast start."
+      ]
+    },
+    "deep-connect": {
+      "tabs": [
+        "erections",
+        "desire"
+      ],
+      "generic": "Oxytocin 100 IU / tadalafil 20 mg / apomorphine 6 mg",
+      "form": "Troche",
+      "when": "30 to 60 minutes before",
+      "lasts": "Up to 36 hours",
+      "fit": "You want strong erections and a deeper sense of connection.",
+      "ratings": {
+        "speed": 5,
+        "window": 5,
+        "erection": 4,
+        "desire": 1,
+        "timing": 0
+      },
+      "why": [
+        "Erection support plus oxytocin for closeness.",
+        "Fast start, with a window up to 36 hours."
+      ]
+    },
+    "desire-plus": {
+      "tabs": [
+        "erections",
+        "desire"
+      ],
+      "generic": "Oxytocin 20 IU / bremelanotide (PT-141) 1 mg / tadalafil 20 mg",
+      "form": "Troche",
+      "when": "30 to 60 minutes before",
+      "lasts": "Up to 36 hours",
+      "fit": "You want help with both desire and erections.",
+      "ratings": {
+        "speed": 3,
+        "window": 5,
+        "erection": 3,
+        "desire": 4,
+        "timing": 0
+      },
+      "why": [
+        "Desire, closeness and erection support in one troche.",
+        "Window up to 36 hours."
+      ]
+    },
+    "pt-141": {
+      "tabs": [
+        "desire"
+      ],
+      "generic": "Bremelanotide (PT-141)",
+      "form": "Nasal spray",
+      "when": "30 to 60 minutes before",
+      "lasts": "Several hours",
+      "fit": "You prefer a spray that targets desire on its own.",
+      "ratings": {
+        "speed": 3,
+        "window": 3,
+        "erection": 1,
+        "desire": 3,
+        "timing": 0
+      },
+      "why": [
+        "Desire support with no pill to swallow.",
+        "Easy to adjust: 1 or 2 sprays."
+      ]
+    },
+    "oxytocin": {
+      "tabs": [
+        "desire"
+      ],
+      "generic": "Oxytocin",
+      "form": "Nasal spray",
+      "when": "30 to 60 minutes before",
+      "lasts": "A few hours",
+      "fit": "You want to feel more connected and present.",
+      "ratings": {
+        "speed": 4,
+        "window": 1,
+        "erection": 0,
+        "desire": 1,
+        "timing": 0
+      },
+      "why": [
+        "Supports closeness and connection.",
+        "Can pair with other treatments if your provider approves."
+      ]
+    },
+    "endurapro": {
+      "tabs": [
+        "lasting"
+      ],
+      "generic": "Paroxetine 20 mg / tadalafil 5 mg / L-theanine",
+      "form": "Daily tablet",
+      "when": "Once a day",
+      "lasts": "Steady daily effect",
+      "fit": "You finish sooner than you want and want more control.",
+      "ratings": {
+        "speed": null,
+        "window": 5,
+        "erection": 2,
+        "desire": 0,
+        "timing": 5
+      },
+      "why": [
+        "Daily tablet for finishing too soon.",
+        "Low-dose tadalafil for firmness, too."
+      ]
+    },
+    "spark-spray": {
+      "tabs": [
+        "desire"
+      ],
+      "generic": "Bremelanotide (PT-141) / oxytocin",
+      "form": "Nasal spray",
+      "when": "30 to 60 minutes before",
+      "lasts": "Several hours",
+      "fit": "You want desire and closeness in one spray.",
+      "ratings": {
+        "speed": 3,
+        "window": 3,
+        "erection": 1,
+        "desire": 4,
+        "timing": 0
+      },
+      "why": [
+        "Desire and closeness in one spray.",
+        "No pill to swallow."
+      ]
+    }
   },
-  {
-   "id": "desire",
-   "label": "Desire and arousal",
-   "picks": {
-    "speed": "deep-connect",
-    "window": "olympus-max-peak",
-    "desire": "olympus-max-peak"
-   },
-   "hideDims": [
-    "erection"
-   ]
-  },
-  {
-   "id": "lasting",
-   "label": "Lasting longer"
-  }
- ],
- "launch": {
-  "tadalafil": {
-   "tabs": [
-    "oral",
-    "erections"
-   ],
-   "generic": "Tadalafil 5 mg",
-   "form": "Daily tablet",
-   "when": "Once a day",
-   "lasts": "Always on",
-   "fit": "You want to be ready any time without planning.",
-   "ratings": {
-    "speed": null,
-    "window": 5,
-    "erection": 2,
-    "desire": 0,
-    "timing": 0
-   },
-   "why": [
-    "No timing: one tablet a day keeps you ready.",
-    "A steady low dose, not a large dose before sex."
-   ]
-  },
-  "vast": {
-   "tabs": [
-    "oral",
-    "erections"
-   ],
-   "generic": "Apomorphine 3 mg / tadalafil 20 mg / vardenafil 15 mg",
-   "form": "Dissolving tablet",
-   "when": "30 to 60 minutes before",
-   "lasts": "Up to 36 hours",
-   "fit": "You want a fast, strong option that works on erections in three ways.",
-   "ratings": {
-    "speed": 5,
-    "window": 5,
-    "erection": 5,
-    "desire": 0,
-    "timing": 0
-   },
-   "why": [
-    "Three erection medicines in one tablet.",
-    "Fast start, with a window up to 36 hours."
-   ]
-  },
-  "olympus-peak": {
-   "tabs": [
-    "oral",
-    "erections",
-    "desire"
-   ],
-   "generic": "Oxytocin 20 IU / bremelanotide (PT-141) 1 mg / tadalafil 20 mg",
-   "form": "Dissolving tablet",
-   "when": "30 to 60 minutes before",
-   "lasts": "Up to 36 hours",
-   "fit": "You want help with both desire and erections.",
-   "ratings": {
-    "speed": 3,
-    "window": 5,
-    "erection": 3,
-    "desire": 4,
-    "timing": 0
-   },
-   "why": [
-    "Desire, closeness and erection support in one tablet.",
-    "Start with half a tablet and adjust."
-   ]
-  },
-  "olympus-max-peak": {
-   "tabs": [
-    "oral",
-    "erections",
-    "desire"
-   ],
-   "generic": "Oxytocin 40 IU / bremelanotide (PT-141) 2 mg / tadalafil 20 mg",
-   "form": "Dissolving tablet",
-   "when": "30 to 60 minutes before",
-   "lasts": "Up to 36 hours",
-   "fit": "You want the strongest support for both desire and erections.",
-   "ratings": {
-    "speed": 3,
-    "window": 5,
-    "erection": 3,
-    "desire": 5,
-    "timing": 0
-   },
-   "why": [
-    "The highest desire strength, plus tadalafil 20 mg.",
-    "Covers desire and erections in one tablet."
-   ]
-  },
-  "olympus-max": {
-   "tabs": [
-    "oral",
-    "desire"
-   ],
-   "generic": "Oxytocin 40 IU / bremelanotide (PT-141) 2 mg",
-   "form": "Dissolving tablet",
-   "when": "30 to 60 minutes before",
-   "lasts": "Several hours",
-   "fit": "Low desire is the main issue, not erections.",
-   "ratings": {
-    "speed": 3,
-    "window": 3,
-    "erection": 0,
-    "desire": 5,
-    "timing": 0
-   },
-   "why": [
-    "Targets desire without an erection medicine.",
-    "PT-141 2 mg plus oxytocin 40 IU."
-   ]
-  },
-  "pt-141": {
-   "tabs": [
-    "desire"
-   ],
-   "generic": "Bremelanotide (PT-141) 1 mg per spray",
-   "form": "Nasal spray",
-   "when": "30 to 60 minutes before",
-   "lasts": "Several hours",
-   "fit": "You prefer a spray that targets desire on its own.",
-   "ratings": {
-    "speed": 3,
-    "window": 3,
-    "erection": 1,
-    "desire": 3,
-    "timing": 0
-   },
-   "why": [
-    "Desire support with no pill to swallow.",
-    "Easy to adjust: 1 or 2 sprays."
-   ]
-  },
-  "pt-141-troche": {
-   "tabs": [
-    "desire"
-   ],
-   "generic": "Bremelanotide (PT-141) 2 mg",
-   "form": "Troche",
-   "when": "30 to 60 minutes before",
-   "lasts": "Several hours",
-   "fit": "You want desire support with a dose you can adjust.",
-   "ratings": {
-    "speed": 3,
-    "window": 3,
-    "erection": 1,
-    "desire": 4,
-    "timing": 0
-   },
-   "why": [
-    "Dose by half or whole troche.",
-    "No needle and no spray."
-   ]
-  },
-  "pt-141-injection": {
-   "tabs": [
-    "desire"
-   ],
-   "generic": "Bremelanotide (PT-141) 1.5 mg per dose",
-   "form": "Injection",
-   "when": "30 to 60 minutes before",
-   "lasts": "Several hours",
-   "fit": "You are comfortable with a small needle and want the most studied form.",
-   "ratings": {
-    "speed": 3,
-    "window": 3,
-    "erection": 1,
-    "desire": 4,
-    "timing": 0
-   },
-   "why": [
-    "The form PT-141 was studied in.",
-    "Reliable absorption under the skin."
-   ]
-  },
-  "oxytocin": {
-   "tabs": [
-    "desire"
-   ],
-   "generic": "Oxytocin 100 IU/mL",
-   "form": "Nasal spray",
-   "when": "30 to 60 minutes before",
-   "lasts": "A few hours",
-   "fit": "You want to feel more connected and present.",
-   "ratings": {
-    "speed": 4,
-    "window": 1,
-    "erection": 0,
-    "desire": 1,
-    "timing": 0
-   },
-   "why": [
-    "Supports closeness and connection.",
-    "Can pair with other treatments if your provider approves."
-   ]
-  },
-  "endurapro": {
-   "tabs": [
-    "lasting"
-   ],
-   "generic": "Paroxetine 20 mg / tadalafil 5 mg / L-theanine",
-   "form": "Daily tablet",
-   "when": "Once a day",
-   "lasts": "Steady daily effect",
-   "fit": "You finish sooner than you want and want more control.",
-   "ratings": {
-    "speed": null,
-    "window": 5,
-    "erection": 2,
-    "desire": 0,
-    "timing": 5
-   },
-   "why": [
-    "Daily tablet for finishing too soon.",
-    "Low-dose tadalafil for firmness, too."
-   ]
-  },
-  "sildenafil": {
-   "tabs": [
-    "oral",
-    "erections"
-   ],
-   "generic": "Sildenafil 20, 50 or 100 mg",
-   "form": "Tablet",
-   "when": "30 to 60 minutes before",
-   "lasts": "About 4 hours",
-   "fit": "You want a simple, proven option for planned sex.",
-   "ratings": {
-    "speed": 3,
-    "window": 2,
-    "erection": 3,
-    "desire": 0,
-    "timing": 0
-   },
-   "why": [
-    "Short-acting: effects fade in about 4 hours.",
-    "Widely used, with 3 strengths to choose from."
-   ]
-  },
-  "rapid-response": {
-   "tabs": [
-    "oral",
-    "erections"
-   ],
-   "generic": "Sildenafil 100 mg / apomorphine 6 mg",
-   "form": "Troche",
-   "when": "30 to 60 minutes before",
-   "lasts": "About 4 hours",
-   "fit": "You want a fast-acting option for planned sex.",
-   "ratings": {
-    "speed": 5,
-    "window": 2,
-    "erection": 4,
-    "desire": 0,
-    "timing": 0
-   },
-   "why": [
-    "Apomorphine starts the erection signal in the brain.",
-    "Dissolves under the tongue for a fast start."
-   ]
-  },
-  "deep-connect": {
-   "tabs": [
-    "oral",
-    "erections",
-    "desire"
-   ],
-   "generic": "Oxytocin 100 IU / tadalafil 20 mg / apomorphine 6 mg",
-   "form": "Troche",
-   "when": "30 to 60 minutes before",
-   "lasts": "Up to 36 hours",
-   "fit": "You want strong erections and a deeper sense of connection.",
-   "ratings": {
-    "speed": 5,
-    "window": 5,
-    "erection": 4,
-    "desire": 1,
-    "timing": 0
-   },
-   "why": [
-    "Erection support plus oxytocin for closeness.",
-    "Fast start, with a window up to 36 hours."
-   ]
-  }
- },
- "future": {
-  "tadalafil": {
-   "tabs": [
-    "erections"
-   ],
-   "generic": "Tadalafil 5 mg",
-   "form": "Daily tablet",
-   "when": "Once a day",
-   "lasts": "Always on",
-   "fit": "You want to be ready any time without planning.",
-   "ratings": {
-    "speed": null,
-    "window": 5,
-    "erection": 2,
-    "desire": 0,
-    "timing": 0
-   },
-   "why": [
-    "No timing: one tablet a day keeps you ready.",
-    "A steady low dose, not a large dose before sex."
-   ]
-  },
-  "sildenafil": {
-   "tabs": [
-    "oral",
-    "erections"
-   ],
-   "generic": "Sildenafil 20, 50 or 100 mg",
-   "form": "Tablet",
-   "when": "30 to 60 minutes before",
-   "lasts": "About 4 hours",
-   "fit": "You want a simple, proven option for planned sex.",
-   "ratings": {
-    "speed": 3,
-    "window": 2,
-    "erection": 3,
-    "desire": 0,
-    "timing": 0
-   },
-   "why": [
-    "Short-acting: effects fade in about 4 hours.",
-    "Widely used, with 3 strengths to choose from."
-   ]
-  },
-  "rapid-response": {
-   "tabs": [
-    "erections"
-   ],
-   "generic": "Sildenafil 100 mg / apomorphine 6 mg",
-   "form": "Troche",
-   "when": "30 to 60 minutes before",
-   "lasts": "About 4 hours",
-   "fit": "You want a fast-acting option for planned sex.",
-   "ratings": {
-    "speed": 5,
-    "window": 2,
-    "erection": 4,
-    "desire": 0,
-    "timing": 0
-   },
-   "why": [
-    "Apomorphine starts the erection signal in the brain.",
-    "Dissolves under the tongue for a fast start."
-   ]
-  },
-  "deep-connect": {
-   "tabs": [
-    "erections",
-    "desire"
-   ],
-   "generic": "Oxytocin 100 IU / tadalafil 20 mg / apomorphine 6 mg",
-   "form": "Troche",
-   "when": "30 to 60 minutes before",
-   "lasts": "Up to 36 hours",
-   "fit": "You want strong erections and a deeper sense of connection.",
-   "ratings": {
-    "speed": 5,
-    "window": 5,
-    "erection": 4,
-    "desire": 1,
-    "timing": 0
-   },
-   "why": [
-    "Erection support plus oxytocin for closeness.",
-    "Fast start, with a window up to 36 hours."
-   ]
-  },
-  "desire-plus": {
-   "tabs": [
-    "erections",
-    "desire"
-   ],
-   "generic": "Oxytocin 20 IU / bremelanotide (PT-141) 1 mg / tadalafil 20 mg",
-   "form": "Troche",
-   "when": "30 to 60 minutes before",
-   "lasts": "Up to 36 hours",
-   "fit": "You want help with both desire and erections.",
-   "ratings": {
-    "speed": 3,
-    "window": 5,
-    "erection": 3,
-    "desire": 4,
-    "timing": 0
-   },
-   "why": [
-    "Desire, closeness and erection support in one troche.",
-    "Window up to 36 hours."
-   ]
-  },
-  "pt-141": {
-   "tabs": [
-    "desire"
-   ],
-   "generic": "Bremelanotide (PT-141) 1 mg per spray",
-   "form": "Nasal spray",
-   "when": "30 to 60 minutes before",
-   "lasts": "Several hours",
-   "fit": "You prefer a spray that targets desire on its own.",
-   "ratings": {
-    "speed": 3,
-    "window": 3,
-    "erection": 1,
-    "desire": 3,
-    "timing": 0
-   },
-   "why": [
-    "Desire support with no pill to swallow.",
-    "Easy to adjust: 1 or 2 sprays."
-   ]
-  },
-  "oxytocin": {
-   "tabs": [
-    "desire"
-   ],
-   "generic": "Oxytocin 100 IU/mL",
-   "form": "Nasal spray",
-   "when": "30 to 60 minutes before",
-   "lasts": "A few hours",
-   "fit": "You want to feel more connected and present.",
-   "ratings": {
-    "speed": 4,
-    "window": 1,
-    "erection": 0,
-    "desire": 1,
-    "timing": 0
-   },
-   "why": [
-    "Supports closeness and connection.",
-    "Can pair with other treatments if your provider approves."
-   ]
-  },
-  "endurapro": {
-   "tabs": [
-    "lasting"
-   ],
-   "generic": "Paroxetine 20 mg / tadalafil 5 mg / L-theanine",
-   "form": "Daily tablet",
-   "when": "Once a day",
-   "lasts": "Steady daily effect",
-   "fit": "You finish sooner than you want and want more control.",
-   "ratings": {
-    "speed": null,
-    "window": 5,
-    "erection": 2,
-    "desire": 0,
-    "timing": 5
-   },
-   "why": [
-    "Daily tablet for finishing too soon.",
-    "Low-dose tadalafil for firmness, too."
-   ]
-  },
-  "spark-spray": {
-   "tabs": [
-    "desire"
-   ],
-   "generic": "Bremelanotide (PT-141) / oxytocin",
-   "form": "Nasal spray",
-   "when": "30 to 60 minutes before",
-   "lasts": "Several hours",
-   "fit": "You want desire and closeness in one spray.",
-   "ratings": {
-    "speed": 3,
-    "window": 3,
-    "erection": 1,
-    "desire": 4,
-    "timing": 0
-   },
-   "why": [
-    "Desire and closeness in one spray.",
-    "No pill to swallow."
-   ]
-  }
- },
- "dims": [
-  {
-   "id": "speed",
-   "label": "Speed",
-   "best": "Fastest to work",
-   "sort": "Fastest"
-  },
-  {
-   "id": "window",
-   "label": "Duration",
-   "best": "Longest window",
-   "sort": "Longest lasting"
-  },
-  {
-   "id": "erection",
-   "label": "Erections",
-   "best": "Strongest for erections",
-   "sort": "Erection support"
-  },
-  {
-   "id": "desire",
-   "label": "Desire",
-   "best": "Most desire support",
-   "sort": "Desire support"
-  },
-  {
-   "id": "timing",
-   "label": "Lasting longer",
-   "best": "Helps you last longer",
-   "sort": "Lasting longer"
-  }
- ],
- "_ratings": "Ratings 0-5, relative within Welli's lineup, from ingredients, doses and how long each lasts (not head-to-head trials). speed null = taken daily, so timing does not apply. Pat asked for rankings and reasons to pick one over another (Nov 6)."
+  "dims": [
+    {
+      "id": "speed",
+      "label": "Speed",
+      "best": "Fastest to work",
+      "sort": "Fastest"
+    },
+    {
+      "id": "window",
+      "label": "Duration",
+      "best": "Longest window",
+      "sort": "Longest lasting"
+    },
+    {
+      "id": "erection",
+      "label": "Erections",
+      "best": "Strongest for erections",
+      "sort": "Erection support"
+    },
+    {
+      "id": "desire",
+      "label": "Desire",
+      "best": "Most desire support",
+      "sort": "Desire support"
+    },
+    {
+      "id": "timing",
+      "label": "Lasting longer",
+      "best": "Helps you last longer",
+      "sort": "Lasting longer"
+    }
+  ],
+  "_ratings": "Ratings 0-5, relative within Welli's lineup, from ingredients, doses and how long each lasts (not head-to-head trials). speed null = taken daily, so timing does not apply. Pat asked for rankings and reasons to pick one over another (Nov 6)."
 }

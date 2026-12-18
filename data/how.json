@@ -22,7 +22,7 @@
     ],
     "dose": {
       "v": null,
-      "f": "Set from your lab results"
+      "f": "Your provider sets your dose"
     }
   },
   "testosterone-cream": {
@@ -47,7 +47,7 @@
     ],
     "dose": {
       "v": null,
-      "f": "Set from your lab results"
+      "f": "Your provider sets your dose"
     }
   },
   "enclomiphene": {
@@ -71,9 +71,8 @@
       ]
     ],
     "dose": {
-      "v": "12.5",
-      "u": "mg",
-      "f": "By mouth once daily"
+      "v": null,
+      "f": "Your provider sets your dose"
     }
   },
   "hcg": {
@@ -97,9 +96,8 @@
       ]
     ],
     "dose": {
-      "v": "500",
-      "u": "IU",
-      "f": "Under the skin 2 times a week"
+      "v": null,
+      "f": "Your provider sets your dose"
     }
   },
   "tadalafil": {
@@ -305,9 +303,8 @@
       ]
     ],
     "dose": {
-      "v": "1",
-      "u": "mg",
-      "f": "1 spray, 30 to 60 minutes before intimacy, as needed"
+      "v": null,
+      "f": "Your provider sets your dose"
     }
   },
   "pt-141-troche": {
@@ -357,9 +354,8 @@
       ]
     ],
     "dose": {
-      "v": "1.5",
-      "u": "mg",
-      "f": "Under the skin, 30 to 60 minutes before sexual activity, as needed"
+      "v": null,
+      "f": "Your provider sets your dose"
     }
   },
   "oxytocin": {
@@ -383,9 +379,8 @@
       ]
     ],
     "dose": {
-      "v": "1",
-      "u": "spray",
-      "f": "30 to 60 minutes before intimacy, as needed"
+      "v": null,
+      "f": "Your provider sets your dose"
     }
   },
   "rapid-response": {
@@ -487,9 +482,8 @@
       ]
     ],
     "dose": {
-      "v": "1",
-      "u": "spray",
-      "f": "30 to 60 minutes before intimacy, as needed"
+      "v": null,
+      "f": "Your provider sets your dose"
     }
   },
   "tirzepatide": {
@@ -513,9 +507,8 @@
       ]
     ],
     "dose": {
-      "v": "2.5",
-      "u": "mg",
-      "f": "Under the skin once a week to start"
+      "v": null,
+      "f": "Your provider sets your dose"
     }
   },
   "semaglutide": {
@@ -539,9 +532,8 @@
       ]
     ],
     "dose": {
-      "v": "0.25",
-      "u": "mg",
-      "f": "Under the skin once a week to start"
+      "v": null,
+      "f": "Your provider sets your dose"
     }
   },
   "tirzepatide-microdose": {
@@ -586,9 +578,8 @@
       ]
     ],
     "dose": {
-      "v": "500",
-      "u": "mcg",
-      "f": "Under the skin once daily"
+      "v": null,
+      "f": "Your provider sets your dose"
     }
   },
   "oral-bpc-157": {
@@ -612,9 +603,8 @@
       ]
     ],
     "dose": {
-      "v": "500",
-      "u": "mcg",
-      "f": "By mouth once daily"
+      "v": null,
+      "f": "Your provider sets your dose"
     }
   },
   "tb-500": {
@@ -638,9 +628,8 @@
       ]
     ],
     "dose": {
-      "v": "1",
-      "u": "mg",
-      "f": "Under the skin once daily"
+      "v": null,
+      "f": "Your provider sets your dose"
     }
   },
   "wolverine": {
@@ -664,9 +653,8 @@
       ]
     ],
     "dose": {
-      "v": "500",
-      "u": "mcg each",
-      "f": "Under the skin once daily"
+      "v": null,
+      "f": "Your provider sets your dose"
     }
   },
   "cjc-1295-ipamorelin": {
@@ -690,9 +678,8 @@
       ]
     ],
     "dose": {
-      "v": "200",
-      "u": "mcg each",
-      "f": "Under the skin at bedtime, 5 nights a week"
+      "v": null,
+      "f": "Your provider sets your dose"
     }
   },
   "tesamorelin": {
@@ -716,9 +703,8 @@
       ]
     ],
     "dose": {
-      "v": "1",
-      "u": "mg",
-      "f": "Under the skin at bedtime, 5 nights a week"
+      "v": null,
+      "f": "Your provider sets your dose"
     }
   },
   "sermorelin": {
@@ -742,9 +728,8 @@
       ]
     ],
     "dose": {
-      "v": "300",
-      "u": "mcg",
-      "f": "Under the skin at bedtime, 5 nights a week"
+      "v": null,
+      "f": "Your provider sets your dose"
     }
   },
   "mots-c": {
@@ -768,9 +753,8 @@
       ]
     ],
     "dose": {
-      "v": "1",
-      "u": "mg",
-      "f": "Under the skin in the morning, 5 days a week"
+      "v": null,
+      "f": "Your provider sets your dose"
     }
   },
   "ghk-cu": {
@@ -794,9 +778,8 @@
       ]
     ],
     "dose": {
-      "v": "2",
-      "u": "mg",
-      "f": "Under the skin, 5 days a week"
+      "v": null,
+      "f": "Your provider sets your dose"
     }
   },
   "glow": {
@@ -820,9 +803,8 @@
       ]
     ],
     "dose": {
-      "v": "3+",
-      "u": "mg",
-      "f": "Under the skin once daily"
+      "v": null,
+      "f": "Your provider sets your dose"
     }
   },
   "klow": {
@@ -846,9 +828,8 @@
       ]
     ],
     "dose": {
-      "v": "3+",
-      "u": "mg",
-      "f": "Under the skin once daily"
+      "v": null,
+      "f": "Your provider sets your dose"
     }
   },
   "oral-kpv": {
@@ -872,9 +853,8 @@
       ]
     ],
     "dose": {
-      "v": "500",
-      "u": "mcg",
-      "f": "By mouth once daily"
+      "v": null,
+      "f": "Your provider sets your dose"
     }
   },
   "semax": {
@@ -898,9 +878,8 @@
       ]
     ],
     "dose": {
-      "v": "250",
-      "u": "mcg",
-      "f": "1 spray in each nostril once daily"
+      "v": null,
+      "f": "Your provider sets your dose"
     }
   },
   "semax-selank": {
@@ -924,9 +903,8 @@
       ]
     ],
     "dose": {
-      "v": "250",
-      "u": "mcg each",
-      "f": "1 spray in each nostril once daily"
+      "v": null,
+      "f": "Your provider sets your dose"
     }
   },
   "nad": {
@@ -950,9 +928,8 @@
       ]
     ],
     "dose": {
-      "v": "50",
-      "u": "mg",
-      "f": "Under the skin 3 times a week to start"
+      "v": null,
+      "f": "Your provider sets your dose"
     }
   },
   "glutathione": {
@@ -976,9 +953,8 @@
       ]
     ],
     "dose": {
-      "v": "100",
-      "u": "mg",
-      "f": "Under the skin 3 to 4 times a week"
+      "v": null,
+      "f": "Your provider sets your dose"
     }
   },
   "anastrozole": {
@@ -1053,9 +1029,8 @@
       ]
     ],
     "dose": {
-      "v": "1",
-      "u": "mL",
-      "f": "On the scalp twice daily"
+      "v": null,
+      "f": "Your provider sets your dose"
     }
   },
   "estradiol": {
@@ -1080,7 +1055,7 @@
     ],
     "dose": {
       "v": null,
-      "f": "Your provider sets your dose and form"
+      "f": "Your provider sets your dose"
     }
   },
   "progesterone": {
@@ -1105,7 +1080,7 @@
     ],
     "dose": {
       "v": null,
-      "f": "1 capsule by mouth every night at bedtime"
+      "f": "Your provider sets your dose"
     }
   },
   "testosterone-women": {
@@ -1130,7 +1105,7 @@
     ],
     "dose": {
       "v": null,
-      "f": "Every night; your provider sets the dose"
+      "f": "Your provider sets your dose"
     }
   },
   "vaginal-estrogen": {
@@ -1155,7 +1130,7 @@
     ],
     "dose": {
       "v": null,
-      "f": "Twice a week at bedtime"
+      "f": "Your provider sets your dose"
     }
   }
 }

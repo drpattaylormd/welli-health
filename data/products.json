@@ -1077,7 +1077,7 @@
     ],
     "compounded": true,
     "pharmacy": "Strive / Optimal Balance",
-    "rxLine": "Compounded bremelanotide (PT-141) 10 mg/mL nasal spray, 1 mg per spray"
+    "rxLine": "Compounded bremelanotide (PT-141) nasal spray,"
   },
   {
     "slug": "pt-141-troche",
@@ -1200,7 +1200,7 @@
       {
         "title": "How to Use It",
         "body": [
-          "Inject 1.5 mg under the skin of the belly or thigh, 30 to 60 minutes before sexual activity, as needed.",
+          "Inject under the skin of the belly or thigh, 30 to 60 minutes before sexual activity, as needed.",
           "No more than 1 dose in a day, and no more than 8 doses a month.",
           "You get full instructions. Nausea and flushing are common, mostly with the first doses."
         ]
@@ -1251,7 +1251,7 @@
     ],
     "compounded": true,
     "pharmacy": "Optimal Balance",
-    "rxLine": "Compounded bremelanotide (PT-141) 2 mg/mL injection for subcutaneous use"
+    "rxLine": "Compounded bremelanotide (PT-141) injection for subcutaneous use"
   },
   {
     "slug": "oxytocin",
@@ -1337,7 +1337,7 @@
     ],
     "compounded": true,
     "pharmacy": "Strive / Optimal Balance",
-    "rxLine": "Compounded oxytocin 100 IU/mL nasal spray"
+    "rxLine": "Compounded oxytocin nasal spray"
   },
   {
     "slug": "rapid-response",
