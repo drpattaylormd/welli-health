@@ -5,6 +5,7 @@
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
+import { execFileSync } from "child_process";
 import { renderHow, HOW_CSS } from "./scripts/how.mjs";
 import { renderCompare, COMPARE_CSS } from "./scripts/compare.mjs";
 import { loadPosts, isPublished, denverToday, fmtDate, renderMarkdown, brokenLinks, CATEGORIES } from "./scripts/journal.mjs";
@@ -18,6 +19,14 @@ const CONSULT_URL = "https://cal.com/drpattaylor/consult";
 const KIT_PARTNER_FORM_ID = "10354254";
 // Unlisted journal previews (drafts, future and TBD dates) live at journal/preview/<PREVIEW_TOKEN>/.
 const PREVIEW_TOKEN = "28531db8179e2824";
+// IndexNow key for Bing, Yandex and others. docs/<key>.txt holds it; the daily workflow pings new post URLs.
+const INDEXNOW_KEY = "4d5f82f5e7cec3975f5a68e1a8c65ad5";
+// Care is available in all 50 states. Testosterone Replacement Therapy (TRT) only is limited to these states (38 incl. DC).
+const TRT_STATES = ["Arizona", "Arkansas", "California", "Colorado", "Connecticut", "Delaware", "District of Columbia", "Florida",
+  "Georgia", "Idaho", "Illinois", "Iowa", "Kansas", "Kentucky", "Louisiana", "Maine", "Michigan", "Minnesota", "Mississippi",
+  "Montana", "Nebraska", "New Hampshire", "New Jersey", "North Carolina", "North Dakota", "Ohio", "Oklahoma", "Pennsylvania",
+  "South Dakota", "Tennessee", "Texas", "Utah", "Vermont", "Virginia", "Washington", "West Virginia", "Wisconsin", "Wyoming"];
+const isTRT = (p) => p.category === "Testosterone Replacement Therapy"; // men's TRT only, not testosterone for women
 const CONSULT_BTN = `<a class="btn btn-sky" href="${CONSULT_URL}" target="_blank" rel="noopener">Book a consult</a>`;
 const LOGO = fs.readFileSync(path.join(ROOT, "assets/brand/welli.svg"), "utf8").trim().replace("<svg ", '<svg class="logo-welli" role="img" aria-label="Welli" ');
 
@@ -93,13 +102,46 @@ function footerTreatments(root) {
   return GROUPS.map((g) => `          <li><a href="${root}treatments/#${g.id}">${esc(g.title)}</a></li>`).join("\n");
 }
 
-const SITEMAP = []; // canonical URLs of every public page, for sitemap.xml
-// The whole site stays noindex until the owner approves launch. Preview pages are always noindex.
-const SITE_ROBOTS = "noindex, nofollow";
-function page(layout, { root, title, description, canonical, content, isIndex, isJournal, head = "", ogType = "website", ogImage = "assets/video/hero-poster.jpg", unlisted, robots = SITE_ROBOTS }) {
-  if (!unlisted) SITEMAP.push(canonical);
+const SITEMAP = []; // { url, lastmod } of every public page, for sitemap.xml
+const META_ISSUES = [];
+// Last commit date (YYYY-MM-DD) of the given source paths; today if they have uncommitted changes or git is missing.
+// The daily workflow checks out full history (fetch-depth: 0) so this stays stable between publishes.
+function gitDate(paths) {
+  try {
+    if (execFileSync("git", ["status", "--porcelain", "--", ...paths], { cwd: ROOT, encoding: "utf8" }).trim()) return denverToday();
+    return execFileSync("git", ["log", "-1", "--format=%cs", "--", ...paths], { cwd: ROOT, encoding: "utf8" }).trim() || denverToday();
+  } catch { return denverToday(); }
+}
+const SOURCE_DATE = gitDate(["templates", "data", "assets", "scripts", "build.mjs"]);
+const maxDate = (...d) => d.filter(Boolean).sort().pop();
+const ldScript = (obj) => `<script type="application/ld+json">${JSON.stringify(obj).replace(/</g, "\\u003c")}</script>`;
+const crumbs = (items) => ({ "@context": "https://schema.org", "@type": "BreadcrumbList",
+  itemListElement: items.map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item })) });
+const webPage = (type, name, description, url) => ({ "@context": "https://schema.org", "@type": type, name, description, url,
+  isPartOf: { "@type": "WebSite", name: "Welli Health", url: SITE_URL + "/" }, publisher: { "@type": "Organization", name: "Welli Health", url: SITE_URL + "/" } });
+// Meta descriptions aim for 140 to 160 characters: add the first set of extra sentences that lands in range.
+function fitDesc(base, extras) {
+  base = base.trim().replace(/([^.!?])$/, "$1.");
+  if (base.length >= 140 && base.length <= 160) return base;
+  if (base.length < 140) {
+    const n = extras.length;
+    for (let mask = 1; mask < 1 << n; mask++) {
+      const t = [base, ...extras.filter((_, i) => mask & (1 << i))].join(" ");
+      if (t.length >= 140 && t.length <= 160) return t;
+    }
+    base = [base, ...extras].join(" ");
+  }
+  const cut = base.slice(0, 157); return cut.slice(0, cut.lastIndexOf(" ")).replace(/[,.;:]$/, "") + "...";
+}
+function page(layout, { root, title, description, canonical, content, isIndex, isJournal, head = "", ogType = "website", ogImage = "assets/video/hero-poster.jpg", unlisted, lastmod = SOURCE_DATE }) {
+  if (!unlisted) {
+    SITEMAP.push({ url: canonical, lastmod });
+    if (title.length > 60) META_ISSUES.push(`title ${title.length} chars: ${title}`);
+    if (description.length < 140 || description.length > 160) META_ISSUES.push(`description ${description.length} chars on ${canonical}`);
+  }
   return fill(layout, {
-    root, title: esc(title), description: esc(description), canonical: esc(canonical), content, head, robots,
+    root, title: esc(title), description: esc(description), canonical: esc(canonical), content, head,
+    robotsMeta: unlisted ? '<meta name="robots" content="noindex, nofollow, noarchive">\n' : "",
     ogType, ogImage: esc(`${SITE_URL}/${ogImage}`),
     consultUrl: CONSULT_URL, logo: LOGO, year: String(new Date().getFullYear()),
     footerTreatments: footerTreatments(root),
@@ -139,6 +181,11 @@ function productHtml(tpl, p, root) {
     name: esc(p.name), shortName: esc(p.shortName || p.name), subhead: esc(p.subhead),
     audienceNote: p.audienceNote ? `      <p class="audience">${esc(p.audienceNote)}</p>` : "",
     intake: esc(p.intake),
+    stateNote: isTRT(p) ? `      <details class="state-note">
+        <summary>Available in select states</summary>
+        <p>Testosterone Replacement Therapy is available in these ${TRT_STATES.length} states:</p>
+        <ul>${TRT_STATES.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>
+      </details>` : "",
     accordions, benefits, usage, contraindications, how, compare,
     safety: esc(p.safety),
     safetyExtra: p.safetyExtra ? `      <p>${esc(p.safetyExtra)}</p>` : "",
@@ -203,21 +250,30 @@ function main() {
   const T = path.join(DIST, "treatments");
   for (const p of products) {
     const root = "../../";
+    const canonical = `${SITE_URL}/treatments/${p.slug}/`;
+    const title = `${p.name} | Welli Health`;
+    const description = fitDesc(p.description || p.subhead, [
+      isTRT(p) ? "Offered in select states after a consult with a licensed clinician." : "Start with a consult with a licensed clinician in your state.",
+      "Protocols built by a board-certified physician.", "Care by telehealth.", "From Welli Health.",
+    ]);
+    const head = [ldScript(webPage("WebPage", p.name, description, canonical)),
+      ldScript(crumbs([["Home", SITE_URL + "/"], ["Treatments", SITE_URL + "/treatments/"], [p.name, canonical]]))].join("\n");
     const html = page(layout, {
-      root,
-      title: `${p.name} | Welli Health`,
-      description: p.description || p.subhead,
-      canonical: `${SITE_URL}/treatments/${p.slug}/`,
+      root, title, description, canonical, head, ogImage: p.image,
       content: productHtml(productTpl, p, root),
     });
     fs.mkdirSync(path.join(T, p.slug), { recursive: true });
     fs.writeFileSync(path.join(T, p.slug, "index.html"), futureCta(html));
   }
 
+  const treatDesc = fitDesc("Physician-led treatments for metabolic health, recovery, energy, hormones, sexual health, and hair.", [
+    "Every plan starts with a consult.", "Care is available in all 50 states.", "From Welli Health."]);
   fs.writeFileSync(path.join(T, "index.html"), page(layout, {
     root: "../",
     title: "Treatments | Welli Health",
-    description: "Physician-led treatments for metabolic health, recovery, cellular energy, hormones, and more.",
+    description: treatDesc,
+    head: [ldScript(webPage("CollectionPage", "Treatments", treatDesc, `${SITE_URL}/treatments/`)),
+      ldScript(crumbs([["Home", SITE_URL + "/"], ["Treatments", SITE_URL + "/treatments/"]]))].join("\n"),
     canonical: `${SITE_URL}/treatments/`,
     content: indexHtml(indexTpl, products),
     isIndex: true,
@@ -249,20 +305,28 @@ function main() {
     const faq = faqs.map(([q, a]) => `        <details name="bt-faq"><summary>${esc(q)}<span class="plus" aria-hidden="true"></span></summary><div class="acc-body"><p>${esc(a)}</p></div></details>`).join("\n");
     const content = fill(read("templates/blood-testing.html"), { root, count: String(count), groups, faq, consultUrl: CONSULT_URL });
     if (/[\u2014\u2013]/.test(content)) throw new Error("blood-testing: em or en dash in copy");
-    const html = page(layout, { root, title: "At-Home Blood Testing | Welli Health",
-      description: `Collect your blood test at home with the press of a button. Your provider orders from ${count} biomarkers to fit your care.`,
-      canonical: `${SITE_URL}/treatments/blood-testing/`, content });
+    const btUrl = `${SITE_URL}/treatments/blood-testing/`;
+    const btDesc = fitDesc(`Collect your blood test at home with the press of a button. Your provider orders from ${count} biomarkers to fit your care.`,
+      ["A clinician reviews every result.", "Available nationwide.", "From Welli Health."]);
+    const html = page(layout, { root, title: "At-Home Blood Testing | Welli Health", description: btDesc, canonical: btUrl, content,
+      ogImage: "assets/products/blood-testing.jpg",
+      head: [ldScript(webPage("WebPage", "At-Home Blood Testing", btDesc, btUrl)),
+        ldScript(crumbs([["Home", SITE_URL + "/"], ["Treatments", SITE_URL + "/treatments/"], ["At-Home Blood Testing", btUrl]]))].join("\n") });
     fs.mkdirSync(path.join(T, "blood-testing"), { recursive: true });
     fs.writeFileSync(path.join(T, "blood-testing", "index.html"), futureCta(html));
   }
 
   // Consult page (docs/consult/), so journal posts can link to /consult/
+  const CONSULT_DESC = fitDesc("A physician-led video consult that reviews your goals, health history, and labs. It may or may not lead to a prescription.",
+    ["Available in all 50 states.", "Book online.", "From Welli Health."]);
   {
     const root = "../";
     fs.mkdirSync(path.join(DIST, "consult"), { recursive: true });
     fs.writeFileSync(path.join(DIST, "consult", "index.html"), page(layout, {
       root, title: "Book a consult | Welli Health",
-      description: "A physician-led consult that reviews your goals, health history, and labs. It may or may not lead to a prescription.",
+      description: CONSULT_DESC, ogImage: "assets/photos/clinic-calm.jpg",
+      head: [ldScript(webPage("WebPage", "Book a consult", CONSULT_DESC, `${SITE_URL}/consult/`)),
+        ldScript(crumbs([["Home", SITE_URL + "/"], ["Book a consult", `${SITE_URL}/consult/`]]))].join("\n"),
       canonical: `${SITE_URL}/consult/`, content: fill(read("templates/consult.html"), { root, consultUrl: CONSULT_URL }),
     }));
   }
@@ -286,31 +350,40 @@ ${live.slice(0, 3).map((p) => postCard(p, "./")).join("\n")}
     </div>
   </div>
 </section>` : "";
+  const HOME_DESC = fitDesc("Welli Health helps coaches and personal trainers bring physician-led care and at-home labs to their clients.",
+    ["Care in all 50 states.", "Protocols built by a board-certified physician.", "Book a consult."]);
   fs.writeFileSync(path.join(DIST, "index.html"), page(layout, {
     root: "./",
-    title: "Welli Health | Physician-led care for coaches and their clients",
-    description: "Welli Health is built to help coaches and personal trainers bring personalized, physician-led optimization to their clients.",
+    title: "Welli Health | Physician-led care for coaching clients",
+    description: HOME_DESC, lastmod: maxDate(SOURCE_DATE, live[0] && live[0].date),
+    head: [ldScript({ "@context": "https://schema.org", "@type": "Organization", name: "Welli Health", url: SITE_URL + "/",
+      logo: `${SITE_URL}/assets/brand/favicon.svg`, description: HOME_DESC }),
+      ldScript({ "@context": "https://schema.org", "@type": "WebSite", name: "Welli Health", url: SITE_URL + "/" })].join("\n"),
     canonical: `${SITE_URL}/`, ogImage: "assets/photos/coach-1.jpg",
     content: fill(read("templates/home.html"), { root: "./", consultUrl: CONSULT_URL, partnerForm: partnerForm(), journalTeaser }),
   }));
 
   fs.writeFileSync(path.join(DIST, "CNAME"), "welli.health\n");
   fs.writeFileSync(path.join(DIST, ".nojekyll"), "");
-  fs.writeFileSync(path.join(DIST, "robots.txt"), "User-agent: *\nDisallow: /\n");
+  fs.writeFileSync(path.join(DIST, "robots.txt"), `User-agent: *\nAllow: /\nDisallow: /journal/preview/\n\nSitemap: ${SITE_URL}/sitemap.xml\n`);
+  fs.writeFileSync(path.join(DIST, `${INDEXNOW_KEY}.txt`), INDEXNOW_KEY);
+  // Google Search Console verification. Must survive every rebuild.
+  fs.writeFileSync(path.join(DIST, "googlef7e7ac6d46108114.html"), "google-site-verification: googlef7e7ac6d46108114.html");
+  const seen = new Set();
   fs.writeFileSync(path.join(DIST, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${[...new Set(SITEMAP)].map((u) => {
-    const post = live.find((p) => u === `${SITE_URL}/journal/${p.slug}/`);
-    return `  <url><loc>${esc(u)}</loc>${post ? `<lastmod>${post.date}</lastmod>` : ""}</url>`;
-  }).join("\n")}
+${SITEMAP.filter((e) => !seen.has(e.url) && seen.add(e.url)).map((e) => `  <url><loc>${esc(e.url)}</loc><lastmod>${e.lastmod}</lastmod></url>`).join("\n")}
 </urlset>
 `);
+  for (const m of META_ISSUES) console.warn("seo: " + m);
 
   // Copy checks on what we wrote (journal posts are the writers' text, so dashes there only warn)
   const html = fs.readdirSync(DIST, { recursive: true }).filter((f) => f.endsWith(".html")).map((f) => [f, fs.readFileSync(path.join(DIST, f), "utf8")]);
   const all = html.map(([, h]) => h).join("");
   if (/Live Vital|livevital|Club Welli/i.test(all)) throw new Error("Live Vital or Club Welli wording left in the output");
   for (const [f, h] of html) {
+    if (/Pat Taylor|Dr\. Taylor|dr-pat-taylor/.test(h) && !/^journal\/(?!category\/)[^/]+\/index\.html$/.test(f) && !f.startsWith("journal/preview/")) throw new Error(`${f}: names the physician outside a journal post`);
+    if (/<meta name="robots"[^>]*noindex/.test(h) && !f.startsWith("journal/preview/")) throw new Error(`${f}: noindex on a public page`);
     if (f.startsWith("journal")) continue;
     if (/[\u2014\u2013]/.test(h)) throw new Error(`${f}: em or en dash in copy`);
     if (/coming soon|waitlist/i.test(h.replace(/<script[\s\S]*?<\/script>/g, ""))) throw new Error(`${f}: "coming soon" or waitlist wording left in the output`);
@@ -337,6 +410,7 @@ ${field("pf-goals", "Your goals for working with Welli Health", '<textarea id="p
 ${field("pf-expect", "What you expect from a partnership", '<textarea id="pf-expect" name="fields[partner_expectations]" rows="4"></textarea>')}
 ${field("pf-ig", "Instagram handle", '<input id="pf-ig" name="fields[instagram]" type="text" placeholder="@yourhandle" autocapitalize="off">')}
 ${field("pf-yt", "YouTube channel", '<input id="pf-yt" name="fields[youtube]" type="text" placeholder="Channel name or link" autocapitalize="off">')}
+      <input type="hidden" name="fields[partner_link]" value="">
       <p class="pf-fine">By applying, you agree that we may contact you by email about the partner program. Coaches never diagnose, prescribe, or give medical advice.</p>
       ${pending ? '<p class="btn btn-sky btn-disabled pf-submit" aria-disabled="true">Applications open soon</p>' : '<button class="btn btn-sky pf-submit" type="submit">Apply to partner</button>'}
     </form>`;
@@ -345,12 +419,25 @@ ${field("pf-yt", "YouTube channel", '<input id="pf-yt" name="fields[youtube]" ty
 // ---------- journal ----------
 const PHOTOS = JSON.parse(read("data/photos.json"));
 const photoAlt = (f) => (PHOTOS[path.basename(f, ".jpg")] || {}).alt || "";
+const catSlug = (name) => name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const catUrl = (key, root) => `${root}journal/category/${catSlug(CATEGORIES.find(([, k]) => k === key)[0])}/`;
+// Category page intros (journal/category/<slug>/). Grade 8, no names.
+const CAT_LEADS = {
+  metabolic: "Blood sugar, insulin, belly fat, and GLP-1 medicines, explained in plain language so you can see what the numbers mean.",
+  longevity: "Habits, tests, and research on how to stay strong, sharp, and well for longer, in plain language.",
+  labs: "Which blood tests matter, what the results mean, and when to ask for more than a standard panel.",
+  strength: "Muscle, protein, and training for a body that stays strong with age, including on GLP-1 medicines.",
+  hormones: "Menopause, testosterone, PMOS, and hormone therapy, with what the research shows and what it does not.",
+  peptides: "An honest look at peptides: what they are, what the human research shows, and what is still unknown.",
+  brain: "Brain fog, memory, and dementia risk, with the habits and care that research links to a sharper brain.",
+  coaches: "Guides for coaches and personal trainers on scope of practice, labs, hormones, and working with physicians.",
+};
 const postUrl = (p, root, preview) => `${root}journal/${preview ? `preview/${PREVIEW_TOKEN}/` : ""}${p.slug}/`;
 const dot = '<span class="jr-dot" aria-hidden="true">&middot;</span>';
 
 function postCard(p, root, { preview, featured, cls = "" } = {}) {
   return `      <a class="jr-card${featured ? " is-featured" : ""}${cls}" href="${postUrl(p, root, preview)}" data-cat="${p.catKey}">
-        <span class="jr-media"><img src="${root}${p.photo}" alt="" loading="lazy" width="1600" height="1067"></span>
+        <span class="jr-media"><img src="${root}${p.photo}" alt="${esc(photoAlt(p.photo))}" loading="lazy" width="1600" height="1067"></span>
         <span class="jr-meta">${esc(p.catName)} ${dot} ${p.minutes} min read</span>
         <h3>${esc(p.title)}</h3>
         <p>${esc(p.description)}</p>${preview ? `\n        <span class="jr-status">${esc(statusOf(p))}</span>` : ""}
@@ -368,6 +455,14 @@ function buildJournal(layout, live, pending, today) {
   const tpl = read("templates/journal.html");
   const feedLink = (root) => `<link rel="alternate" type="application/rss+xml" title="The Welli Health Journal" href="${root}journal/feed.xml">`;
 
+  const liveCats = CATEGORIES.filter(([, k]) => live.some((p) => p.catKey === k));
+  const catMap = (root) => JSON.stringify(Object.fromEntries(liveCats.map(([, k]) => [k, catUrl(k, root)])));
+  const chipsHtml = (root, current) => live.length ? `    <nav class="jr-chips" aria-label="Browse by topic">
+      <a class="jr-chip" href="${root}journal/"${current ? "" : ' aria-current="page"'}>All</a>
+${liveCats.map(([n, k]) => `      <a class="jr-chip" href="${catUrl(k, root)}"${current === k ? ' aria-current="page"' : ""}>${esc(n)}</a>`).join("\n")}
+    </nav>` : "";
+  const JOURNAL_LEAD = "Plain-language articles on metabolic health, labs, hormones, strength, and longevity, from our physician team.";
+
   // Index
   {
     const root = "../";
@@ -375,26 +470,44 @@ function buildJournal(layout, live, pending, today) {
     const featured = feat.length ? `<section class="jr-featured" aria-label="Featured articles">
   <div class="wrap jr-feat-grid">
 ${feat.map((p, i) => `    <a class="jr-feature${i === 0 ? " jr-feature-lg" : ""}" href="${postUrl(p, root)}">
-      <img src="${root}${p.photo}" alt="" ${i === 0 ? "" : 'loading="lazy" '}width="1600" height="1067">
+      <img src="${root}${p.photo}" alt="${esc(photoAlt(p.photo))}" ${i === 0 ? "" : 'loading="lazy" '}width="1600" height="1067">
       <span class="jr-feature-copy"><span class="jr-meta">Featured ${dot} ${esc(p.catName)}</span><span class="jr-feature-title">${esc(p.title)}</span>${i === 0 ? `<span class="jr-feature-dek">${esc(p.description)}</span>` : ""}</span>
     </a>`).join("\n")}
   </div>
 </section>` : "";
-    const chips = live.length ? `    <div class="jr-chips" role="group" aria-label="Filter by category">
-      <button class="jr-chip" type="button" data-cat="all" aria-pressed="true">All</button>
-${CATEGORIES.map(([n, k]) => `      <button class="jr-chip" type="button" data-cat="${k}" aria-pressed="false">${esc(n)}</button>`).join("\n")}
-    </div>` : "";
     const content = fill(tpl, {
       eyebrow: "The Welli Health Journal", heading: "Clear answers on health, from a physician",
-      lead: "Plain-language articles on metabolic health, labs, hormones, strength, and longevity, written by Dr. Pat Taylor, MD.",
-      featured, chips, cards: live.map((p) => postCard(p, root, { featured: feat.includes(p) })).join("\n"),
+      lead: JOURNAL_LEAD,
+      featured, chips: chipsHtml(root, null), cards: live.filter((p) => !feat.includes(p)).map((p) => postCard(p, root)).join("\n"),
       emptyHidden: live.length ? " hidden" : "", emptyText: live.length ? "No articles in this category yet." : "The first articles are on their way. Check back soon.",
-      consultUrl: CONSULT_URL,
+      consultUrl: CONSULT_URL, catMap: catMap(root),
     });
+    const desc = fitDesc(JOURNAL_LEAD, ["Written for adults and the coaches who train them.", "New articles every day.", "From Welli Health."]);
     fs.writeFileSync(path.join(J, "index.html"), page(layout, {
-      root, title: "The Welli Health Journal | Welli Health", isJournal: true, head: feedLink(root),
-      description: "Plain-language articles on metabolic health, labs, hormones, strength, and longevity, written by Dr. Pat Taylor, MD.",
-      canonical: `${SITE_URL}/journal/`, content,
+      root, title: "The Welli Health Journal | Health articles", isJournal: true, description: desc,
+      head: [feedLink(root), ldScript(webPage("CollectionPage", "The Welli Health Journal", desc, `${SITE_URL}/journal/`)),
+        ldScript(crumbs([["Home", SITE_URL + "/"], ["Journal", `${SITE_URL}/journal/`]]))].join("\n"),
+      canonical: `${SITE_URL}/journal/`, content, lastmod: maxDate(SOURCE_DATE, live[0] && live[0].date),
+    }));
+  }
+
+  // Category pages (journal/category/<slug>/), indexable
+  for (const [name, key] of liveCats) {
+    const root = "../../../";
+    const inCat = live.filter((p) => p.catKey === key);
+    const url = `${SITE_URL}/journal/category/${catSlug(name)}/`;
+    const content = fill(tpl, {
+      eyebrow: "The Welli Health Journal", heading: name, lead: CAT_LEADS[key] || JOURNAL_LEAD,
+      featured: "", chips: chipsHtml(root, key), cards: inCat.map((p) => postCard(p, root)).join("\n"),
+      emptyHidden: " hidden", emptyText: "", consultUrl: CONSULT_URL, catMap: "{}",
+    });
+    const desc = fitDesc(CAT_LEADS[key] || JOURNAL_LEAD, ["From the Welli Health Journal.", "Plain-language articles from our physician team.", "Updated often."]);
+    fs.mkdirSync(path.join(J, "category", catSlug(name)), { recursive: true });
+    fs.writeFileSync(path.join(J, "category", catSlug(name), "index.html"), page(layout, {
+      root, title: `${name} | Welli Health Journal`, isJournal: true, description: desc, canonical: url, content,
+      lastmod: maxDate(SOURCE_DATE, inCat[0].date),
+      head: [feedLink(root), ldScript(webPage("CollectionPage", name, desc, url)),
+        ldScript(crumbs([["Home", SITE_URL + "/"], ["Journal", `${SITE_URL}/journal/`], [name, url]]))].join("\n"),
     }));
   }
 
@@ -420,31 +533,40 @@ ${related.map((o) => postCard(o, root)).join("\n")}
     </div>
   </div>
 </section>` : "";
+    const sameCat = others.filter((o) => o.catKey === p.catKey).slice(0, 5);
+    const moreHtml = live.some((o) => o.catKey === p.catKey) ? `<nav class="section post-more" aria-labelledby="more-h">
+  <div class="wrap post-narrow">
+    <h2 id="more-h">More in ${esc(p.catName)}</h2>
+${sameCat.length ? `    <ul>${sameCat.map((o) => `<li><a href="${postUrl(o, root)}">${esc(o.title)}</a></li>`).join("")}</ul>\n` : ""}    <p><a class="textlink" href="${catUrl(p.catKey, root)}">All ${esc(p.catName)} articles</a></p>
+  </div>
+</nav>` : "";
     const image = `${SITE_URL}/${p.photo}`;
+    const modified = p.date ? maxDate(p.date, gitDate([path.join("content/blog", p.file)])) : null;
     const ld = {
       "@context": "https://schema.org", "@type": "Article", headline: p.title, description: p.description,
-      image: [image], ...(p.date ? { datePublished: p.date, dateModified: p.date } : {}),
+      image: [image], ...(p.date ? { datePublished: p.date, dateModified: modified } : {}),
       author: { "@type": "Person", name: "Dr. Pat Taylor, MD", jobTitle: "Physician" },
       publisher: { "@type": "Organization", name: "Welli Health", url: SITE_URL, logo: { "@type": "ImageObject", url: `${SITE_URL}/assets/brand/favicon.svg` } },
       mainEntityOfPage: { "@type": "WebPage", "@id": canonical }, articleSection: p.catName,
     };
     const head = [
-      `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>`,
+      ldScript(ld),
+      ldScript(crumbs([["Home", SITE_URL + "/"], ["Journal", `${SITE_URL}/journal/`], [p.catName, `${SITE_URL}/journal/category/${catSlug(p.catName)}/`], [p.title, canonical]])),
       p.date ? `<meta property="article:published_time" content="${p.date}">` : "",
       `<meta property="article:section" content="${esc(p.catName)}">`,
       feedLink(root),
     ].filter(Boolean).join("\n");
     const content = fill(read("templates/post.html"), {
       root, previewBar: preview ? `<div class="preview-bar" role="note">Preview only. ${esc(statusOf(p))}. Not listed on the site. <a href="../">All previews</a></div>\n` : "",
-      catKey: p.catKey, catName: esc(p.catName), title: esc(p.title), description: esc(p.description),
+      catHref: preview ? `${root}journal/` : catUrl(p.catKey, root), catName: esc(p.catName), title: esc(p.title), description: esc(p.description),
       dateHtml: p.date ? `<time datetime="${p.date}">${fmtDate(p.date)}</time>` : "Date to be set",
-      minutes: String(p.minutes), photo: p.photo, photoAlt: esc(photoAlt(p.photo)), body, related: relatedHtml,
+      minutes: String(p.minutes), photo: p.photo, photoAlt: esc(photoAlt(p.photo)), body, related: (preview ? "" : moreHtml + "\n") + relatedHtml,
     });
     const dir = preview ? path.join(J, "preview", PREVIEW_TOKEN, p.slug) : path.join(J, p.slug);
     fs.mkdirSync(dir, { recursive: true });
     fs.writeFileSync(path.join(dir, "index.html"), page(layout, {
-      root, title: `${p.title} | The Welli Health Journal`, description: p.description, canonical, head, isJournal: true,
-      ogType: "article", ogImage: p.photo, content, unlisted: preview, robots: preview ? "noindex, nofollow, noarchive" : undefined,
+      root, title: (p.title + " | Welli Health").length <= 60 ? `${p.title} | Welli Health` : p.title, description: p.description, canonical, head, isJournal: true,
+      ogType: "article", ogImage: p.photo, content, unlisted: preview, lastmod: modified || undefined,
     }));
   };
   for (const p of live) writePost(p, false);
@@ -462,7 +584,7 @@ ${rows}
     fs.mkdirSync(path.join(J, "preview", PREVIEW_TOKEN), { recursive: true });
     fs.writeFileSync(path.join(J, "preview", PREVIEW_TOKEN, "index.html"), page(layout, {
       root, title: "Journal previews | Welli Health", description: "Unlisted previews.", canonical: `${SITE_URL}/journal/`,
-      content, unlisted: true, robots: "noindex, nofollow, noarchive", isJournal: true,
+      content, unlisted: true, isJournal: true,
     }));
   }
 
@@ -474,7 +596,7 @@ ${rows}
   <title>The Welli Health Journal</title>
   <link>${SITE_URL}/journal/</link>
   <atom:link href="${SITE_URL}/journal/feed.xml" rel="self" type="application/rss+xml"/>
-  <description>Plain-language articles on metabolic health, labs, hormones, strength, and longevity, written by Dr. Pat Taylor, MD.</description>
+  <description>Plain-language articles on metabolic health, labs, hormones, strength, and longevity, from our physician team.</description>
   <language>en-us</language>
 ${live.slice(0, 30).map((p) => `  <item>
     <title>${esc(p.title)}</title>

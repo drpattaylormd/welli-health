@@ -240,7 +240,7 @@ h3 { font-weight: 600; letter-spacing: -0.01em; }
 
 /* Trust strip */
 .wh-trust { background: var(--cream); border-bottom: 1px solid var(--line); }
-.wh-trust ul { padding: 22px 0; gap: 12px 48px; font-size: 12px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-2); }
+.wh-trust ul { padding: 22px 0; gap: 12px 32px; font-size: 12px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-2); }
 .wh-trust li::before { width: 5px; height: 5px; background: var(--cerulean); margin-right: 14px; vertical-align: 2px; }
 
 /* Shared head row (title left, link right) */
@@ -476,3 +476,28 @@ ol.wh-steps p { color: var(--ink-2); margin: 0; }
 .nav-links a[aria-current="page"] { border-bottom: 0; padding-bottom: 12px; text-decoration: underline; text-underline-offset: 8px; text-decoration-thickness: 1px; }
 .cmp-here, .bt-tag, .bt-r-name { font-size: 12px !important; }
 .cmp-chip { min-height: 40px; }
+
+/* Journal topic chips are links to the category pages */
+a.jr-chip { display: inline-flex; align-items: center; text-decoration: none; }
+.jr-chip[aria-current="page"] { background: var(--cobalt); border-color: var(--cobalt); color: var(--cream); }
+
+/* More in <category> (journal posts) */
+.post-more { padding-top: 8px; padding-bottom: 8px; }
+.post-more h2 { font-size: clamp(24px, 3vw, 30px); margin-bottom: 14px; }
+.post-more ul { margin: 0 0 14px; padding-left: 20px; }
+.post-more li { margin: 6px 0; }
+.post-more a { overflow-wrap: anywhere; }
+
+/* TRT state availability under the consult button */
+.state-note { margin: -8px 0 28px; font-size: 14px; color: var(--ink-2); }
+.state-note summary { cursor: pointer; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; width: fit-content; }
+.state-note p { margin: 10px 0 6px; }
+.state-note ul { margin: 0; padding: 0; list-style: none; columns: 2; column-gap: 24px; }
+.state-note li { padding: 2px 0; break-inside: avoid; }
+@media (min-width: 700px) { .state-note ul { columns: 3; } }
+
+/* Partner link (after the coach partner form is sent) */
+.pl-label { margin: 22px 0 8px; font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-2); }
+.pl-row { display: flex; gap: 10px; flex-wrap: wrap; }
+.pl-link { flex: 1 1 220px; min-width: 0; font: inherit; font-size: 16px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--cream); color: var(--ink); }
+.pl-note { margin-top: 10px; font-size: 14px; color: var(--muted); }

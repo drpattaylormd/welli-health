@@ -5,8 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{title}}</title>
 <meta name="description" content="{{description}}">
-<meta name="robots" content="{{robots}}">
-{{head}}
+{{robotsMeta}}{{head}}
 <link rel="canonical" href="{{canonical}}">
 <meta property="og:title" content="{{title}}">
 <meta property="og:description" content="{{description}}">
@@ -15,6 +14,9 @@
 <meta property="og:image" content="{{ogImage}}">
 <meta property="og:site_name" content="Welli Health">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{title}}">
+<meta name="twitter:description" content="{{description}}">
+<meta name="twitter:image" content="{{ogImage}}">
 <meta name="theme-color" content="#F7F2E8">
 <link rel="icon" href="{{root}}assets/brand/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -23,7 +25,7 @@
 <link rel="stylesheet" href="{{root}}assets/site.css">
 <link rel="stylesheet" href="{{root}}assets/welli.css">
 </head>
-<body>
+<body data-consult="{{consultUrl}}">
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="{{root}}" aria-label="Welli Health home">{{logo}}<span class="brand-sub">Health</span></a>
@@ -47,7 +49,7 @@
     <div class="footer-grid">
       <div>
         <a class="brand footer-brand" href="{{root}}" aria-label="Welli Health home">{{logo}}<span class="brand-sub">Health</span></a>
-        <p>Physician-led optimization for the clients of coaches and personal trainers, by telehealth, with medical direction by Dr. Pat Taylor, MD.</p>
+        <p>Physician-led optimization for the clients of coaches and personal trainers, by telehealth. Protocols built by a board-certified physician. Care from a clinician licensed in your state.</p>
       </div>
       <div>
         <h4>Treatments</h4>

@@ -24,25 +24,10 @@
   </div>
 </section>
 <script>
-/* Category chips: filter the grid. "All" also shows the featured block. */
+/* Old ?cat= links go to the category page. */
 (function () {
-  var chips = document.querySelectorAll('.jr-chip'); if (!chips.length) return;
-  var cards = document.querySelectorAll('#jr-grid .jr-card'), feat = document.querySelector('.jr-featured'), empty = document.getElementById('jr-empty');
-  function set(cat) {
-    var shown = 0;
-    chips.forEach(function (c) { c.setAttribute('aria-pressed', String(c.getAttribute('data-cat') === cat)); });
-    cards.forEach(function (el) {
-      var on = cat === 'all' ? !el.classList.contains('is-featured') : el.getAttribute('data-cat') === cat;
-      el.hidden = !on; if (on) shown++;
-    });
-    if (feat) feat.hidden = cat !== 'all';
-    if (empty) empty.hidden = shown > 0 || (cat === 'all' && feat);
-  }
-  chips.forEach(function (c) { c.addEventListener('click', function () {
-    var cat = c.getAttribute('data-cat'); set(cat);
-    history.replaceState(null, '', cat === 'all' ? location.pathname : '?cat=' + cat);
-  }); });
   var q = new URLSearchParams(location.search).get('cat');
-  set(q && document.querySelector('.jr-chip[data-cat="' + q + '"]') ? q : 'all');
+  var map = {{catMap}};
+  if (q && map[q]) location.replace(map[q]);
 })();
 </script>

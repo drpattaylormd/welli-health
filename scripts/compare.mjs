@@ -42,7 +42,7 @@ export function renderCompare({ tabs, dims = [], set, bySlug, root, current, int
       const r = x.ratings || {};
       const data = tdims.map((d) => ` data-r-${d.id}="${r[d.id] ?? -1}"${topOf[d.id] === slug ? ` data-top-${d.id}="1"` : ""}`).join("");
       return `<article class="cmp-card${me ? " is-current" : ""}" data-i="${i}"${data}>
-        <div class="cmp-img"><img src="${root}${esc(p.image)}" alt="" loading="lazy" width="1024" height="1024"><span class="cmp-rank" hidden></span></div>
+        <div class="cmp-img"><img src="${root}${esc(p.image)}" alt="${esc(p.imageAlt || p.name)}" loading="lazy" width="1024" height="1024"><span class="cmp-rank" hidden></span></div>
         <div class="cmp-body">
           ${me ? '<span class="cmp-here">You are viewing</span>' : ""}
           <h3>${me ? esc(p.name) : `<a class="cmp-name" href="${root}treatments/${slug}/">${esc(p.name)}<span class="cmp-arrow" aria-hidden="true">&rarr;</span></a>`}</h3>

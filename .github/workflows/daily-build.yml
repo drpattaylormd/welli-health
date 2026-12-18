@@ -1,4 +1,5 @@
 # Daily publish: rebuilds docs/ at 6 am Mountain Standard Time so journal posts dated today go live.
+# After a successful push, new post URLs are sent to IndexNow (best effort, never fails the job).
 name: Daily build
 on:
   schedule:
@@ -14,6 +15,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Full history so build.mjs can date sitemap lastmod from the last source commit.
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 20
@@ -22,13 +26,36 @@ jobs:
       - name: Build
         run: TZ=America/Denver node build.mjs
       - name: Commit and push if docs/ changed
+        id: publish
         run: |
           git add -A docs
           if git diff --cached --quiet -- docs; then
             echo "No changes to docs/"
             exit 0
           fi
+          # Published posts that are new in this build (not previews, not category pages)
+          git diff --cached --name-only --diff-filter=A -- 'docs/journal/*/index.html' \
+            | grep -Ev '^docs/journal/(preview|category)/' \
+            | sed -E 's#^docs/(.*)index\.html$#https://welli.health/\1#' > "$RUNNER_TEMP/new-urls.txt" || true
           git config user.name "Welli Bot"
           git config user.email "welli-bot@users.noreply.github.com"
           git commit -m "Daily publish"
           git push
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+      - name: Ping IndexNow with new post URLs
+        if: steps.publish.outputs.pushed == 'true'
+        continue-on-error: true
+        run: |
+          set +e
+          URLS="$RUNNER_TEMP/new-urls.txt"
+          if [ ! -s "$URLS" ]; then echo "No new post URLs"; exit 0; fi
+          KEY=$(ls docs | grep -E '^[0-9a-f]{32}\.txt$' | head -1 | sed 's/\.txt$//')
+          if [ -z "$KEY" ]; then echo "No IndexNow key file in docs/"; exit 0; fi
+          # Give GitHub Pages a minute to serve the new pages and the key file.
+          sleep 60
+          LIST=$(sed 's/.*/"&"/' "$URLS" | paste -sd, -)
+          BODY="{\"host\":\"welli.health\",\"key\":\"$KEY\",\"keyLocation\":\"https://welli.health/$KEY.txt\",\"urlList\":[$LIST]}"
+          echo "$BODY"
+          curl -sS -m 30 -o /dev/null -w "IndexNow HTTP %{http_code}\n" -X POST "https://api.indexnow.org/indexnow" \
+            -H "Content-Type: application/json; charset=utf-8" --data "$BODY"
+          exit 0

@@ -35,7 +35,7 @@ export function renderHow(p, how, src, opts) {
     '<div class="how-head"><div><p class="how-eyebrow">How ' + esc(p.name) + ' works</p><h2 class="how-h">' + esc(how.h) + "</h2></div>" +
     '<p class="how-intro">' + esc(how.intro) + "</p></div>" +
     '<div class="how-grid">' + cards +
-    '<div class="how-img"><img src="' + esc(src) + '" alt="' + esc(p.imageAlt || p.name) + '" loading="lazy"></div></div></div>';
+    '<div class="how-img"><img src="' + esc(src) + '" alt="' + esc(p.imageAlt || p.name) + '" loading="lazy" width="1024" height="1024"></div></div></div>';
 }
 
 export const HOW_CSS = `

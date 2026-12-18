@@ -1,2 +1,5 @@
 User-agent: *
-Disallow: /
+Allow: /
+Disallow: /journal/preview/
+
+Sitemap: https://welli.health/sitemap.xml

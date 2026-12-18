@@ -1,4 +1,4 @@
-/* Welli Health site script: phone menu, fade-in on scroll, coach partner form (Kit). */
+/* Welli Health site script: phone menu, fade-in on scroll, coach partner links (?ref=), coach partner form (Kit). */
 (function () {
   /* Phone menu */
   var t = document.querySelector('.nav-toggle'), links = document.getElementById('nav-links');
@@ -21,7 +21,51 @@
     els.forEach(function (el) { if (el.getBoundingClientRect().top < fold) return; el.classList.add('fade'); io.observe(el); });
   }
 
-  /* Coach partner application: posts to the Kit form in the action URL. */
+  /* Coach partner links. A page opened with ?ref=<code> keeps the code for 90 days, and every
+     "Book a consult" link (the booking URL is on <body data-consult>) gets ?metadata[ref]=<code>,
+     which cal.com saves with the booking so it shows the coach. */
+  var REF_RE = /^[a-z0-9-]{3,60}$/, REF_KEY = 'welli_ref', REF_DAYS = 90;
+  function currentRef() {
+    var q = null;
+    try { q = new URLSearchParams(location.search).get('ref'); } catch (e) {}
+    if (q && REF_RE.test(q)) {
+      try { localStorage.setItem(REF_KEY, JSON.stringify({ code: q, expires: Date.now() + REF_DAYS * 864e5 })); } catch (e) {}
+      return q;
+    }
+    try {
+      var saved = JSON.parse(localStorage.getItem(REF_KEY) || 'null');
+      if (saved && REF_RE.test(saved.code) && saved.expires > Date.now()) return saved.code;
+      localStorage.removeItem(REF_KEY);
+    } catch (e) {}
+    return null;
+  }
+  var ref = currentRef(), consult = document.body.getAttribute('data-consult');
+  if (ref && consult) {
+    document.querySelectorAll('a[href^="' + consult + '"]').forEach(function (a) {
+      var h = a.getAttribute('href');
+      if (h.indexOf('metadata[ref]=') > -1) return;
+      a.setAttribute('href', h + (h.indexOf('?') > -1 ? '&' : '?') + 'metadata[ref]=' + ref);
+    });
+  }
+
+  /* Partner link for a new coach: name as letters, digits and hyphens, plus a 4-character random suffix. */
+  function partnerCode(name) {
+    var base = String(name || '').toLowerCase();
+    if (base.normalize) base = base.normalize('NFKD').replace(/[\u0300-\u036f]/g, '');
+    base = base.replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 50).replace(/-+$/, '') || 'coach';
+    var chars = 'abcdefghjkmnpqrstuvwxyz23456789', out = '', r = new Uint32Array(4);
+    if (window.crypto && crypto.getRandomValues) crypto.getRandomValues(r); else for (var j = 0; j < 4; j++) r[j] = Math.floor(Math.random() * 1e9);
+    for (var i = 0; i < 4; i++) out += chars[r[i] % chars.length];
+    return base + '-' + out;
+  }
+  function copyText(text, input, btn) {
+    var ok = function () { btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = 'Copy'; }, 2000); };
+    if (navigator.clipboard && window.isSecureContext) { navigator.clipboard.writeText(text).then(ok, function () { input.select(); }); return; }
+    input.select();
+    try { if (document.execCommand('copy')) ok(); } catch (e) {}
+  }
+
+  /* Coach partner application: posts to the Kit form in the action URL, with the new partner link. */
   document.querySelectorAll('form.partner-form').forEach(function (f) {
     if (f.hasAttribute('data-pending')) {
       f.addEventListener('submit', function (e) { e.preventDefault(); });
@@ -30,9 +74,24 @@
     f.addEventListener('submit', function (e) {
       e.preventDefault();
       if (!f.reportValidity()) return;
+      var nameEl = f.querySelector('[name="fields[first_name]"]');
+      var link = 'https://welli.health/?ref=' + partnerCode(nameEl && nameEl.value);
+      var hidden = f.querySelector('[name="fields[partner_link]"]');
+      if (!hidden) { hidden = document.createElement('input'); hidden.type = 'hidden'; hidden.name = 'fields[partner_link]'; f.appendChild(hidden); }
+      hidden.value = link;
       var btn = f.querySelector('button[type=submit]'); if (btn) { btn.disabled = true; btn.textContent = 'Sending...'; }
       var done = function () {
-        f.outerHTML = '<div class="partner-done" role="status"><h3>Thank you. Your application is in.</h3><p>We review every application and will reach out by email soon.</p></div>';
+        var box = document.createElement('div');
+        box.className = 'partner-done'; box.setAttribute('role', 'status');
+        box.innerHTML = '<h3>Thank you. Your application is in.</h3><p>We review every application and will reach out by email soon.</p>' +
+          '<p class="pl-label" id="pl-label">Your partner link</p>' +
+          '<div class="pl-row"><input class="pl-link" type="text" readonly aria-labelledby="pl-label"><button class="btn btn-sky btn-sm pl-copy" type="button">Copy</button></div>' +
+          '<p class="pl-note">Save this link. We have it on file too.</p>';
+        var input = box.querySelector('.pl-link'), copy = box.querySelector('.pl-copy');
+        input.value = link;
+        input.addEventListener('focus', function () { input.select(); });
+        copy.addEventListener('click', function () { copyText(link, input, copy); });
+        f.parentNode.replaceChild(box, f);
       };
       fetch(f.action, { method: 'POST', body: new FormData(f), mode: 'no-cors' }).then(done, done);
     });
