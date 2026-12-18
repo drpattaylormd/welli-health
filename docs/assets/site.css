@@ -642,8 +642,9 @@ main { padding-top: var(--head); }
 .cmp-cta p { margin: 0; color: var(--ink-2); }
 .btn-disabled { opacity: .55; cursor: default; pointer-events: none; }
 @media (max-width: 640px) {
-  .cmp-tabs { display: flex; width: 100%; }
-  .cmp-tab { flex: 1; font-size: 13px; padding: 8px 10px; }
+  .cmp-tabs { display: flex; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; max-width: 100%; }
+  .cmp-tabs::-webkit-scrollbar { display: none; }
+  .cmp-tab { flex: 0 0 auto; white-space: nowrap; font-size: 14px; padding: 10px 16px; min-height: 42px; }
   .cmp-grid { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 12px; margin: 0 calc(-1 * var(--gutter)); padding: 0 var(--gutter) 6px; }
   .cmp-card { flex: 0 0 78%; scroll-snap-align: start; border-radius: 14px; }
   .cmp-body { padding: 12px 14px 14px; gap: 8px; }
@@ -654,7 +655,9 @@ main { padding-top: var(--head); }
   .cmp-picks { grid-template-columns: 1fr 1fr; }
   .cmp-pick b { font-size: 13.5px; }
   .cmp-sort { flex-wrap: nowrap; overflow-x: auto; margin: 0 calc(-1 * var(--gutter)) 14px; padding: 0 var(--gutter); }
-  .cmp-chip { white-space: nowrap; }
+  .cmp-chip { white-space: nowrap; min-height: 40px; font-size: 14px; }
+  .cmp-name { padding: 6px 0; }
+  .cmp-here { font-size: 12px; }
   .cmp-cta { margin-top: 20px; }
   .cmp-cta p { font-size: 14px; }
 }
