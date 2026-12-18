@@ -1,0 +1,133 @@
+{
+  "note": "Every biomarker Welli can order through its lab panels. Not every test includes every marker; never present this as one panel tested every time (Pat, Nov 11).",
+  "groups": [
+    {
+      "title": "Hormones",
+      "items": [
+        [
+          "Total testosterone",
+          "The total amount of testosterone in your blood."
+        ],
+        [
+          "Free testosterone",
+          "The part of testosterone that is not bound to proteins and is ready for your body to use."
+        ],
+        [
+          "SHBG",
+          "A protein that binds testosterone and affects how much is free."
+        ],
+        [
+          "Estradiol",
+          "The main form of estrogen. Men need some, but too much can cause side effects."
+        ]
+      ],
+      "icon": "hormones"
+    },
+    {
+      "title": "Blood count",
+      "items": [
+        [
+          "Hematocrit",
+          "The share of your blood made up of red blood cells. Testosterone can raise it."
+        ],
+        [
+          "Hemoglobin",
+          "The protein in red blood cells that carries oxygen."
+        ]
+      ],
+      "icon": "blood"
+    },
+    {
+      "title": "Prostate",
+      "items": [
+        [
+          "PSA",
+          "A protein made by the prostate, checked before and during testosterone therapy."
+        ]
+      ],
+      "icon": "shield"
+    },
+    {
+      "title": "Heart and cholesterol",
+      "items": [
+        [
+          "ApoB",
+          "Counts the particles that can build plaque in your arteries."
+        ],
+        [
+          "Lp(a)",
+          "An inherited cholesterol particle linked to heart risk, mostly set by your genes."
+        ],
+        [
+          "Total cholesterol",
+          "All the cholesterol in your blood."
+        ],
+        [
+          "HDL cholesterol",
+          "Often called good cholesterol. It helps clear cholesterol from the blood."
+        ],
+        [
+          "LDL cholesterol",
+          "Often called bad cholesterol. High levels raise heart risk."
+        ],
+        [
+          "VLDL cholesterol",
+          "Carries triglycerides through your blood."
+        ],
+        [
+          "Triglycerides",
+          "A type of fat in your blood, affected by diet, alcohol, and blood sugar."
+        ],
+        [
+          "Cholesterol to HDL ratio",
+          "Compares total cholesterol to HDL as a heart risk measure."
+        ],
+        [
+          "LDL to HDL ratio",
+          "Compares LDL to HDL as a heart risk measure."
+        ]
+      ],
+      "icon": "heart"
+    },
+    {
+      "title": "Metabolism and inflammation",
+      "items": [
+        [
+          "Hemoglobin A1c",
+          "Your average blood sugar over about the last 3 months."
+        ],
+        [
+          "hs-CRP",
+          "A sensitive marker of inflammation linked to heart risk."
+        ]
+      ],
+      "icon": "flame"
+    },
+    {
+      "title": "Liver and kidneys",
+      "items": [
+        [
+          "GGT",
+          "A liver enzyme that can rise with liver stress or alcohol use."
+        ],
+        [
+          "Alkaline phosphatase",
+          "An enzyme from the liver and bones."
+        ],
+        [
+          "Albumin",
+          "The main protein made by your liver. It also helps estimate free testosterone."
+        ],
+        [
+          "Creatinine",
+          "A waste product your kidneys filter out."
+        ],
+        [
+          "eGFR",
+          "An estimate of how well your kidneys filter your blood."
+        ]
+      ],
+      "icon": "flask"
+    }
+  ]
+}

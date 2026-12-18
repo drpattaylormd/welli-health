@@ -1,0 +1,4036 @@
+[
+  {
+    "slug": "testosterone-injections",
+    "name": "Testosterone Injections",
+    "shortName": "Testosterone injections",
+    "category": "Testosterone Replacement Therapy",
+    "form": "Weekly injection",
+    "formatTag": "Weekly injection",
+    "audience": "Men",
+    "audienceNote": "For men.",
+    "intake": "#coming-soon",
+    "image": "assets/products/testosterone-injections.jpg",
+    "imageAlt": "Testosterone injections weekly injection",
+    "subhead": "A weekly shot that restores testosterone to a healthy range, guided by your labs.",
+    "description": "A weekly shot that restores testosterone to a healthy range, guided by your labs.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "Testosterone therapy is used for men with low testosterone and symptoms.",
+          "Common goals are better energy, sex drive, mood, and body composition.",
+          "Results vary. Changes, if they happen, build over weeks to months."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "Testosterone cypionate is a form of testosterone your body uses the same way as its own.",
+          "A weekly shot keeps levels more steady than larger doses spread far apart.",
+          "Outside testosterone can lower your own production and sperm count.",
+          "Treatment starts only after a Welli provider approves it based on your symptoms and lab results."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "You give yourself a small shot once a week at home.",
+          "Your provider shows you how and sets your dose from your labs.",
+          "Keep taking it as directed. Do not change your dose on your own."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Lab results help guide whether this treatment fits you and how it is adjusted.",
+          "Your medication is filled by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Energy and drive",
+        "text": "Is used to help with low energy and low drive linked to low testosterone.",
+        "photo": "assets/photos/w/run-man.jpg",
+        "alt": "Man jogging outdoors in the morning"
+      },
+      {
+        "title": "Strength and body composition",
+        "text": "May help support muscle and body composition alongside training.",
+        "photo": "assets/photos/w/strength-man.jpg",
+        "alt": "Man lifting weights in a gym"
+      },
+      {
+        "title": "Sex drive",
+        "text": "Low testosterone can lower libido. Treatment may help when levels are low.",
+        "photo": "assets/photos/w/couple-home.jpg",
+        "alt": "Couple relaxing together at home"
+      }
+    ],
+    "usage": {
+      "route": "Injection",
+      "frequency": "Once a week",
+      "where": "At home",
+      "included": "Ships discreetly to your door"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. Some Welli medications are compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "Testosterone can raise red blood cell count and lower sperm production. It is not for men who want children soon unless the plan protects fertility.",
+    "contraindications": [
+      "Prostate or breast cancer",
+      "Heart attack or stroke in the last 6 months",
+      "Heart failure that is not well controlled",
+      "Sleep apnea that is not treated",
+      "Polycythemia vera (a blood condition with too many red blood cells)",
+      "Planning to have children soon, unless your plan protects fertility",
+      "Taking a blood thinner or diabetes medicine (tell your provider)"
+    ],
+    "compounded": false,
+    "pharmacy": "Hillstone / Strive"
+  },
+  {
+    "slug": "testosterone-cream",
+    "name": "Testosterone Cream",
+    "shortName": "Testosterone cream",
+    "category": "Testosterone Replacement Therapy",
+    "form": "Daily cream",
+    "formatTag": "Daily cream",
+    "audience": "Men",
+    "audienceNote": "For men.",
+    "intake": "#coming-soon",
+    "image": "assets/products/testosterone-cream.jpg",
+    "imageAlt": "Testosterone Cream daily cream",
+    "subhead": "A daily cream that restores testosterone steadily, no injections needed.",
+    "description": "A daily cream that restores testosterone steadily, no injections needed.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "Testosterone cream is used for men with low testosterone and symptoms.",
+          "Some men prefer a cream over shots.",
+          "Common goals are better energy, sex drive, mood, and body composition. Results vary."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "The cream goes on your skin. Testosterone passes through the skin into your blood.",
+          "Daily use keeps levels fairly steady.",
+          "Outside testosterone can lower your own production and sperm count.",
+          "Treatment starts only after a Welli provider approves it based on your symptoms and lab results."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "Rub the cream on clean, dry skin once a day, where your provider directs.",
+          "Wash your hands after. Cover the area with clothing once it dries.",
+          "Women and children must not touch the skin where you applied it."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Lab results help guide whether this treatment fits you and how it is adjusted.",
+          "Your medication is compounded by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Energy and drive",
+        "text": "Is used to help with low energy and low drive linked to low testosterone.",
+        "photo": "assets/photos/w/swim-man.jpg",
+        "alt": "Man swimming laps in a pool"
+      },
+      {
+        "title": "No needles",
+        "text": "A daily cream is an option for men who do not want shots.",
+        "photo": "assets/photos/w/skin-man.jpg",
+        "alt": "Man doing his skin care routine"
+      },
+      {
+        "title": "Sex drive",
+        "text": "Low testosterone can lower libido. Treatment may help when levels are low.",
+        "photo": "assets/photos/w/couple-home.jpg",
+        "alt": "Couple relaxing together at home"
+      }
+    ],
+    "usage": {
+      "route": "Cream on the skin",
+      "frequency": "Once a day",
+      "where": "At home",
+      "included": "Ships discreetly to your door"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "Testosterone can move to others through skin contact. Keep the area covered and wash your hands after each use.",
+    "contraindications": [
+      "Prostate or breast cancer",
+      "Heart attack or stroke in the last 6 months",
+      "Heart failure that is not well controlled",
+      "Sleep apnea that is not treated",
+      "Polycythemia vera (a blood condition with too many red blood cells)",
+      "Planning to have children soon, unless your plan protects fertility",
+      "Living with a pregnant partner or young children without a plan to prevent skin contact"
+    ],
+    "compounded": true,
+    "pharmacy": "Hillstone / Strive"
+  },
+  {
+    "slug": "enclomiphene",
+    "name": "Enclomiphene",
+    "shortName": "Enclomiphene",
+    "category": "Testosterone Adjunctive Therapy",
+    "form": "Oral capsule",
+    "formatTag": "Oral capsule",
+    "audience": "Men",
+    "audienceNote": "For men.",
+    "intake": "#coming-soon",
+    "image": "assets/products/enclomiphene.jpg",
+    "imageAlt": "Enclomiphene oral capsule",
+    "subhead": "A daily pill that helps your body make more of its own testosterone while protecting fertility.",
+    "description": "A daily pill that helps your body make more of its own testosterone while protecting fertility.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "Enclomiphene is part of Testosterone Adjunctive Therapy.",
+          "It is used for men with low testosterone who want to keep their own production.",
+          "It may help protect sperm production, which matters if you want children."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "Enclomiphene acts on the brain to raise two signals called LH and FSH.",
+          "These signals tell the testes to make more testosterone and sperm.",
+          "It does not add testosterone from outside the body.",
+          "Treatment starts only after a Welli provider approves it based on your symptoms and lab results."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "You take a capsule by mouth, either daily or a few times a week.",
+          "Your provider sets the schedule from your labs.",
+          "It can also be added to testosterone therapy in some plans."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Lab results help guide whether this treatment fits you and how it is adjusted.",
+          "Your medication is compounded by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Your own production",
+        "text": "Is used to raise the testosterone your body makes on its own.",
+        "photo": "assets/photos/w/run-man.jpg",
+        "alt": "Man jogging outdoors in the morning"
+      },
+      {
+        "title": "Fertility-conscious",
+        "text": "May help keep sperm production while treating low testosterone.",
+        "photo": "assets/photos/w/couple-home.jpg",
+        "alt": "Couple relaxing together at home"
+      },
+      {
+        "title": "No needles",
+        "text": "A capsule you take at home, with no shots.",
+        "photo": "assets/photos/w/focus-man.jpg",
+        "alt": "Man working at a laptop"
+      }
+    ],
+    "usage": {
+      "route": "Capsule by mouth",
+      "frequency": "Daily or a few times a week",
+      "where": "At home",
+      "included": "Ships discreetly to your door"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "Enclomiphene is not FDA-approved. It is compounded and prescribed off-label.",
+    "contraindications": [
+      "Prostate or breast cancer",
+      "A pituitary or other brain tumor",
+      "Thyroid or adrenal disease that is not well controlled",
+      "Polycythemia vera (a blood condition with too many red blood cells)",
+      "Active liver disease",
+      "A blood clot or clotting disorder",
+      "Vision changes while taking clomiphene or enclomiphene"
+    ],
+    "compounded": true,
+    "pharmacy": "Hillstone / Strive"
+  },
+  {
+    "slug": "hcg",
+    "name": "HCG",
+    "shortName": "HCG",
+    "category": "Testosterone Adjunctive Therapy",
+    "form": "Injection",
+    "formatTag": "Injection",
+    "audience": "Men",
+    "audienceNote": "For men.",
+    "intake": "#coming-soon",
+    "image": "assets/products/hcg.jpg",
+    "imageAlt": "HCG injection",
+    "subhead": "A twice-weekly shot that keeps your testes active and protects fertility on TRT.",
+    "description": "A twice-weekly shot that keeps your testes active and protects fertility on TRT.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "HCG is part of Testosterone Adjunctive Therapy.",
+          "It is used to support your own testosterone, or alongside testosterone therapy.",
+          "Many men use it to help keep testicular size and sperm production."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "HCG acts like LH, a natural signal from the brain.",
+          "This signal tells the testes to make testosterone and sperm.",
+          "On testosterone therapy, this signal drops. HCG helps fill that gap.",
+          "Treatment starts only after a Welli provider approves it based on your symptoms and lab results."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "You give yourself a small shot under the skin twice a week at home.",
+          "Your provider shows you how and sets your dose.",
+          "Store it as the pharmacy label directs."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Lab results help guide whether this treatment fits you and how it is adjusted.",
+          "Your medication is filled by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Fertility-conscious",
+        "text": "Is used to help keep sperm production during treatment.",
+        "photo": "assets/photos/w/couple-home.jpg",
+        "alt": "Couple relaxing together at home"
+      },
+      {
+        "title": "Testicular function",
+        "text": "May help maintain testicular size on testosterone therapy.",
+        "photo": "assets/photos/w/strength-man.jpg",
+        "alt": "Man lifting weights in a gym"
+      },
+      {
+        "title": "Your own production",
+        "text": "Supports the testosterone your body makes.",
+        "photo": "assets/photos/w/hike-couple.jpg",
+        "alt": "Couple hiking together on a mountain trail"
+      }
+    ],
+    "usage": {
+      "route": "Injection under the skin",
+      "frequency": "Twice a week",
+      "where": "At home",
+      "included": "Ships discreetly to your door"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. Some Welli medications are compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "HCG is FDA-approved for some uses in men. Use with testosterone therapy is off-label.",
+    "contraindications": [
+      "Prostate or breast cancer",
+      "A pituitary or other brain tumor",
+      "Thyroid or adrenal disease that is not well controlled",
+      "Polycythemia vera (a blood condition with too many red blood cells)",
+      "An allergic reaction to HCG"
+    ],
+    "compounded": false,
+    "pharmacy": "Hillstone"
+  },
+  {
+    "slug": "tadalafil",
+    "name": "Tadalafil Daily",
+    "shortName": "Daily tadalafil",
+    "category": "Sexual Health",
+    "form": "Daily tablet",
+    "formatTag": "Daily tablet",
+    "audience": "Men",
+    "audienceNote": "For men.",
+    "intake": "#coming-soon",
+    "image": "assets/products/tadalafil.jpg",
+    "imageAlt": "Tadalafil Daily daily tablet",
+    "subhead": "A low-dose daily tablet that keeps you ready any time, no planning needed.",
+    "description": "A low-dose daily tablet that keeps you ready any time, no planning needed.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "Daily tadalafil is used to treat erectile dysfunction.",
+          "Taking it every day means you do not need to plan around a dose.",
+          "It is also used for urinary symptoms from an enlarged prostate."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "Tadalafil relaxes blood vessels and increases blood flow to the penis.",
+          "You still need sexual stimulation for it to work.",
+          "A small daily dose keeps a steady level in your body."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "Take one tablet by mouth at about the same time each day.",
+          "You can take it with or without food.",
+          "Limit alcohol, which can lower blood pressure further."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is filled by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Ready when you are",
+        "text": "Daily use may let intimacy happen without timing a pill.",
+        "photo": "assets/photos/w/couple-close.jpg",
+        "alt": "Couple embracing close together"
+      },
+      {
+        "title": "Confidence",
+        "text": "Is used to help men get and keep an erection.",
+        "photo": "assets/photos/w/couple-home.jpg",
+        "alt": "Couple relaxing together at home"
+      },
+      {
+        "title": "Urinary symptoms",
+        "text": "Daily tadalafil is also used for an enlarged prostate.",
+        "photo": "assets/photos/w/calm-man.jpg",
+        "alt": "Man relaxing by a window in a quiet room"
+      }
+    ],
+    "usage": {
+      "route": "Tablet by mouth",
+      "frequency": "Once a day",
+      "where": "At home",
+      "included": "Ships discreetly to your door"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. Some Welli medications are compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "Tadalafil is FDA-approved for erectile dysfunction.",
+    "contraindications": [
+      "Taking nitrates (such as nitroglycerin or isosorbide) or riociguat",
+      "Using poppers (amyl nitrite)",
+      "Heart attack or stroke in the last 6 months, or chest pain with activity",
+      "Low blood pressure or fainting spells",
+      "Taking an alpha-blocker or certain HIV or antifungal medicines",
+      "Severe kidney or liver disease",
+      "Past sudden vision loss, or an erection that lasted over 4 hours"
+    ],
+    "compounded": false,
+    "pharmacy": "Hillstone",
+    "rxLine": "Tadalafil 5 mg tablet for men"
+  },
+  {
+    "slug": "sildenafil",
+    "name": "Sildenafil",
+    "shortName": "Sildenafil",
+    "category": "Sexual Health",
+    "form": "As-needed tablet",
+    "formatTag": "As-needed tablet",
+    "audience": "Men",
+    "audienceNote": "For men.",
+    "intake": "#coming-soon",
+    "image": "assets/products/sildenafil.jpg",
+    "imageAlt": "Sildenafil as-needed tablet",
+    "subhead": "An as-needed tablet for firm, reliable erections when you want them.",
+    "description": "An as-needed tablet for firm, reliable erections when you want them.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "Sildenafil is used to treat erectile dysfunction.",
+          "You take it only when you plan to have sex.",
+          "It is one of the most studied ED medicines."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "Sildenafil relaxes blood vessels and increases blood flow to the penis.",
+          "You still need sexual stimulation for it to work.",
+          "It usually lasts about 4 hours."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "Take one tablet on an empty stomach 30 to 60 minutes before sex.",
+          "On the 20 mg or 50 mg strength, your provider may let you take 2 tablets if 1 is not enough.",
+          "A heavy, fatty meal can slow it down.",
+          "Do not take more than one dose in a day."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is filled by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Take it when you need it",
+        "text": "An as-needed option you use only before sex.",
+        "photo": "assets/photos/w/couple-close.jpg",
+        "alt": "Couple embracing close together"
+      },
+      {
+        "title": "Well studied",
+        "text": "Sildenafil has been used for ED for decades.",
+        "photo": "assets/photos/w/consult-man.jpg",
+        "alt": "Man on a video call with his provider"
+      },
+      {
+        "title": "Confidence",
+        "text": "Is used to help men get and keep an erection.",
+        "photo": "assets/photos/w/couple-home.jpg",
+        "alt": "Couple relaxing together at home"
+      }
+    ],
+    "usage": {
+      "route": "Tablet by mouth",
+      "frequency": "As needed, up to once a day",
+      "where": "At home",
+      "included": "Ships discreetly to your door"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. Some Welli medications are compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "Sildenafil is FDA-approved for erectile dysfunction.",
+    "contraindications": [
+      "Taking nitrates (such as nitroglycerin or isosorbide) or riociguat",
+      "Using poppers (amyl nitrite)",
+      "Heart attack or stroke in the last 6 months, or chest pain with activity",
+      "Low blood pressure or fainting spells",
+      "Taking an alpha-blocker or certain HIV or antifungal medicines",
+      "Severe kidney or liver disease",
+      "Past sudden vision loss, or an erection that lasted over 4 hours"
+    ],
+    "compounded": false,
+    "pharmacy": "Hillstone",
+    "rxLine": "Sildenafil 20 mg, 50 mg or 100 mg tablet for men"
+  },
+  {
+    "slug": "olympus-max",
+    "name": "Olympus Max",
+    "shortName": "Olympus Max",
+    "category": "Sexual Health",
+    "form": "Flex-dose tablet",
+    "formatTag": "Dissolving flex-dose tablet",
+    "audience": "Men",
+    "audienceNote": "For men.",
+    "intake": "#coming-soon",
+    "image": "assets/products/olympus-max.jpg",
+    "imageAlt": "Olympus Max tablet",
+    "subhead": "Our stronger 2-in-1 dissolving tablet for desire and connection.",
+    "description": "Our stronger 2-in-1 dissolving tablet for desire and connection.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "Olympus Max is used for low sexual desire or arousal.",
+          "It is used by men with low desire, without an erection medicine.",
+          "The goal is more interest in sex and a stronger sense of connection."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "It combines oxytocin 40 IU and PT-141 2 mg in one tablet.",
+          "Oxytocin is a hormone linked to closeness and bonding.",
+          "PT-141 (bremelanotide) acts on the brain to raise sexual desire."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "Start with half a tablet under your tongue, 30 to 60 minutes before sexual activity. Let it dissolve fully on an empty stomach.",
+          "If half a tablet does not work, use a full tablet next time, as needed.",
+          "No more than 1 tablet in a day, and no more than 8 doses a month."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is compounded by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Desire",
+        "text": "PT-141 is used to support sexual desire.",
+        "photo": "assets/photos/w/couple-close.jpg",
+        "alt": "Couple embracing close together"
+      },
+      {
+        "title": "Closeness",
+        "text": "Oxytocin is linked to bonding and connection.",
+        "photo": "assets/photos/w/couple-home.jpg",
+        "alt": "Couple relaxing together at home"
+      },
+      {
+        "title": "Easy to use",
+        "text": "A small tablet that dissolves under your tongue.",
+        "photo": "assets/photos/w/hike-couple.jpg",
+        "alt": "Couple hiking together on a mountain trail"
+      }
+    ],
+    "usage": {
+      "route": "Flex-dose tablet that dissolves under the tongue",
+      "frequency": "As needed, half to 1 tablet, up to 8 doses a month",
+      "where": "At home",
+      "included": "Ships discreetly to your door"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "Nausea and flushing are common with PT-141.",
+    "contraindications": [
+      "Heart disease or blood pressure that is not well controlled",
+      "Taking naltrexone by mouth (tell your provider)",
+      "A history of low sodium in the blood (hyponatremia)"
+    ],
+    "compounded": true,
+    "pharmacy": "Strive",
+    "rxLine": "Compounded oxytocin 40 IU / bremelanotide (PT-141) 2 mg flex-dose tablet for men"
+  },
+  {
+    "slug": "olympus-peak",
+    "name": "Olympus Peak",
+    "shortName": "Olympus Peak",
+    "category": "Sexual Health",
+    "form": "Flex-dose tablet",
+    "formatTag": "Dissolving flex-dose tablet",
+    "audience": "Men",
+    "audienceNote": "For men.",
+    "intake": "#coming-soon",
+    "image": "assets/products/olympus-peak.jpg",
+    "imageAlt": "Olympus Peak tablet",
+    "subhead": "A 3-in-1 dissolving tablet for desire, connection, and strong erections.",
+    "description": "A 3-in-1 dissolving tablet for desire, connection, and strong erections.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "Olympus Peak is used by men who want help with both desire and erections.",
+          "It combines three medicines in one tablet.",
+          "Results vary from person to person."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "Oxytocin is a hormone linked to closeness and bonding.",
+          "PT-141 (bremelanotide) acts on the brain to raise sexual desire.",
+          "Tadalafil increases blood flow to the penis. It can last up to 36 hours."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "Start with half a tablet under your tongue, 30 to 60 minutes before sexual activity. Let it dissolve fully on an empty stomach.",
+          "If half a tablet does not work, use a full tablet next time, as needed.",
+          "No more than 1 tablet in a day, and no more than 8 doses a month."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is compounded by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Erections",
+        "text": "Tadalafil is used to help men get and keep an erection.",
+        "photo": "assets/photos/w/couple-close.jpg",
+        "alt": "Couple embracing close together"
+      },
+      {
+        "title": "Desire",
+        "text": "PT-141 is used to support sexual desire.",
+        "photo": "assets/photos/w/couple-home.jpg",
+        "alt": "Couple relaxing together at home"
+      },
+      {
+        "title": "Closeness",
+        "text": "Oxytocin is linked to bonding and connection.",
+        "photo": "assets/photos/w/hike-couple.jpg",
+        "alt": "Couple hiking together on a mountain trail"
+      }
+    ],
+    "usage": {
+      "route": "Flex-dose tablet that dissolves under the tongue",
+      "frequency": "As needed, half to 1 tablet, up to 8 doses a month",
+      "where": "At home",
+      "included": "Ships discreetly to your door"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "",
+    "contraindications": [
+      "Taking nitrates (such as nitroglycerin or isosorbide) or riociguat",
+      "Using poppers (amyl nitrite)",
+      "Heart attack or stroke in the last 6 months, or chest pain with activity",
+      "Low blood pressure or fainting spells",
+      "Taking an alpha-blocker or certain HIV or antifungal medicines",
+      "Severe kidney or liver disease",
+      "Past sudden vision loss, or an erection that lasted over 4 hours",
+      "Heart disease or blood pressure that is not well controlled",
+      "A history of low sodium in the blood (hyponatremia)"
+    ],
+    "compounded": true,
+    "pharmacy": "Strive",
+    "rxLine": "Compounded oxytocin 20 IU / bremelanotide (PT-141) 1 mg / tadalafil 20 mg flex-dose tablet for men"
+  },
+  {
+    "slug": "olympus-max-peak",
+    "name": "Olympus Peak Max",
+    "shortName": "Olympus Peak Max",
+    "category": "Sexual Health",
+    "form": "Flex-dose tablet",
+    "formatTag": "Dissolving flex-dose tablet",
+    "audience": "Men",
+    "audienceNote": "For men.",
+    "intake": "#coming-soon",
+    "image": "assets/products/olympus-max-peak.jpg",
+    "imageAlt": "Olympus Peak Max tablet",
+    "subhead": "Our strongest 3-in-1 tablet for peak desire and reliable erections.",
+    "description": "Our strongest 3-in-1 tablet for peak desire and reliable erections.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "Olympus Peak Max has more oxytocin and PT-141 than Olympus Peak.",
+          "It is for men who need more support with desire and erections.",
+          "Your provider decides if a higher strength fits you."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "Oxytocin is a hormone linked to closeness and bonding.",
+          "PT-141 (bremelanotide) acts on the brain to raise sexual desire.",
+          "Tadalafil increases blood flow to the penis. It can last up to 36 hours."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "Start with half a tablet under your tongue, 30 to 60 minutes before sexual activity. Let it dissolve fully on an empty stomach.",
+          "If half a tablet does not work, use a full tablet next time, as needed.",
+          "No more than 1 tablet in a day, and no more than 8 doses a month."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is compounded by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Erections",
+        "text": "Tadalafil is used to help men get and keep an erection.",
+        "photo": "assets/photos/w/couple-close.jpg",
+        "alt": "Couple embracing close together"
+      },
+      {
+        "title": "Desire",
+        "text": "A higher strength of PT-141 to support sexual desire.",
+        "photo": "assets/photos/w/couple-home.jpg",
+        "alt": "Couple relaxing together at home"
+      },
+      {
+        "title": "Closeness",
+        "text": "Oxytocin is linked to bonding and connection.",
+        "photo": "assets/photos/w/hike-couple.jpg",
+        "alt": "Couple hiking together on a mountain trail"
+      }
+    ],
+    "usage": {
+      "route": "Flex-dose tablet that dissolves under the tongue",
+      "frequency": "As needed, half to 1 tablet, up to 8 doses a month",
+      "where": "At home",
+      "included": "Ships discreetly to your door"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "Nausea and flushing are more likely at higher strengths.",
+    "contraindications": [
+      "Taking nitrates (such as nitroglycerin or isosorbide) or riociguat",
+      "Using poppers (amyl nitrite)",
+      "Heart attack or stroke in the last 6 months, or chest pain with activity",
+      "Low blood pressure or fainting spells",
+      "Taking an alpha-blocker or certain HIV or antifungal medicines",
+      "Severe kidney or liver disease",
+      "Past sudden vision loss, or an erection that lasted over 4 hours",
+      "Heart disease or blood pressure that is not well controlled",
+      "A history of low sodium in the blood (hyponatremia)"
+    ],
+    "compounded": true,
+    "pharmacy": "Strive",
+    "rxLine": "Compounded oxytocin 40 IU / bremelanotide (PT-141) 2 mg / tadalafil 20 mg flex-dose tablet for men"
+  },
+  {
+    "slug": "vast",
+    "name": "VAST",
+    "shortName": "VAST",
+    "category": "Sexual Health",
+    "form": "Flex-dose tablet",
+    "formatTag": "Dissolving flex-dose tablet",
+    "audience": "Men",
+    "audienceNote": "For men.",
+    "intake": "#coming-soon",
+    "image": "assets/products/vast.jpg",
+    "imageAlt": "VAST tablet",
+    "subhead": "A 3-in-1 dissolving tablet that works quickly for strong, reliable erections.",
+    "description": "A 3-in-1 dissolving tablet that works quickly for strong, reliable erections.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "VAST is used for men whose erections have not responded well to one medicine alone.",
+          "It combines apomorphine, tadalafil, and vardenafil.",
+          "Your provider decides if a combination fits you."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "Tadalafil and vardenafil relax blood vessels and increase blood flow to the penis.",
+          "Apomorphine acts on the brain to help start an erection.",
+          "The tablet dissolves under your tongue, so the medicine is absorbed through the lining."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "Place 1 tablet under your tongue and let it fully dissolve, 30 to 60 minutes before intimacy. Do not chew or swallow it.",
+          "Take it on an empty stomach. Most people feel effects in 20 to 45 minutes.",
+          "No more than 1 tablet in 24 hours."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is compounded by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Erections",
+        "text": "Is used to help men get and keep an erection.",
+        "photo": "assets/photos/w/couple-close.jpg",
+        "alt": "Couple embracing close together"
+      },
+      {
+        "title": "Two pathways",
+        "text": "Works on blood flow and on brain signals for arousal.",
+        "photo": "assets/photos/w/couple-home.jpg",
+        "alt": "Couple relaxing together at home"
+      },
+      {
+        "title": "Easy to use",
+        "text": "A small tablet that melts in your mouth.",
+        "photo": "assets/photos/w/calm-man.jpg",
+        "alt": "Man relaxing by a window in a quiet room"
+      }
+    ],
+    "usage": {
+      "route": "Flex-dose tablet that dissolves under the tongue",
+      "frequency": "As needed, up to once in 24 hours",
+      "where": "At home",
+      "included": "Ships discreetly to your door"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "Apomorphine can cause nausea and dizziness.",
+    "contraindications": [
+      "Taking nitrates (such as nitroglycerin or isosorbide) or riociguat",
+      "Using poppers (amyl nitrite)",
+      "Heart attack or stroke in the last 6 months, or chest pain with activity",
+      "Low blood pressure or fainting spells",
+      "Taking an alpha-blocker or certain HIV or antifungal medicines",
+      "Severe kidney or liver disease",
+      "Past sudden vision loss, or an erection that lasted over 4 hours",
+      "Taking ondansetron or similar anti-nausea medicine on a schedule",
+      "Taking certain antipsychotic medicines, metoclopramide, or droperidol",
+      "Sickle cell disease or Peyronie's disease"
+    ],
+    "compounded": true,
+    "pharmacy": "Strive",
+    "rxLine": "Compounded apomorphine 3 mg / tadalafil 20 mg / vardenafil 15 mg flex-dose tablet for men"
+  },
+  {
+    "slug": "endurapro",
+    "name": "EnduraPro",
+    "shortName": "EnduraPro",
+    "category": "Sexual Health",
+    "form": "Flex-dose tablet",
+    "formatTag": "Daily flex-dose tablet",
+    "audience": "Men",
+    "audienceNote": "For men.",
+    "intake": "#coming-soon",
+    "image": "assets/products/endurapro.jpg",
+    "imageAlt": "EnduraPro tablet",
+    "subhead": "A daily tablet that helps you last longer and stay firm.",
+    "description": "A daily tablet that helps you last longer and stay firm.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "EnduraPro is used for men who finish sooner than they want.",
+          "It also has low-dose tadalafil to support erections.",
+          "The goal is more control and less stress about sex."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "Paroxetine is an SSRI. A known side effect is a delay in ejaculation.",
+          "Low-dose tadalafil increases blood flow to the penis.",
+          "L-theanine is an amino acid found in tea that is often used for calm."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "Take 1 tablet by mouth once a day, at about the same time each day.",
+          "Do not stop taking it suddenly. Talk to your provider first.",
+          "Your provider will tell you how to use it with your other medicines."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is compounded by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "More control",
+        "text": "Paroxetine is used off-label to delay ejaculation.",
+        "photo": "assets/photos/w/couple-close.jpg",
+        "alt": "Couple embracing close together"
+      },
+      {
+        "title": "Erections",
+        "text": "Low-dose tadalafil supports blood flow.",
+        "photo": "assets/photos/w/couple-home.jpg",
+        "alt": "Couple relaxing together at home"
+      },
+      {
+        "title": "Less pressure",
+        "text": "Many men feel calmer when sex feels less rushed.",
+        "photo": "assets/photos/w/calm-man.jpg",
+        "alt": "Man relaxing by a window in a quiet room"
+      }
+    ],
+    "usage": {
+      "route": "Flex-dose tablet by mouth",
+      "frequency": "Once daily",
+      "where": "At home",
+      "included": "Ships discreetly to your door"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "Antidepressants can raise the risk of suicidal thoughts in people under 25. Call 988 if you have thoughts of harming yourself.",
+    "contraindications": [
+      "Taking nitrates (such as nitroglycerin or isosorbide) or riociguat",
+      "Using poppers (amyl nitrite)",
+      "Heart attack or stroke in the last 6 months, or chest pain with activity",
+      "Low blood pressure or fainting spells",
+      "Taking an alpha-blocker or certain HIV or antifungal medicines",
+      "Taking an MAOI, or another antidepressant, unless your provider approves",
+      "Bipolar disorder or seizures",
+      "Thoughts of harming yourself"
+    ],
+    "compounded": true,
+    "pharmacy": "Strive",
+    "rxLine": "Compounded paroxetine 20 mg / tadalafil 5 mg with L-theanine flex-dose tablet for men"
+  },
+  {
+    "slug": "pt-141",
+    "name": "PT-141 Nasal Spray",
+    "shortName": "PT-141",
+    "category": "Sexual Health",
+    "form": "Nasal spray",
+    "formatTag": "Nasal spray",
+    "audience": "Adults",
+    "audienceNote": "Available for men and women.",
+    "intake": "#coming-soon",
+    "image": "assets/products/pt-141.jpg",
+    "imageAlt": "PT-141 Nasal Spray nasal spray",
+    "subhead": "A nasal spray that sparks desire, taken before intimacy.",
+    "description": "A nasal spray that sparks desire, taken before intimacy.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "PT-141 is used for low sexual desire.",
+          "It is used by men and women.",
+          "It works on desire in the brain, not only blood flow."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "PT-141 (bremelanotide) acts on melanocortin receptors in the brain.",
+          "These receptors play a role in sexual desire and arousal.",
+          "A nasal spray is absorbed through the lining of the nose."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "Spray into the nose before intimacy, as your provider directs.",
+          "Do not use more than once in 24 hours.",
+          "Nausea and flushing are common, mostly with the first doses."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is compounded by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Desire",
+        "text": "Is used to support sexual desire and arousal.",
+        "photo": "assets/photos/w/couple-close.jpg",
+        "alt": "Couple embracing close together"
+      },
+      {
+        "title": "Men and women",
+        "text": "Used for low desire in both men and women.",
+        "photo": "assets/photos/w/couple-home.jpg",
+        "alt": "Couple relaxing together at home"
+      },
+      {
+        "title": "No pills",
+        "text": "A nasal spray you use only when you need it.",
+        "photo": "assets/photos/w/calm-woman.jpg",
+        "alt": "Woman relaxing by a window in a quiet room"
+      }
+    ],
+    "usage": {
+      "route": "Nasal spray",
+      "frequency": "As needed, up to once in 24 hours",
+      "where": "At home",
+      "included": "Ships discreetly to your door"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "An injectable form of bremelanotide is FDA-approved for some women. The compounded nasal spray is not FDA-approved.",
+    "contraindications": [
+      "Heart disease or blood pressure that is not well controlled",
+      "Pregnant, breastfeeding, or trying to conceive",
+      "Taking naltrexone by mouth (tell your provider)",
+      "Allergy to bremelanotide"
+    ],
+    "compounded": true,
+    "pharmacy": "Strive / Optimal Balance",
+    "rxLine": "Compounded bremelanotide (PT-141) 10 mg/mL nasal spray, 1 mg per spray"
+  },
+  {
+    "slug": "pt-141-troche",
+    "name": "PT-141 Troche",
+    "shortName": "PT-141 troche",
+    "category": "Sexual Health",
+    "form": "Troche",
+    "formatTag": "Dissolving troche",
+    "audience": "Adults",
+    "audienceNote": "Available for men and women.",
+    "intake": "#coming-soon",
+    "image": "assets/products/pt-141-troche.jpg",
+    "imageAlt": "PT-141 troche",
+    "subhead": "A troche that sparks desire, with a dose you can adjust.",
+    "description": "A troche that sparks desire, with a dose you can adjust.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "PT-141 is used for low sexual desire.",
+          "It works on desire in the brain, not only blood flow.",
+          "It is used by men and women. It can be used alone or with other sexual health medicines, if your provider approves."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "PT-141 (bremelanotide) acts on melanocortin receptors in the brain.",
+          "These receptors play a role in sexual desire and arousal.",
+          "A troche dissolves under the tongue and is absorbed through the lining of the mouth."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "Start with half a troche (1 mg) under the tongue, 30 to 60 minutes before sexual activity.",
+          "If that does not work, use a full troche (2 mg) next time, as needed.",
+          "No more than 2 mg in a day or 8 doses a month. Nausea and flushing are common, mostly with the first doses."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is compounded by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Desire",
+        "text": "Is used to support sexual desire and arousal.",
+        "photo": "assets/photos/w/couple-close.jpg",
+        "alt": "Couple embracing close together"
+      },
+      {
+        "title": "Adjustable dose",
+        "text": "Start with half a troche and step up only if you need to.",
+        "photo": "assets/photos/w/calm-woman.jpg",
+        "alt": "Woman relaxing by a window in a quiet room"
+      },
+      {
+        "title": "No needles",
+        "text": "A troche you use only when you need it.",
+        "photo": "assets/photos/w/couple-home.jpg",
+        "alt": "Couple relaxing together at home"
+      }
+    ],
+    "usage": {
+      "route": "Troche that dissolves under the tongue",
+      "frequency": "As needed, no more than 2 mg a day or 8 doses a month",
+      "where": "At home",
+      "included": "Ships discreetly to your door"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "An injectable form of bremelanotide is FDA-approved for some women. The compounded troche is not FDA-approved.",
+    "contraindications": [
+      "Heart disease or blood pressure that is not well controlled",
+      "Pregnant, breastfeeding, or trying to conceive",
+      "Taking naltrexone by mouth (tell your provider)",
+      "Allergy to bremelanotide"
+    ],
+    "compounded": true,
+    "pharmacy": "Strive",
+    "rxLine": "Compounded bremelanotide (PT-141) 2 mg troche"
+  },
+  {
+    "slug": "pt-141-injection",
+    "name": "Bremelanotide (PT-141)",
+    "shortName": "Bremelanotide (PT-141)",
+    "category": "Sexual Health",
+    "form": "Injection",
+    "formatTag": "As-needed injection",
+    "audience": "Adults",
+    "audienceNote": "Available for men and women.",
+    "intake": "#coming-soon",
+    "image": "assets/products/pt-141-injection.jpg",
+    "imageAlt": "Bremelanotide (PT-141) injection vial",
+    "subhead": "A small as-needed injection that sparks desire, the most studied way to take PT-141.",
+    "description": "A small as-needed injection that sparks desire, the most studied way to take PT-141.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "PT-141 is used for low sexual desire.",
+          "It works on desire in the brain, not only blood flow.",
+          "It is used by men and women. It can be used alone or with other sexual health medicines, if your provider approves."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "PT-141 (bremelanotide) acts on melanocortin receptors in the brain.",
+          "These receptors play a role in sexual desire and arousal.",
+          "A small injection under the skin is absorbed steadily into the blood."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "Inject 1.5 mg under the skin of the belly or thigh, 30 to 60 minutes before sexual activity, as needed.",
+          "No more than 1 dose in a day, and no more than 8 doses a month.",
+          "You get full instructions. Nausea and flushing are common, mostly with the first doses."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is compounded by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Desire",
+        "text": "Is used to support sexual desire and arousal.",
+        "photo": "assets/photos/w/couple-close.jpg",
+        "alt": "Couple embracing close together"
+      },
+      {
+        "title": "Most studied form",
+        "text": "PT-141 was studied as an injection under the skin.",
+        "photo": "assets/photos/w/consult-woman.jpg",
+        "alt": "Woman on a video call with her provider"
+      },
+      {
+        "title": "Only when you need it",
+        "text": "Use it before intimacy, not every day.",
+        "photo": "assets/photos/w/couple-home.jpg",
+        "alt": "Couple relaxing together at home"
+      }
+    ],
+    "usage": {
+      "route": "Small injection under the skin",
+      "frequency": "As needed, up to 1 dose a day or 8 doses a month",
+      "where": "At home",
+      "included": "Ships discreetly to your door"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "An injectable form of bremelanotide is FDA-approved for some women. The compounded injection is not FDA-approved.",
+    "contraindications": [
+      "Heart disease or blood pressure that is not well controlled",
+      "Pregnant, breastfeeding, or trying to conceive",
+      "Taking naltrexone by mouth (tell your provider)",
+      "Allergy to bremelanotide"
+    ],
+    "compounded": true,
+    "pharmacy": "Optimal Balance",
+    "rxLine": "Compounded bremelanotide (PT-141) 2 mg/mL injection for subcutaneous use"
+  },
+  {
+    "slug": "oxytocin",
+    "name": "Oxytocin Nasal Spray",
+    "shortName": "Oxytocin spray",
+    "category": "Sexual Health",
+    "form": "Nasal spray",
+    "formatTag": "Nasal spray",
+    "audience": "Adults",
+    "audienceNote": "Available for men and women.",
+    "intake": "#coming-soon",
+    "image": "assets/products/oxytocin.jpg",
+    "imageAlt": "Oxytocin Nasal Spray nasal spray",
+    "subhead": "A nasal spray that helps you feel close and connected.",
+    "description": "A nasal spray that helps you feel close and connected.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "Oxytocin nasal spray is used to support intimacy and connection.",
+          "It is used by men and women.",
+          "It is often used with other sexual health treatments."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "Oxytocin is a hormone your body makes. It is linked to bonding and trust.",
+          "Levels rise naturally with touch and closeness.",
+          "A nasal spray is absorbed through the lining of the nose."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "Spray into the nose before intimacy, as your provider directs.",
+          "Do not use more than prescribed.",
+          "Tell your provider about any headache or dizziness."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is compounded by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Closeness",
+        "text": "Oxytocin is linked to bonding and connection.",
+        "photo": "assets/photos/w/couple-close.jpg",
+        "alt": "Couple embracing close together"
+      },
+      {
+        "title": "Intimacy",
+        "text": "May support a sense of warmth during intimacy.",
+        "photo": "assets/photos/w/couple-home.jpg",
+        "alt": "Couple relaxing together at home"
+      },
+      {
+        "title": "Simple to use",
+        "text": "A nasal spray you use at home.",
+        "photo": "assets/photos/w/calm-woman.jpg",
+        "alt": "Woman relaxing by a window in a quiet room"
+      }
+    ],
+    "usage": {
+      "route": "Nasal spray",
+      "frequency": "As needed, as directed",
+      "where": "At home",
+      "included": "Ships discreetly to your door"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "Use of oxytocin nasal spray for intimacy is off-label.",
+    "contraindications": [
+      "A history of low sodium in the blood (hyponatremia)",
+      "Pregnant or breastfeeding",
+      "Allergy to oxytocin"
+    ],
+    "compounded": true,
+    "pharmacy": "Strive / Optimal Balance",
+    "rxLine": "Compounded oxytocin 100 IU/mL nasal spray"
+  },
+  {
+    "slug": "rapid-response",
+    "name": "Rapid Response",
+    "shortName": "Rapid Response",
+    "category": "Sexual Health",
+    "form": "Troche",
+    "formatTag": "Dissolving troche",
+    "audience": "Men",
+    "audienceNote": "For men.",
+    "intake": "#coming-soon",
+    "image": "assets/products/rapid-response.jpg",
+    "imageAlt": "Rapid Response troche",
+    "subhead": "A 2-in-1 troche that works quickly for strong, reliable erections.",
+    "description": "A 2-in-1 troche that works quickly for strong, reliable erections.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "Rapid Response is used for erectile dysfunction.",
+          "The goal is a firm erection when you need one.",
+          "It is taken only when you plan to have sex."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "Sildenafil boosts blood flow to the penis.",
+          "Apomorphine acts on the brain to help start an erection.",
+          "The troche dissolves under the tongue, so it is absorbed through the lining of the mouth."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "Place 1 troche under your tongue and let it fully dissolve, 30 to 60 minutes before intimacy. Do not chew or swallow it.",
+          "Take it on an empty stomach. Most people feel effects in 20 to 45 minutes.",
+          "No more than 1 troche in 24 hours."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is compounded by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Erections",
+        "text": "Is used to help men get and keep an erection.",
+        "photo": "assets/photos/w/couple-close.jpg",
+        "alt": "Couple embracing close together"
+      },
+      {
+        "title": "Two pathways",
+        "text": "Works on blood flow and on brain signals for arousal.",
+        "photo": "assets/photos/w/couple-home.jpg",
+        "alt": "Couple relaxing together at home"
+      },
+      {
+        "title": "Easy to use",
+        "text": "A small troche that melts in your mouth.",
+        "photo": "assets/photos/w/hike-couple.jpg",
+        "alt": "Couple hiking together on a mountain trail"
+      }
+    ],
+    "usage": {
+      "route": "Troche that dissolves under the tongue",
+      "frequency": "As needed, up to once in 24 hours",
+      "where": "At home",
+      "included": "Ships discreetly to your door"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "Apomorphine can cause nausea and dizziness.",
+    "contraindications": [
+      "Taking nitrates (such as nitroglycerin or isosorbide) or riociguat",
+      "Using poppers (amyl nitrite)",
+      "Heart attack or stroke in the last 6 months, or chest pain with activity",
+      "Low blood pressure or fainting spells",
+      "Taking an alpha-blocker or certain HIV or antifungal medicines",
+      "Severe kidney or liver disease",
+      "Past sudden vision loss, or an erection that lasted over 4 hours",
+      "Taking ondansetron or similar anti-nausea medicine on a schedule",
+      "Taking certain antipsychotic medicines, metoclopramide, or droperidol",
+      "Sickle cell disease or Peyronie's disease"
+    ],
+    "compounded": true,
+    "pharmacy": "Hillstone",
+    "rxLine": "Compounded sildenafil 100 mg / apomorphine 6 mg troche for men"
+  },
+  {
+    "slug": "deep-connect",
+    "name": "Deep Connect",
+    "shortName": "Deep Connect",
+    "category": "Sexual Health",
+    "form": "Troche",
+    "formatTag": "Dissolving troche",
+    "audience": "Men",
+    "audienceNote": "For men.",
+    "intake": "#coming-soon",
+    "image": "assets/products/deep-connect.jpg",
+    "imageAlt": "Deep Connect troche",
+    "subhead": "A 3-in-1 troche for lasting erections and deeper connection.",
+    "description": "A 3-in-1 troche for lasting erections and deeper connection.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "Deep Connect is used for erectile dysfunction.",
+          "It also aims to deepen your sense of closeness with your partner.",
+          "It is taken only when you plan to have sex."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "Tadalafil boosts blood flow to the penis and lasts many hours.",
+          "Apomorphine acts on the brain to help start an erection.",
+          "Oxytocin is a hormone linked to closeness and bonding."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "Place 1 troche under your tongue and let it fully dissolve, 30 to 60 minutes before intimacy. Do not chew or swallow it.",
+          "Take it on an empty stomach. Most people feel effects in 20 to 45 minutes.",
+          "No more than 1 troche in 24 hours."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is compounded by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Erections",
+        "text": "Tadalafil is used to help men get and keep an erection.",
+        "photo": "assets/photos/w/couple-close.jpg",
+        "alt": "Couple embracing close together"
+      },
+      {
+        "title": "Two pathways",
+        "text": "Apomorphine acts on brain signals that help start an erection.",
+        "photo": "assets/photos/w/couple-home.jpg",
+        "alt": "Couple relaxing together at home"
+      },
+      {
+        "title": "Closeness",
+        "text": "Oxytocin is linked to bonding and connection.",
+        "photo": "assets/photos/w/hike-couple.jpg",
+        "alt": "Couple hiking together on a mountain trail"
+      }
+    ],
+    "usage": {
+      "route": "Troche that dissolves under the tongue",
+      "frequency": "As needed, up to once in 24 hours",
+      "where": "At home",
+      "included": "Ships discreetly to your door"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "",
+    "contraindications": [
+      "Taking nitrates (such as nitroglycerin or isosorbide) or riociguat",
+      "Using poppers (amyl nitrite)",
+      "Heart attack or stroke in the last 6 months, or chest pain with activity",
+      "Low blood pressure or fainting spells",
+      "Taking an alpha-blocker or certain HIV or antifungal medicines",
+      "Severe kidney or liver disease",
+      "Past sudden vision loss, or an erection that lasted over 4 hours",
+      "Heart disease or blood pressure that is not well controlled",
+      "A history of low sodium in the blood (hyponatremia)"
+    ],
+    "compounded": true,
+    "pharmacy": "Hillstone",
+    "rxLine": "Compounded oxytocin 100 IU / tadalafil 20 mg / apomorphine 6 mg troche for men"
+  },
+  {
+    "slug": "desire-plus",
+    "name": "Desire Plus",
+    "shortName": "Desire Plus",
+    "category": "Sexual Health",
+    "form": "Troche",
+    "formatTag": "Dissolving troche",
+    "audience": "Men",
+    "audienceNote": "For men.",
+    "intake": "#coming-soon",
+    "image": "assets/products/desire-plus.jpg",
+    "imageAlt": "Desire Plus troche",
+    "subhead": "A 3-in-1 troche that boosts desire and supports lasting erections.",
+    "description": "A 3-in-1 troche that boosts desire and supports lasting erections.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "Desire Plus is used for erectile dysfunction and low desire.",
+          "The goal is a firm erection and more interest in sex.",
+          "It is taken only when you plan to have sex."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "Tadalafil boosts blood flow to the penis and lasts many hours.",
+          "PT-141 (bremelanotide) acts on the brain to raise sexual desire.",
+          "Oxytocin is a hormone linked to closeness and bonding."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "Place 1 troche under your tongue and let it fully dissolve, 30 to 60 minutes before intimacy. Do not chew or swallow it.",
+          "Take it on an empty stomach. Most people feel effects in 20 to 45 minutes.",
+          "No more than 1 troche in 24 hours, and no more than 8 a month unless your provider says so."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is compounded by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Erections",
+        "text": "Tadalafil is used to help men get and keep an erection.",
+        "photo": "assets/photos/w/couple-close.jpg",
+        "alt": "Couple embracing close together"
+      },
+      {
+        "title": "Desire",
+        "text": "PT-141 is used to support sexual desire.",
+        "photo": "assets/photos/w/couple-home.jpg",
+        "alt": "Couple relaxing together at home"
+      },
+      {
+        "title": "Closeness",
+        "text": "Oxytocin is linked to bonding and connection.",
+        "photo": "assets/photos/w/hike-couple.jpg",
+        "alt": "Couple hiking together on a mountain trail"
+      }
+    ],
+    "usage": {
+      "route": "Troche that dissolves under the tongue",
+      "frequency": "As needed, up to once in 24 hours",
+      "where": "At home",
+      "included": "Ships discreetly to your door"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "",
+    "contraindications": [
+      "Taking nitrates (such as nitroglycerin or isosorbide) or riociguat",
+      "Using poppers (amyl nitrite)",
+      "Heart attack or stroke in the last 6 months, or chest pain with activity",
+      "Low blood pressure or fainting spells",
+      "Taking an alpha-blocker or certain HIV or antifungal medicines",
+      "Severe kidney or liver disease",
+      "Past sudden vision loss, or an erection that lasted over 4 hours",
+      "Heart disease or blood pressure that is not well controlled",
+      "A history of low sodium in the blood (hyponatremia)"
+    ],
+    "compounded": true,
+    "pharmacy": "Strive",
+    "rxLine": "Compounded oxytocin 20 IU / bremelanotide (PT-141) 1 mg / tadalafil 20 mg troche for men",
+    "future": true
+  },
+  {
+    "slug": "spark-spray",
+    "name": "Spark Spray",
+    "shortName": "Spark Spray",
+    "category": "Sexual Health",
+    "form": "Nasal spray",
+    "formatTag": "Nasal spray",
+    "audience": "Adults",
+    "audienceNote": "Available for men and women.",
+    "intake": "#coming-soon",
+    "image": "assets/products/spark-spray.jpg",
+    "imageAlt": "Spark Spray nasal spray",
+    "subhead": "A 2-in-1 nasal spray for desire and closeness.",
+    "description": "A 2-in-1 nasal spray for desire and closeness.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "Spark Spray is used for low sexual desire or arousal.",
+          "It is made for men and women.",
+          "The goal is more interest in sex and a stronger sense of connection."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "PT-141 (bremelanotide) acts on the brain to raise sexual desire.",
+          "Oxytocin is a hormone linked to closeness and bonding.",
+          "A nasal spray is absorbed quickly through the lining of the nose."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "Spray into the nose before intimacy, as your provider directs.",
+          "Do not use more than once in 24 hours.",
+          "Nausea and flushing are common, mostly with the first doses."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is compounded by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Desire",
+        "text": "Is used to support sexual desire and arousal.",
+        "photo": "assets/photos/w/couple-close.jpg",
+        "alt": "Couple embracing close together"
+      },
+      {
+        "title": "Men and women",
+        "text": "Used for low desire in both men and women.",
+        "photo": "assets/photos/w/couple-home.jpg",
+        "alt": "Couple relaxing together at home"
+      },
+      {
+        "title": "No pills",
+        "text": "A nasal spray you use only when you need it.",
+        "photo": "assets/photos/w/calm-woman.jpg",
+        "alt": "Woman relaxing by a window in a quiet room"
+      }
+    ],
+    "usage": {
+      "route": "Nasal spray",
+      "frequency": "As needed, up to once in 24 hours",
+      "where": "At home",
+      "included": "Ships discreetly to your door"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "An injectable form of bremelanotide is FDA-approved for some women. The compounded nasal spray is not FDA-approved.",
+    "contraindications": [
+      "Heart disease or blood pressure that is not well controlled",
+      "Pregnant, breastfeeding, or trying to conceive",
+      "Taking naltrexone by mouth (tell your provider)",
+      "Allergy to bremelanotide"
+    ],
+    "compounded": true,
+    "pharmacy": "Hillstone / Strive",
+    "rxLine": "Compounded bremelanotide (PT-141) / oxytocin nasal spray",
+    "future": true
+  },
+  {
+    "slug": "tirzepatide",
+    "name": "Compounded Tirzepatide",
+    "shortName": "Tirzepatide",
+    "category": "Metabolic Health",
+    "form": "Weekly injection",
+    "formatTag": "Weekly injection",
+    "audience": "Adults",
+    "audienceNote": "Available for men and women.",
+    "intake": "#coming-soon",
+    "image": "assets/products/tirzepatide.jpg",
+    "imageAlt": "Compounded Tirzepatide weekly injection",
+    "subhead": "A weekly injection that quiets hunger and supports metabolic health and body composition.",
+    "description": "A weekly injection that quiets hunger and supports metabolic health and body composition.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "Compounded tirzepatide is used to support healthy body composition and metabolic health.",
+          "It may help lower appetite and reduce food cravings.",
+          "It works best with good nutrition, protein, and strength training."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "Tirzepatide acts like two gut hormones, GLP-1 and GIP.",
+          "These hormones help you feel full sooner and help control blood sugar.",
+          "The dose starts low and goes up slowly to limit side effects."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "You give yourself a small shot under the skin once a week at home.",
+          "Your provider sets your starting dose and when to increase it.",
+          "Nausea is common early on. Eating smaller meals can help."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is compounded by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Appetite",
+        "text": "May help you feel full sooner and eat less.",
+        "photo": "assets/photos/w/meal-couple.jpg",
+        "alt": "Couple cooking a healthy meal at home"
+      },
+      {
+        "title": "Body composition",
+        "text": "Is used to support changes in body composition over time.",
+        "photo": "assets/photos/w/strength-woman.jpg",
+        "alt": "Woman lifting weights in a gym"
+      },
+      {
+        "title": "Metabolic health",
+        "text": "Is used to help improve blood sugar control.",
+        "photo": "assets/photos/w/meal-group.jpg",
+        "alt": "Friends sharing a healthy meal around a table"
+      }
+    ],
+    "usage": {
+      "route": "Injection under the skin",
+      "frequency": "Once a week",
+      "where": "At home",
+      "included": "Syringes and alcohol swabs included"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "Brand versions are FDA-approved. Compounded tirzepatide is not FDA-approved. Keep eating enough protein and stay active while on treatment.",
+    "contraindications": [
+      "Personal or family history of medullary thyroid cancer or MEN2",
+      "Pancreatitis in the past, especially in the last 2 years",
+      "Gastroparesis or a past bowel blockage",
+      "Type 1 diabetes, or using insulin",
+      "Pregnant, breastfeeding, or planning a pregnancy",
+      "Already taking another GLP-1 medicine",
+      "A current eating disorder"
+    ],
+    "compounded": true,
+    "pharmacy": ""
+  },
+  {
+    "slug": "semaglutide",
+    "name": "Compounded Semaglutide",
+    "shortName": "Semaglutide",
+    "category": "Metabolic Health",
+    "form": "Weekly injection",
+    "formatTag": "Weekly injection",
+    "audience": "Adults",
+    "audienceNote": "Available for men and women.",
+    "intake": "#coming-soon",
+    "image": "assets/products/semaglutide.jpg",
+    "imageAlt": "Compounded Semaglutide weekly injection",
+    "subhead": "A weekly injection that quiets hunger and supports metabolic health.",
+    "description": "A weekly injection that quiets hunger and supports metabolic health.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "Compounded semaglutide is used to support healthy body composition and metabolic health.",
+          "It may help lower appetite and reduce food cravings.",
+          "It works best with good nutrition, protein, and strength training."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "Semaglutide acts like a gut hormone called GLP-1.",
+          "These hormones help you feel full sooner and help control blood sugar.",
+          "The dose starts low and goes up slowly to limit side effects."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "You give yourself a small shot under the skin once a week at home.",
+          "Your provider sets your starting dose and when to increase it.",
+          "Nausea is common early on. Eating smaller meals can help."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is compounded by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Appetite",
+        "text": "May help you feel full sooner and eat less.",
+        "photo": "assets/photos/w/meal-group.jpg",
+        "alt": "Friends sharing a healthy meal around a table"
+      },
+      {
+        "title": "Body composition",
+        "text": "Is used to support changes in body composition over time.",
+        "photo": "assets/photos/w/hike-couple.jpg",
+        "alt": "Couple hiking together on a mountain trail"
+      },
+      {
+        "title": "Metabolic health",
+        "text": "Is used to help improve blood sugar control.",
+        "photo": "assets/photos/w/run-woman.jpg",
+        "alt": "Woman jogging outdoors in the morning"
+      }
+    ],
+    "usage": {
+      "route": "Injection under the skin",
+      "frequency": "Once a week",
+      "where": "At home",
+      "included": "Syringes and alcohol swabs included"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "Brand versions are FDA-approved. Compounded semaglutide is not FDA-approved. Keep eating enough protein and stay active while on treatment.",
+    "contraindications": [
+      "Personal or family history of medullary thyroid cancer or MEN2",
+      "Pancreatitis in the past, especially in the last 2 years",
+      "Gastroparesis or a past bowel blockage",
+      "Type 1 diabetes, or using insulin",
+      "Pregnant, breastfeeding, or planning a pregnancy",
+      "Already taking another GLP-1 medicine",
+      "A current eating disorder"
+    ],
+    "compounded": true,
+    "pharmacy": ""
+  },
+  {
+    "slug": "tirzepatide-microdose",
+    "name": "Compounded Tirzepatide Microdose",
+    "shortName": "Tirzepatide Microdose",
+    "category": "Metabolic Health",
+    "form": "Weekly injection",
+    "formatTag": "Weekly injection",
+    "audience": "Adults",
+    "audienceNote": "Available for men and women.",
+    "intake": "#coming-soon",
+    "image": "assets/products/tirzepatide-microdose.jpg",
+    "imageAlt": "Compounded Tirzepatide Microdose weekly injection",
+    "subhead": "A smaller weekly dose of tirzepatide to quiet food noise and help you hold the weight you have reached.",
+    "description": "A smaller weekly dose of tirzepatide to quiet food noise and help you hold the weight you have reached.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "A microdose uses a much lower weekly dose of compounded tirzepatide than a weight loss plan.",
+          "It is used to quiet food noise and to help you hold a weight you have already reached.",
+          "The plan is designed to promote longevity and optimal metabolic health."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "Tirzepatide acts like two gut hormones, GLP-1 and GIP.",
+          "At a low dose, these hormones may calm appetite and the mental chatter around food.",
+          "Researchers are studying how GLP-1 medicines affect metabolic health, even at low doses."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "You give yourself a small shot under the skin once a week at home.",
+          "Your provider sets your dose based on your goal and adjusts it as you go.",
+          "Side effects like nausea are usually milder at low doses."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is compounded by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Food noise",
+        "text": "May quiet the constant thoughts about food.",
+        "photo": "assets/photos/w/meal-couple.jpg",
+        "alt": "Couple cooking a healthy meal at home"
+      },
+      {
+        "title": "Weight maintenance",
+        "text": "Is used to help you hold a weight you have already reached.",
+        "photo": "assets/photos/w/hike-group.jpg",
+        "alt": "Group of friends hiking on a trail"
+      },
+      {
+        "title": "Metabolic health",
+        "text": "GLP-1 medicines are being studied for metabolic health, even at low doses.",
+        "photo": "assets/photos/w/yoga-group.jpg",
+        "alt": "Group doing yoga together"
+      }
+    ],
+    "usage": {
+      "route": "Injection under the skin",
+      "frequency": "Once a week",
+      "where": "At home",
+      "included": "Syringes and alcohol swabs included"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "Brand versions of tirzepatide are FDA-approved. Compounded tirzepatide is not FDA-approved, and microdosing is not an FDA-approved use. Keep eating enough protein and stay active while on treatment.",
+    "contraindications": [
+      "Personal or family history of medullary thyroid cancer or MEN2",
+      "Pancreatitis in the past, especially in the last 2 years",
+      "Gastroparesis or a past bowel blockage",
+      "Type 1 diabetes, or using insulin",
+      "Pregnant, breastfeeding, or planning a pregnancy",
+      "Already taking another GLP-1 medicine",
+      "A current eating disorder"
+    ],
+    "compounded": true,
+    "pharmacy": "",
+    "future": true
+  },
+  {
+    "slug": "bpc-157",
+    "name": "BPC-157",
+    "shortName": "BPC-157",
+    "category": "Peptides: Recovery",
+    "form": "Injection",
+    "formatTag": "Injection",
+    "audience": "Adults",
+    "audienceNote": "Available for men and women.",
+    "intake": "#coming-soon",
+    "image": "assets/products/bpc-157.jpg",
+    "imageAlt": "BPC-157 injection",
+    "subhead": "A daily injectable peptide studied for faster recovery of tendons, muscles, and gut.",
+    "description": "A daily injectable peptide studied for faster recovery of tendons, muscles, and gut.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "BPC-157 is used to support recovery from muscle, tendon, and joint strain.",
+          "It is also studied for gut lining health.",
+          "BPC-157 is an investigational peptide. It is not FDA-approved for any use. Most of the research is in animals or small studies, so human data is limited."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "BPC-157 is a short chain of amino acids first found in stomach juice.",
+          "In lab studies, it supported blood vessel growth and tissue healing.",
+          "How well this carries over to people is still being studied."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "You give yourself a small shot under the skin once a day at home.",
+          "Treatment is done in cycles of 8 weeks on, then 2 weeks off.",
+          "Your provider sets your plan and shows you how to inject."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is compounded by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Recovery",
+        "text": "Is used to support recovery from training and strain.",
+        "photo": "assets/photos/w/recovery-woman.jpg",
+        "alt": "Woman stretching outdoors after exercise"
+      },
+      {
+        "title": "Joints and tendons",
+        "text": "Studied for tendon, ligament, and muscle repair.",
+        "photo": "assets/photos/w/mobility-group.jpg",
+        "alt": "Group doing a stretching class together"
+      },
+      {
+        "title": "Gut health",
+        "text": "Also studied for support of the gut lining.",
+        "photo": "assets/photos/w/meal-group.jpg",
+        "alt": "Friends sharing a healthy meal around a table"
+      }
+    ],
+    "usage": {
+      "route": "Injection under the skin",
+      "frequency": "Once a day, 8 weeks on and 2 weeks off",
+      "where": "At home",
+      "included": "Syringes and alcohol swabs included"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "",
+    "contraindications": [
+      "Pregnant, breastfeeding, or trying to conceive",
+      "Active cancer or current cancer treatment",
+      "Active liver disease or severe kidney disease",
+      "Allergy to peptide medicines",
+      "Under 18",
+      "A family history of colon cancer",
+      "Any history of cancer (tell your provider)",
+      "Athletes tested for banned substances"
+    ],
+    "compounded": true,
+    "pharmacy": "Optimal Balance"
+  },
+  {
+    "slug": "oral-bpc-157",
+    "name": "Oral BPC-157",
+    "shortName": "Oral BPC-157",
+    "category": "Peptides: Recovery",
+    "form": "Capsule",
+    "formatTag": "Capsule",
+    "audience": "Adults",
+    "audienceNote": "Available for men and women.",
+    "intake": "#coming-soon",
+    "image": "assets/products/oral-bpc-157.jpg",
+    "imageAlt": "Oral BPC-157 capsule",
+    "subhead": "A daily capsule studied for gut lining repair and digestive comfort.",
+    "description": "A daily capsule studied for gut lining repair and digestive comfort.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "Oral BPC-157 is used to support the gut lining and digestion.",
+          "Some people choose it to avoid shots.",
+          "BPC-157 is an investigational peptide. It is not FDA-approved for any use. Most of the research is in animals or small studies, so human data is limited."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "BPC-157 is a short chain of amino acids first found in stomach juice.",
+          "Taken by mouth, it reaches the gut directly.",
+          "Lab studies suggest it may support healing of the gut lining."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "Take capsules by mouth, as your provider directs.",
+          "Treatment is done in cycles of 8 weeks on, then 2 weeks off.",
+          "Tell your provider about any new stomach symptoms."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is compounded by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Gut health",
+        "text": "Is used to support the gut lining.",
+        "photo": "assets/photos/w/meal-couple.jpg",
+        "alt": "Couple cooking a healthy meal at home"
+      },
+      {
+        "title": "No needles",
+        "text": "A capsule you take at home.",
+        "photo": "assets/photos/w/calm-woman.jpg",
+        "alt": "Woman relaxing by a window in a quiet room"
+      },
+      {
+        "title": "Recovery",
+        "text": "Also studied for tissue repair.",
+        "photo": "assets/photos/w/recovery-man.jpg",
+        "alt": "Man stretching outdoors after exercise"
+      }
+    ],
+    "usage": {
+      "route": "Capsule by mouth",
+      "frequency": "One capsule a day, 8 weeks on and 2 weeks off",
+      "where": "At home",
+      "included": "Ships discreetly to your door"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "",
+    "contraindications": [
+      "Pregnant, breastfeeding, or trying to conceive",
+      "Active cancer or current cancer treatment",
+      "Active liver disease or severe kidney disease",
+      "Allergy to peptide medicines",
+      "Under 18",
+      "A family history of colon cancer",
+      "Athletes tested for banned substances"
+    ],
+    "compounded": true,
+    "pharmacy": "Optimal Balance"
+  },
+  {
+    "slug": "tb-500",
+    "name": "TB-500",
+    "shortName": "TB-500",
+    "category": "Peptides: Recovery",
+    "form": "Injection",
+    "formatTag": "Injection",
+    "audience": "Adults",
+    "audienceNote": "Available for men and women.",
+    "intake": "#coming-soon",
+    "image": "assets/products/tb-500.jpg",
+    "imageAlt": "TB-500 injection",
+    "subhead": "An injectable peptide studied for faster recovery from strain and injury.",
+    "description": "An injectable peptide studied for faster recovery from strain and injury.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "TB-500 is used to support recovery from injury and training.",
+          "It is often paired with BPC-157.",
+          "TB-500 is an investigational peptide. It is not FDA-approved for any use. Most of the research is in animals or small studies, so human data is limited."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "TB-500 is a lab-made piece of a natural protein called thymosin beta-4.",
+          "Thymosin beta-4 helps cells move to areas that need repair.",
+          "Human studies are limited."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "You give yourself a small shot under the skin once a day at home.",
+          "Treatment is done in cycles of 8 weeks on, then 2 weeks off.",
+          "Your provider sets your plan and shows you how to inject."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is compounded by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Recovery",
+        "text": "Is used to support recovery from training and strain.",
+        "photo": "assets/photos/w/recovery-man.jpg",
+        "alt": "Man stretching outdoors after exercise"
+      },
+      {
+        "title": "Joints and tendons",
+        "text": "Studied for tendon, ligament, and muscle repair.",
+        "photo": "assets/photos/w/mobility-group.jpg",
+        "alt": "Group doing a stretching class together"
+      },
+      {
+        "title": "Staying active",
+        "text": "The goal is to help you keep moving and training.",
+        "photo": "assets/photos/w/run-woman.jpg",
+        "alt": "Woman jogging outdoors in the morning"
+      }
+    ],
+    "usage": {
+      "route": "Injection under the skin",
+      "frequency": "Once a day, 8 weeks on and 2 weeks off",
+      "where": "At home",
+      "included": "Syringes and alcohol swabs included"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "TB-500 is on banned lists for many sports.",
+    "contraindications": [
+      "Pregnant, breastfeeding, or trying to conceive",
+      "Active cancer or current cancer treatment",
+      "Active liver disease or severe kidney disease",
+      "Allergy to peptide medicines",
+      "Under 18",
+      "A family history of colon cancer",
+      "Athletes tested for banned substances"
+    ],
+    "compounded": true,
+    "pharmacy": "Optimal Balance"
+  },
+  {
+    "slug": "wolverine",
+    "name": "Wolverine",
+    "shortName": "Wolverine",
+    "category": "Peptides: Recovery",
+    "form": "Injection",
+    "formatTag": "Injection",
+    "audience": "Adults",
+    "audienceNote": "Available for men and women.",
+    "intake": "#coming-soon",
+    "image": "assets/products/wolverine.jpg",
+    "imageAlt": "Wolverine injection",
+    "subhead": "A 2-in-1 recovery injection studied for faster tissue repair.",
+    "description": "A 2-in-1 recovery injection studied for faster tissue repair.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "Wolverine is used to support recovery from muscle, tendon, and joint strain.",
+          "It combines two peptides that are often used together.",
+          "Both peptides are investigational and not FDA-approved. Human data is limited."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "BPC-157 is studied for blood vessel growth and tissue healing.",
+          "TB-500 is studied for helping cells move to areas that need repair.",
+          "Together, they are thought to support repair in different ways."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "You give yourself a small shot under the skin once a day at home.",
+          "Treatment is done in cycles of 8 weeks on, then 2 weeks off.",
+          "Your provider sets your plan and shows you how to inject."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is compounded by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Recovery",
+        "text": "Is used to support recovery from training and strain.",
+        "photo": "assets/photos/w/recovery-woman.jpg",
+        "alt": "Woman stretching outdoors after exercise"
+      },
+      {
+        "title": "Joints and tendons",
+        "text": "Studied for tendon, ligament, and muscle repair.",
+        "photo": "assets/photos/w/yoga-group.jpg",
+        "alt": "Group doing yoga together"
+      },
+      {
+        "title": "Staying active",
+        "text": "The goal is to help you keep moving and training.",
+        "photo": "assets/photos/w/run-group.jpg",
+        "alt": "Group of friends running together outdoors"
+      }
+    ],
+    "usage": {
+      "route": "Injection under the skin",
+      "frequency": "Once a day, 8 weeks on and 2 weeks off",
+      "where": "At home",
+      "included": "Syringes and alcohol swabs included"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "",
+    "contraindications": [
+      "Pregnant, breastfeeding, or trying to conceive",
+      "Active cancer or current cancer treatment",
+      "Active liver disease or severe kidney disease",
+      "Allergy to peptide medicines",
+      "Under 18",
+      "A family history of stomach or colon cancer",
+      "Any history of cancer (tell your provider)",
+      "Taking a blood thinner without your provider's approval",
+      "Athletes tested for banned substances"
+    ],
+    "compounded": true,
+    "pharmacy": "Optimal Balance"
+  },
+  {
+    "slug": "cjc-1295-ipamorelin",
+    "name": "CJC-1295 / Ipamorelin",
+    "shortName": "CJC-1295 / Ipamorelin",
+    "category": "Peptides: Growth Hormone",
+    "form": "Injection",
+    "formatTag": "Injection",
+    "audience": "Adults",
+    "audienceNote": "Available for men and women.",
+    "intake": "#coming-soon",
+    "image": "assets/products/cjc-1295-ipamorelin.jpg",
+    "imageAlt": "CJC-1295 / Ipamorelin injection",
+    "subhead": "A 2-in-1 nightly injection that boosts your natural growth hormone for recovery and sleep.",
+    "description": "A 2-in-1 nightly injection that boosts your natural growth hormone for recovery and sleep.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "CJC-1295 / Ipamorelin is used to support sleep, recovery, and body composition.",
+          "It works with your body's own growth hormone system.",
+          "Both peptides are investigational and not FDA-approved. Human data is limited."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "CJC-1295 acts like GHRH, a signal that tells the pituitary to release growth hormone.",
+          "Ipamorelin acts on a second signal that also triggers release.",
+          "Together, they aim to boost your natural nightly growth hormone pulse."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "You give yourself a small shot under the skin at bedtime.",
+          "It is often used 5 nights on and 2 nights off.",
+          "Treatment is done in cycles of 8 weeks on, then 2 weeks off."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is compounded by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Sleep",
+        "text": "Growth hormone is released mostly during deep sleep.",
+        "photo": "assets/photos/w/sleep-woman.jpg",
+        "alt": "Woman sleeping in bed in soft morning light"
+      },
+      {
+        "title": "Recovery",
+        "text": "Is used to support recovery from training.",
+        "photo": "assets/photos/w/recovery-man.jpg",
+        "alt": "Man stretching outdoors after exercise"
+      },
+      {
+        "title": "Body composition",
+        "text": "May support lean mass and body composition over time.",
+        "photo": "assets/photos/w/strength-woman.jpg",
+        "alt": "Woman lifting weights in a gym"
+      }
+    ],
+    "usage": {
+      "route": "Injection under the skin",
+      "frequency": "5 days a week, 8 weeks on and 2 weeks off",
+      "where": "At home",
+      "included": "Syringes and alcohol swabs included"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "",
+    "contraindications": [
+      "Under 25",
+      "Pituitary disease, a pituitary tumor, or acromegaly",
+      "Heart rhythm problems, heart valve disease, or a weak heart muscle",
+      "Diabetes that is not well controlled, or diabetic eye disease",
+      "Sleep apnea that is not treated",
+      "Any history of cancer",
+      "Pregnant or breastfeeding",
+      "Athletes tested for banned substances"
+    ],
+    "compounded": true,
+    "pharmacy": "Optimal Balance"
+  },
+  {
+    "slug": "tesamorelin",
+    "name": "Tesamorelin",
+    "shortName": "Tesamorelin",
+    "category": "Peptides: Growth Hormone",
+    "form": "Injection",
+    "formatTag": "Injection",
+    "audience": "Adults",
+    "audienceNote": "Available for men and women.",
+    "intake": "#coming-soon",
+    "image": "assets/products/tesamorelin.jpg",
+    "imageAlt": "Tesamorelin injection",
+    "subhead": "A nightly injection that boosts growth hormone and targets stubborn belly fat.",
+    "description": "A nightly injection that boosts growth hormone and targets stubborn belly fat.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "Tesamorelin is used to target visceral fat, the deep fat around the organs.",
+          "It is also used to support body composition with age.",
+          "A brand version is FDA-approved for belly fat in people with HIV. Other uses are off-label."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "Tesamorelin acts like GHRH, a signal that tells the pituitary to release growth hormone.",
+          "Growth hormone helps the body use stored fat for energy.",
+          "This is your own growth hormone, released in natural pulses."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "You give yourself a small shot under the skin at bedtime.",
+          "It is used 5 nights a week, for 8 weeks on and then 2 weeks off.",
+          "Do not combine it with other growth hormone peptides."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is compounded by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Visceral fat",
+        "text": "Is used to reduce deep belly fat.",
+        "photo": "assets/photos/w/hike-couple.jpg",
+        "alt": "Couple hiking together on a mountain trail"
+      },
+      {
+        "title": "Body composition",
+        "text": "May support lean mass and body composition.",
+        "photo": "assets/photos/w/strength-woman.jpg",
+        "alt": "Woman lifting weights in a gym"
+      },
+      {
+        "title": "Metabolic health",
+        "text": "Lower visceral fat is linked to better metabolic health.",
+        "photo": "assets/photos/w/meal-group.jpg",
+        "alt": "Friends sharing a healthy meal around a table"
+      }
+    ],
+    "usage": {
+      "route": "Injection under the skin",
+      "frequency": "5 days a week, 8 weeks on and 2 weeks off",
+      "where": "At home",
+      "included": "Syringes and alcohol swabs included"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "Compounded tesamorelin is not FDA-approved.",
+    "contraindications": [
+      "Any history of cancer, even in remission",
+      "Pituitary tumor, pituitary surgery, head radiation, or severe head injury",
+      "Diabetes that is not well controlled, or taking insulin or diabetes pills",
+      "Heart failure",
+      "Pregnant, breastfeeding, or trying to conceive",
+      "Allergy to tesamorelin or mannitol",
+      "Using another growth hormone peptide",
+      "Athletes tested for banned substances"
+    ],
+    "compounded": true,
+    "pharmacy": "Optimal Balance"
+  },
+  {
+    "slug": "sermorelin",
+    "name": "Sermorelin",
+    "shortName": "Sermorelin",
+    "category": "Peptides: Growth Hormone",
+    "form": "Injection",
+    "formatTag": "Injection",
+    "audience": "Adults",
+    "audienceNote": "Available for men and women.",
+    "intake": "#coming-soon",
+    "image": "assets/products/sermorelin.jpg",
+    "imageAlt": "Sermorelin injection",
+    "subhead": "A nightly injection that gently boosts your own growth hormone.",
+    "description": "A nightly injection that gently boosts your own growth hormone.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "Sermorelin is used to support sleep, recovery, and body composition.",
+          "It works with your body's own growth hormone system.",
+          "Compounded sermorelin is not FDA-approved."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "Sermorelin is a short form of GHRH, the signal that tells the pituitary to release growth hormone.",
+          "It boosts your natural nightly pulse rather than replacing growth hormone.",
+          "Your body keeps its normal feedback controls."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "You give yourself a small shot under the skin before bed, on an empty stomach.",
+          "It is often used 5 nights on and 2 nights off.",
+          "Treatment is done in cycles of 8 weeks on, then 2 weeks off."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is compounded by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Sleep",
+        "text": "Growth hormone is released mostly during deep sleep.",
+        "photo": "assets/photos/w/sleep-man.jpg",
+        "alt": "Man sleeping in bed in soft morning light"
+      },
+      {
+        "title": "Recovery",
+        "text": "Is used to support recovery from training.",
+        "photo": "assets/photos/w/recovery-woman.jpg",
+        "alt": "Woman stretching outdoors after exercise"
+      },
+      {
+        "title": "Body composition",
+        "text": "May support lean mass and body composition over time.",
+        "photo": "assets/photos/w/strength-man.jpg",
+        "alt": "Man lifting weights in a gym"
+      }
+    ],
+    "usage": {
+      "route": "Injection under the skin",
+      "frequency": "5 days a week, 8 weeks on and 2 weeks off",
+      "where": "At home",
+      "included": "Syringes and alcohol swabs included"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "",
+    "contraindications": [
+      "Under 25",
+      "Pituitary disease, a pituitary tumor, or acromegaly",
+      "Heart rhythm problems, heart valve disease, or a weak heart muscle",
+      "Diabetes that is not well controlled, or diabetic eye disease",
+      "Sleep apnea that is not treated",
+      "Any history of cancer",
+      "Pregnant or breastfeeding",
+      "Athletes tested for banned substances"
+    ],
+    "compounded": true,
+    "pharmacy": "Optimal Balance"
+  },
+  {
+    "slug": "mots-c",
+    "name": "MOTS-c",
+    "shortName": "MOTS-c",
+    "category": "Peptides: Metabolic",
+    "form": "Injection",
+    "formatTag": "Injection",
+    "audience": "Adults",
+    "audienceNote": "Available for men and women.",
+    "intake": "#coming-soon",
+    "image": "assets/products/mots-c.jpg",
+    "imageAlt": "MOTS-c injection",
+    "subhead": "An injectable peptide studied for energy and healthier metabolism.",
+    "description": "An injectable peptide studied for energy and healthier metabolism.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "MOTS-c is used to support energy, metabolic health, and exercise capacity.",
+          "It is studied for how the body uses sugar.",
+          "MOTS-c is an investigational peptide. It is not FDA-approved for any use. Most of the research is in animals or small studies, so human data is limited."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "MOTS-c is a small peptide made by your mitochondria, the energy centers of your cells.",
+          "In lab studies, it helped muscles take up and use sugar.",
+          "Human studies are early and small."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "You give yourself a small shot under the skin 5 days a week.",
+          "Many people use it in the morning, before exercise.",
+          "Treatment is done in cycles of 8 weeks on, then 2 weeks off."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is compounded by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Energy",
+        "text": "Is used to support daily energy.",
+        "photo": "assets/photos/w/run-woman.jpg",
+        "alt": "Woman jogging outdoors in the morning"
+      },
+      {
+        "title": "Metabolic health",
+        "text": "Studied for how the body uses sugar.",
+        "photo": "assets/photos/w/meal-group.jpg",
+        "alt": "Friends sharing a healthy meal around a table"
+      },
+      {
+        "title": "Exercise",
+        "text": "May pair well with a regular training habit.",
+        "photo": "assets/photos/w/strength-man.jpg",
+        "alt": "Man lifting weights in a gym"
+      }
+    ],
+    "usage": {
+      "route": "Injection under the skin",
+      "frequency": "5 days a week, 8 weeks on and 2 weeks off",
+      "where": "At home",
+      "included": "Syringes and alcohol swabs included"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "",
+    "contraindications": [
+      "Pregnant, breastfeeding, or trying to conceive",
+      "Active cancer or current cancer treatment",
+      "Any history of cancer, even in remission",
+      "Diabetes that is not well controlled, or taking insulin or diabetes pills",
+      "A mitochondrial disease",
+      "A current infection or fever (wait until you are well)",
+      "Athletes tested for banned substances"
+    ],
+    "compounded": true,
+    "pharmacy": "Optimal Balance"
+  },
+  {
+    "slug": "ghk-cu",
+    "name": "GHK-Cu",
+    "shortName": "GHK-Cu",
+    "category": "Peptides: Skin and Hair",
+    "form": "Injection",
+    "formatTag": "Injection",
+    "audience": "Adults",
+    "audienceNote": "Available for men and women.",
+    "intake": "#coming-soon",
+    "image": "assets/products/ghk-cu.jpg",
+    "imageAlt": "GHK-Cu injection",
+    "subhead": "A copper peptide injection studied for firmer skin, thicker hair, and healing.",
+    "description": "A copper peptide injection studied for firmer skin, thicker hair, and healing.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "GHK-Cu is used to support skin quality, hair, and healing.",
+          "Many people use it for signs of skin aging.",
+          "GHK-Cu is an investigational peptide. It is not FDA-approved for any use. Most of the research is in animals or small studies, so human data is limited."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "GHK-Cu is a small copper-binding peptide found in your blood. Levels drop with age.",
+          "In lab studies, it boosted collagen and helped repair tissue.",
+          "Most data comes from skin creams and lab work."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "You give yourself a small shot under the skin 5 days a week at home.",
+          "Treatment is done in cycles of 8 weeks on, then 2 weeks off.",
+          "Mild redness or a sting at the site is common."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is compounded by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Skin",
+        "text": "Studied for collagen and skin firmness.",
+        "photo": "assets/photos/w/skin-woman.jpg",
+        "alt": "Woman doing her skin care routine"
+      },
+      {
+        "title": "Hair",
+        "text": "Also studied for support of hair thickness.",
+        "photo": "assets/photos/w/hair-woman.jpg",
+        "alt": "Woman brushing her hair"
+      },
+      {
+        "title": "Healing",
+        "text": "Studied for wound and tissue healing.",
+        "photo": "assets/photos/w/skin-man.jpg",
+        "alt": "Man doing his skin care routine"
+      }
+    ],
+    "usage": {
+      "route": "Injection under the skin",
+      "frequency": "5 days a week, 8 weeks on and 2 weeks off",
+      "where": "At home",
+      "included": "Syringes and alcohol swabs included"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "",
+    "contraindications": [
+      "Pregnant, breastfeeding, or trying to conceive",
+      "Active cancer or current cancer treatment",
+      "Wilson's disease or another copper disorder",
+      "Severe zinc deficiency",
+      "Any history of melanoma or other cancer (tell your provider)",
+      "An active infection",
+      "Allergy to copper peptides"
+    ],
+    "compounded": true,
+    "pharmacy": "Optimal Balance"
+  },
+  {
+    "slug": "glow",
+    "name": "GLOW",
+    "shortName": "GLOW",
+    "category": "Peptides: Skin and Recovery",
+    "form": "Injection",
+    "formatTag": "Injection",
+    "audience": "Adults",
+    "audienceNote": "Available for men and women.",
+    "intake": "#coming-soon",
+    "image": "assets/products/glow.jpg",
+    "imageAlt": "GLOW injection",
+    "subhead": "A 3-in-1 injection studied for skin quality and recovery.",
+    "description": "A 3-in-1 injection studied for skin quality and recovery.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "GLOW is used to support skin, tissue repair, and recovery.",
+          "It combines a copper peptide with two recovery peptides.",
+          "All three peptides are investigational and not FDA-approved. Human data is limited."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "GHK-Cu is studied for collagen and skin repair.",
+          "BPC-157 and TB-500 are studied for tissue healing and recovery.",
+          "The blend aims to support repair from the inside."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "You give yourself a small shot under the skin once a day at home.",
+          "Treatment is done in cycles of 8 weeks on, then 2 weeks off.",
+          "Your provider sets your plan and shows you how to inject."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is compounded by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Skin",
+        "text": "Studied for collagen and skin firmness.",
+        "photo": "assets/photos/w/skin-man.jpg",
+        "alt": "Man doing his skin care routine"
+      },
+      {
+        "title": "Recovery",
+        "text": "Is used to support recovery from training and strain.",
+        "photo": "assets/photos/w/recovery-woman.jpg",
+        "alt": "Woman stretching outdoors after exercise"
+      },
+      {
+        "title": "Healing",
+        "text": "Studied for wound and tissue healing.",
+        "photo": "assets/photos/w/skin-woman.jpg",
+        "alt": "Woman doing her skin care routine"
+      }
+    ],
+    "usage": {
+      "route": "Injection under the skin",
+      "frequency": "Once a day, 8 weeks on and 2 weeks off",
+      "where": "At home",
+      "included": "Syringes and alcohol swabs included"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "",
+    "contraindications": [
+      "Pregnant, breastfeeding, or trying to conceive",
+      "Active cancer or current cancer treatment",
+      "Active liver disease or severe kidney disease",
+      "Allergy to peptide medicines",
+      "Under 18",
+      "Wilson's disease or another copper disorder",
+      "Severe zinc deficiency",
+      "Any history of melanoma or other cancer (tell your provider)",
+      "An active infection",
+      "A family history of colon cancer",
+      "Athletes tested for banned substances"
+    ],
+    "compounded": true,
+    "pharmacy": "Optimal Balance"
+  },
+  {
+    "slug": "klow",
+    "name": "KLOW",
+    "shortName": "KLOW",
+    "category": "Peptides: Skin, Gut and Recovery",
+    "form": "Injection",
+    "formatTag": "Injection",
+    "audience": "Adults",
+    "audienceNote": "Available for men and women.",
+    "intake": "#coming-soon",
+    "image": "assets/products/klow.jpg",
+    "imageAlt": "KLOW injection",
+    "subhead": "A 4-in-1 injection studied for skin, gut, and recovery.",
+    "description": "A 4-in-1 injection studied for skin, gut, and recovery.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "KLOW is used to support skin, gut health, and recovery.",
+          "It adds KPV to the GLOW blend.",
+          "All four peptides are investigational and not FDA-approved. Human data is limited."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "GHK-Cu is studied for collagen and skin repair.",
+          "BPC-157 and TB-500 are studied for tissue healing and recovery.",
+          "KPV is a small peptide studied for calming inflammation, including in the gut."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "You give yourself a small shot under the skin once a day at home.",
+          "Treatment is done in cycles of 8 weeks on, then 2 weeks off.",
+          "Your provider sets your plan and shows you how to inject."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is compounded by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Skin",
+        "text": "Studied for collagen and skin firmness.",
+        "photo": "assets/photos/w/skin-woman.jpg",
+        "alt": "Woman doing her skin care routine"
+      },
+      {
+        "title": "Gut health",
+        "text": "KPV is studied for calming gut inflammation.",
+        "photo": "assets/photos/w/meal-couple.jpg",
+        "alt": "Couple cooking a healthy meal at home"
+      },
+      {
+        "title": "Recovery",
+        "text": "Is used to support recovery from training and strain.",
+        "photo": "assets/photos/w/recovery-man.jpg",
+        "alt": "Man stretching outdoors after exercise"
+      }
+    ],
+    "usage": {
+      "route": "Injection under the skin",
+      "frequency": "Once a day, 8 weeks on and 2 weeks off",
+      "where": "At home",
+      "included": "Syringes and alcohol swabs included"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "",
+    "contraindications": [
+      "Pregnant, breastfeeding, or trying to conceive",
+      "Active cancer or current cancer treatment",
+      "Active liver disease or severe kidney disease",
+      "Allergy to peptide medicines",
+      "Under 18",
+      "Wilson's disease or another copper disorder",
+      "Severe zinc deficiency",
+      "Any history of melanoma or other cancer (tell your provider)",
+      "An active infection",
+      "A family history of stomach or colon cancer",
+      "Taking medicines that weaken the immune system",
+      "Athletes tested for banned substances"
+    ],
+    "compounded": true,
+    "pharmacy": "Optimal Balance"
+  },
+  {
+    "slug": "oral-kpv",
+    "name": "Oral KPV",
+    "shortName": "Oral KPV",
+    "category": "Peptides: Gut Health",
+    "form": "Capsule",
+    "formatTag": "Capsule",
+    "audience": "Adults",
+    "audienceNote": "Available for men and women.",
+    "intake": "#coming-soon",
+    "image": "assets/products/oral-kpv.jpg",
+    "imageAlt": "Oral KPV capsule",
+    "subhead": "A daily capsule studied for calming gut inflammation.",
+    "description": "A daily capsule studied for calming gut inflammation.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "Oral KPV is used to support gut comfort and a healthy gut lining.",
+          "Taken by mouth, it reaches the gut directly.",
+          "KPV is an investigational peptide. It is not FDA-approved for any use. Most of the research is in animals or small studies, so human data is limited."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "KPV is a tiny piece of a natural hormone called alpha-MSH.",
+          "In lab studies, it calmed inflammation in the gut lining.",
+          "Human studies are limited."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "Take capsules by mouth, as your provider directs.",
+          "It is often used for several weeks at a time.",
+          "Tell your provider about any new stomach symptoms."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is compounded by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Gut comfort",
+        "text": "Studied for calming gut inflammation.",
+        "photo": "assets/photos/w/meal-group.jpg",
+        "alt": "Friends sharing a healthy meal around a table"
+      },
+      {
+        "title": "No needles",
+        "text": "A capsule you take at home.",
+        "photo": "assets/photos/w/focus-man.jpg",
+        "alt": "Man working at a laptop"
+      },
+      {
+        "title": "Daily routine",
+        "text": "Fits easily into your morning or evening.",
+        "photo": "assets/photos/w/yoga-group.jpg",
+        "alt": "Group doing yoga together"
+      }
+    ],
+    "usage": {
+      "route": "Capsule by mouth",
+      "frequency": "One capsule a day, 8 weeks on and 2 weeks off",
+      "where": "At home",
+      "included": "Ships discreetly to your door"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "",
+    "contraindications": [
+      "Pregnant, breastfeeding, or trying to conceive",
+      "Active cancer or current cancer treatment",
+      "Active liver disease or severe kidney disease",
+      "Allergy to peptide medicines",
+      "Under 18",
+      "Taking strong medicines that weaken the immune system"
+    ],
+    "compounded": true,
+    "pharmacy": "Optimal Balance"
+  },
+  {
+    "slug": "semax",
+    "name": "Semax Nasal Spray",
+    "shortName": "Semax",
+    "category": "Peptides: Focus",
+    "form": "Nasal spray",
+    "formatTag": "Nasal spray",
+    "audience": "Adults",
+    "audienceNote": "Available for men and women.",
+    "intake": "#coming-soon",
+    "image": "assets/products/semax.jpg",
+    "imageAlt": "Semax Nasal Spray nasal spray",
+    "subhead": "A nasal spray studied for sharper focus and mental clarity.",
+    "description": "A nasal spray studied for sharper focus and mental clarity.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "Semax is used to support focus, memory, and mental clarity.",
+          "Some people use it for brain fog.",
+          "Semax is approved in Russia. It is not FDA-approved in the US."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "Semax is a lab-made peptide based on a piece of the hormone ACTH.",
+          "Studies suggest it raises BDNF, a protein that supports brain cells.",
+          "Most research comes from outside the US and is limited."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "Spray into the nose once a day, as your provider directs.",
+          "Many people use it in the morning.",
+          "Treatment is done in cycles of 8 weeks on, then 2 weeks off."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is compounded by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Focus",
+        "text": "Is used to support focus and attention.",
+        "photo": "assets/photos/w/focus-woman.jpg",
+        "alt": "Woman working at a laptop"
+      },
+      {
+        "title": "Mental clarity",
+        "text": "Some people use it for brain fog.",
+        "photo": "assets/photos/w/calm-man.jpg",
+        "alt": "Man relaxing by a window in a quiet room"
+      },
+      {
+        "title": "Easy to use",
+        "text": "A nasal spray, with no shots.",
+        "photo": "assets/photos/w/focus-man.jpg",
+        "alt": "Man working at a laptop"
+      }
+    ],
+    "usage": {
+      "route": "Nasal spray",
+      "frequency": "Once a day as needed",
+      "where": "At home",
+      "included": "Ships discreetly to your door"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "",
+    "contraindications": [
+      "Pregnant, breastfeeding, or trying to conceive",
+      "Active cancer or current cancer treatment",
+      "Active liver disease or severe kidney disease",
+      "Allergy to peptide medicines",
+      "Under 18",
+      "Seizures or a seizure disorder",
+      "Psychosis or a serious mental health condition",
+      "Taking benzodiazepines, SSRIs, or SNRIs (tell your provider)"
+    ],
+    "compounded": true,
+    "pharmacy": "Optimal Balance"
+  },
+  {
+    "slug": "semax-selank",
+    "name": "Semax / Selank Nasal Spray",
+    "shortName": "Semax / Selank",
+    "category": "Peptides: Focus and Calm",
+    "form": "Nasal spray",
+    "formatTag": "Nasal spray",
+    "audience": "Adults",
+    "audienceNote": "Available for men and women.",
+    "intake": "#coming-soon",
+    "image": "assets/products/semax-selank.jpg",
+    "imageAlt": "Semax / Selank Nasal Spray nasal spray",
+    "subhead": "A 2-in-1 nasal spray studied for focus with calm.",
+    "description": "A 2-in-1 nasal spray studied for focus with calm.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "Semax / Selank is used to support focus and a calm mood.",
+          "It pairs a focus peptide with a calming peptide.",
+          "Both are approved in Russia. Neither is FDA-approved in the US."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "Semax is based on a piece of the hormone ACTH. It is studied for focus and memory.",
+          "Selank is based on a natural immune peptide. It is studied for anxiety and stress.",
+          "Most research comes from outside the US and is limited."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "Spray into the nose once a day, often 5 days a week.",
+          "If you are new to it, your provider may start you on a lower amount.",
+          "Treatment is done in cycles of 8 weeks on, then 2 weeks off."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is compounded by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Focus",
+        "text": "Semax is used to support focus and attention.",
+        "photo": "assets/photos/w/focus-man.jpg",
+        "alt": "Man working at a laptop"
+      },
+      {
+        "title": "Calm",
+        "text": "Selank is studied for stress and anxiety.",
+        "photo": "assets/photos/w/calm-woman.jpg",
+        "alt": "Woman relaxing by a window in a quiet room"
+      },
+      {
+        "title": "Easy to use",
+        "text": "A nasal spray, with no shots.",
+        "photo": "assets/photos/w/hike-group.jpg",
+        "alt": "Group of friends hiking on a trail"
+      }
+    ],
+    "usage": {
+      "route": "Nasal spray",
+      "frequency": "Once a day as needed",
+      "where": "At home",
+      "included": "Ships discreetly to your door"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "This blend is a Tier 2 treatment, meaning the data is more limited. It is only prescribed after a careful talk about risks.",
+    "contraindications": [
+      "Pregnant, breastfeeding, or trying to conceive",
+      "Active cancer or current cancer treatment",
+      "Active liver disease or severe kidney disease",
+      "Allergy to peptide medicines",
+      "Under 18",
+      "Seizures or a seizure disorder",
+      "Psychosis or a serious mental health condition",
+      "Taking benzodiazepines, SSRIs, or SNRIs (tell your provider)"
+    ],
+    "compounded": true,
+    "pharmacy": "Optimal Balance"
+  },
+  {
+    "slug": "nad",
+    "name": "NAD+",
+    "shortName": "NAD+",
+    "category": "Wellness",
+    "form": "Injection",
+    "formatTag": "Injection",
+    "audience": "Adults",
+    "audienceNote": "Available for men and women.",
+    "intake": "#coming-soon",
+    "image": "assets/products/nad.jpg",
+    "imageAlt": "NAD+ injection",
+    "subhead": "An injection that fuels cellular energy and repair.",
+    "description": "An injection that fuels cellular energy and repair.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "NAD+ is used to support energy and healthy aging.",
+          "Some people use it for low energy or mental fog.",
+          "Injectable NAD+ is compounded and not FDA-approved."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "NAD+ is a molecule found in every cell. Cells use it to make energy.",
+          "It also helps with DNA repair.",
+          "NAD+ levels drop with age. Research on adding it back is still early."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "You give yourself a small shot under the skin 3 times a week at home.",
+          "Inject slowly. Flushing or a warm feeling can happen.",
+          "Your provider sets your dose and schedule."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is compounded by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Energy",
+        "text": "Is used to support daily energy.",
+        "photo": "assets/photos/w/run-man.jpg",
+        "alt": "Man jogging outdoors in the morning"
+      },
+      {
+        "title": "Healthy aging",
+        "text": "NAD+ plays a role in cell repair.",
+        "photo": "assets/photos/w/hike-couple.jpg",
+        "alt": "Couple hiking together on a mountain trail"
+      },
+      {
+        "title": "Mental clarity",
+        "text": "Some people use it for mental fog.",
+        "photo": "assets/photos/w/focus-woman.jpg",
+        "alt": "Woman working at a laptop"
+      }
+    ],
+    "usage": {
+      "route": "Injection under the skin",
+      "frequency": "3 times a week",
+      "where": "At home",
+      "included": "Syringes and alcohol swabs included"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "",
+    "contraindications": [
+      "Heart rhythm problems or heart failure",
+      "Taking a blood thinner",
+      "Heart, liver, or kidney disease that is not well controlled",
+      "Pregnant or breastfeeding",
+      "Active cancer"
+    ],
+    "compounded": true,
+    "pharmacy": "Optimal Balance"
+  },
+  {
+    "slug": "glutathione",
+    "name": "Glutathione",
+    "shortName": "Glutathione",
+    "category": "Wellness",
+    "form": "Injection",
+    "formatTag": "Injection",
+    "audience": "Adults",
+    "audienceNote": "Available for men and women.",
+    "intake": "#coming-soon",
+    "image": "assets/products/glutathione.jpg",
+    "imageAlt": "Glutathione injection",
+    "subhead": "An antioxidant injection that supports cell health and liver detox.",
+    "description": "An antioxidant injection that supports cell health and liver detox.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "Glutathione is used to support antioxidant levels and cell health.",
+          "Some people use it to support skin tone.",
+          "Injectable glutathione is compounded and not FDA-approved."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "Glutathione is your body's main antioxidant.",
+          "It helps protect cells from damage and supports the liver.",
+          "Levels can drop with age, stress, and illness."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "You give yourself a small shot under the skin 3 to 4 times a week at home.",
+          "Rotate injection sites.",
+          "Your provider sets your dose and schedule."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is compounded by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Antioxidant support",
+        "text": "Is used to support the body's defense against cell damage.",
+        "photo": "assets/photos/w/meal-group.jpg",
+        "alt": "Friends sharing a healthy meal around a table"
+      },
+      {
+        "title": "Skin",
+        "text": "Some people use it to support skin tone.",
+        "photo": "assets/photos/w/skin-woman.jpg",
+        "alt": "Woman doing her skin care routine"
+      },
+      {
+        "title": "Healthy aging",
+        "text": "Often used as part of a wellness routine.",
+        "photo": "assets/photos/w/swim-man.jpg",
+        "alt": "Man swimming laps in a pool"
+      }
+    ],
+    "usage": {
+      "route": "Injection under the skin",
+      "frequency": "3 to 4 times a week",
+      "where": "At home",
+      "included": "Syringes and alcohol swabs included"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "",
+    "contraindications": [
+      "Allergy to glutathione",
+      "Asthma (it can cause wheezing in some people)",
+      "An organ transplant, or taking medicines that weaken the immune system",
+      "Pregnant or breastfeeding"
+    ],
+    "compounded": true,
+    "pharmacy": "Optimal Balance"
+  },
+  {
+    "slug": "anastrozole",
+    "name": "Anastrozole",
+    "shortName": "Anastrozole",
+    "category": "Testosterone",
+    "form": "Oral tablet",
+    "formatTag": "Oral tablet",
+    "audience": "Men",
+    "audienceNote": "For men. Only offered as an add-on to Testosterone Replacement Therapy (TRT) or Testosterone Adjunctive Therapy, for high estrogen levels.",
+    "intake": "#coming-soon",
+    "image": "assets/products/anastrozole.jpg",
+    "imageAlt": "Anastrozole oral tablet",
+    "subhead": "A weekly tablet that keeps estrogen in balance on testosterone therapy.",
+    "description": "A weekly tablet that keeps estrogen in balance on testosterone therapy.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "Welli only offers anastrozole as an add-on to TRT or Testosterone Adjunctive Therapy, not on its own.",
+          "Some men on testosterone make too much estrogen.",
+          "Anastrozole is used to bring estrogen back into a healthy range.",
+          "It is only used when lab results show it is needed."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "Your body turns some testosterone into estrogen using an enzyme called aromatase.",
+          "Anastrozole blocks this enzyme, so less estrogen is made.",
+          "Too little estrogen also causes problems, so lab checks guide the dose.",
+          "Treatment starts only after a Welli provider approves it based on your symptoms and lab results."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "You take a small tablet by mouth, often once or twice a week.",
+          "Your provider sets how often based on your labs.",
+          "Do not take extra doses. Low estrogen can harm bones, mood, and sex drive."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Lab results help guide whether this treatment fits you and how it is adjusted.",
+          "Your medication is filled by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Hormone balance",
+        "text": "Is used to keep estrogen in range while on testosterone therapy.",
+        "photo": "assets/photos/w/calm-man.jpg",
+        "alt": "Man relaxing by a window in a quiet room"
+      },
+      {
+        "title": "Lab-guided care",
+        "text": "Used only when blood tests show high estrogen.",
+        "photo": "assets/photos/w/consult-man.jpg",
+        "alt": "Man on a video call with his provider"
+      },
+      {
+        "title": "Supports your plan",
+        "text": "Can help some men stay on testosterone therapy comfortably.",
+        "photo": "assets/photos/w/strength-man.jpg",
+        "alt": "Man lifting weights in a gym"
+      }
+    ],
+    "usage": {
+      "route": "Tablet by mouth",
+      "frequency": "Once or twice a week, as directed",
+      "where": "At home",
+      "included": "Ships discreetly to your door"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. Some Welli medications are compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "Anastrozole is FDA-approved for breast cancer in women. Use in men to lower estrogen is off-label.",
+    "contraindications": [
+      "Not on testosterone therapy with lab-confirmed high estrogen",
+      "Low bone density or osteoporosis (tell your provider)",
+      "Allergy to anastrozole",
+      "Pregnant or breastfeeding"
+    ],
+    "compounded": false,
+    "pharmacy": "Hillstone / Strive"
+  },
+  {
+    "slug": "oral-minoxidil",
+    "name": "Oral Minoxidil",
+    "shortName": "Oral Minoxidil",
+    "category": "Hair",
+    "form": "Oral tablet",
+    "formatTag": "Oral tablet",
+    "audience": "Adults",
+    "audienceNote": "Available for men and women.",
+    "intake": "#coming-soon",
+    "image": "assets/products/oral-minoxidil.jpg",
+    "imageAlt": "Oral Minoxidil oral tablet",
+    "subhead": "A low-dose daily tablet that helps regrow thicker hair.",
+    "description": "A low-dose daily tablet that helps regrow thicker hair.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "Low-dose oral minoxidil is used for thinning hair.",
+          "Some people choose it over a liquid or foam.",
+          "Hair changes take time. Most people need several months to see a difference."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "Minoxidil widens blood vessels.",
+          "It is thought to lengthen the growth phase of hair.",
+          "It was first made as a blood pressure medicine."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "Take one tablet by mouth each day.",
+          "Do not use it with topical minoxidil unless your provider says so.",
+          "Shedding can increase for a few weeks at the start. This is common."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is filled by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Hair thickness",
+        "text": "Is used to support thicker, fuller hair.",
+        "photo": "assets/photos/w/hair-woman.jpg",
+        "alt": "Woman brushing her hair"
+      },
+      {
+        "title": "Simple routine",
+        "text": "One tablet a day, with no liquids to apply.",
+        "photo": "assets/photos/w/calm-man.jpg",
+        "alt": "Man relaxing by a window in a quiet room"
+      },
+      {
+        "title": "Men and women",
+        "text": "Used for hair thinning in both men and women.",
+        "photo": "assets/photos/w/hike-couple.jpg",
+        "alt": "Couple hiking together on a mountain trail"
+      }
+    ],
+    "usage": {
+      "route": "Tablet by mouth",
+      "frequency": "Once a day",
+      "where": "At home",
+      "included": "Ships discreetly to your door"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. Some Welli medications are compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "Oral minoxidil is FDA-approved for high blood pressure. Low-dose use for hair is off-label. Call your provider if your resting pulse goes up a lot, or you gain 5 pounds or more quickly.",
+    "contraindications": [
+      "Heart disease, a past heart attack, heart failure, or stroke",
+      "Fluid around the heart, or pericarditis",
+      "Low blood pressure, or fainting when you stand",
+      "Kidney disease or dialysis",
+      "A rare adrenal tumor called pheochromocytoma",
+      "Pregnant, trying to conceive, or breastfeeding",
+      "Under 18"
+    ],
+    "compounded": false,
+    "pharmacy": "Optimal Balance"
+  },
+  {
+    "slug": "topical-minoxidil-finasteride",
+    "name": "Topical Minoxidil / Finasteride",
+    "shortName": "Topical minoxidil / finasteride",
+    "category": "Hair",
+    "form": "Topical solution",
+    "formatTag": "Topical solution",
+    "audience": "Men",
+    "audienceNote": "For men.",
+    "intake": "#coming-soon",
+    "image": "assets/products/topical-minoxidil-finasteride.jpg",
+    "imageAlt": "Topical Minoxidil / Finasteride topical solution",
+    "subhead": "A 2-in-1 scalp solution that regrows hair and blocks the hormone behind hair loss.",
+    "description": "A 2-in-1 scalp solution that regrows hair and blocks the hormone behind hair loss.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "This solution is used for male pattern hair loss.",
+          "It combines two medicines in one step.",
+          "Hair changes take time. Most men need several months to see a difference."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "Minoxidil is thought to lengthen the growth phase of hair.",
+          "Finasteride lowers DHT, a hormone that shrinks hair follicles.",
+          "Putting finasteride on the scalp is meant to limit how much reaches the rest of the body."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "Apply to a dry scalp twice a day, as your provider directs.",
+          "Wash your hands after each use.",
+          "Shedding can increase for a few weeks at the start. This is common."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is compounded by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Hair thickness",
+        "text": "Is used to support thicker, fuller hair.",
+        "photo": "assets/photos/w/hair-man.jpg",
+        "alt": "Man running a hand through his hair"
+      },
+      {
+        "title": "Two in one",
+        "text": "Two hair loss medicines in one step.",
+        "photo": "assets/photos/w/skin-man.jpg",
+        "alt": "Man doing his skin care routine"
+      },
+      {
+        "title": "Targeted",
+        "text": "Applied right where you want it.",
+        "photo": "assets/photos/w/calm-man.jpg",
+        "alt": "Man relaxing by a window in a quiet room"
+      }
+    ],
+    "usage": {
+      "route": "Solution on the scalp",
+      "frequency": "Twice a day",
+      "where": "At home",
+      "included": "Ships discreetly to your door"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "Topical finasteride is compounded and not FDA-approved. Finasteride can affect PSA test results, so tell any doctor who checks your PSA.",
+    "contraindications": [
+      "Women who are or may become pregnant (do not handle it)",
+      "Allergy to minoxidil or finasteride",
+      "Prostate cancer, or a raised PSA (tell your provider)",
+      "Heart disease or low blood pressure (tell your provider)",
+      "Under 18"
+    ],
+    "compounded": true,
+    "pharmacy": "Optimal Balance"
+  },
+  {
+    "slug": "estradiol",
+    "name": "Estradiol",
+    "shortName": "Estradiol",
+    "category": "Women's Hormone Therapy",
+    "form": "Patch, gel, cream or pill",
+    "formatTag": "Patch, gel, cream or pill",
+    "audience": "Women",
+    "audienceNote": "For women in perimenopause or menopause.",
+    "intake": "#coming-soon",
+    "image": "assets/products/estradiol.jpg",
+    "imageAlt": "Estradiol for menopause hormone therapy",
+    "subhead": "The main treatment in menopause hormone therapy, used for hot flashes, night sweats, and sleep.",
+    "description": "The main treatment in menopause hormone therapy, used for hot flashes, night sweats, and sleep.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "Estrogen is the main treatment in menopause hormone therapy. It replaces the estrogen your body makes less of.",
+          "It is used for hot flashes, night sweats, broken sleep, mood changes, brain fog, and joint pain.",
+          "Staying on it longer is linked to stronger bones. Results vary, and they build over weeks to months."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "Estradiol is the same estrogen your body makes.",
+          "Through the skin, it goes straight into the blood and skips the liver. Pills pass through the liver first, which adds a small risk of clots and stroke.",
+          "If you have a uterus, you also need progesterone. Estrogen alone can thicken the lining of the uterus. Progesterone protects it.",
+          "Treatment starts only after a Welli provider approves it based on your symptoms and health history."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "Cream goes on clean, dry skin every night, often on the upper outer buttock. A patch goes on twice a week. Follow your label for other forms.",
+          "Never put this estrogen on your breasts, vulva, or inside the vagina. Wash your hands and avoid skin contact with others for at least an hour.",
+          "Most people notice a change in 4 to 6 weeks. Your dose stays the same for about 12 weeks before it is changed."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is filled by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Hot flashes and sleep",
+        "text": "Is used to ease hot flashes, night sweats, and broken sleep. These often improve first.",
+        "photo": "assets/photos/w/sleep-woman.jpg",
+        "alt": "Woman sleeping in bed in soft morning light"
+      },
+      {
+        "title": "Mood and focus",
+        "text": "May help with mood swings, brain fog, and joint aches over the first few months.",
+        "photo": "assets/photos/w/calm-woman.jpg",
+        "alt": "Woman relaxing by a window in a quiet room"
+      },
+      {
+        "title": "Bone health",
+        "text": "Staying on it is linked to fewer bone fractures. The benefit grows the longer you use it.",
+        "photo": "assets/photos/w/strength-woman.jpg",
+        "alt": "Woman lifting weights in a gym"
+      }
+    ],
+    "usage": {
+      "route": "Patch, gel, cream, or pill",
+      "frequency": "Daily, or twice a week for a patch",
+      "where": "At home",
+      "included": "Ships discreetly to your door"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. Some forms of estradiol are compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "Estrogen with progesterone carries a small increased risk of breast cancer, small in absolute terms, rising with duration. Pills are not used for smokers. Keep up your mammograms and cervical screening. Get care right away for calf pain or swelling, chest pain, trouble breathing, a sudden bad headache, or weakness on one side.",
+    "contraindications": [
+      "Breast cancer, or cancer of the uterus or ovaries",
+      "A blood clot (DVT or PE), a stroke, or a clotting disorder",
+      "Heart disease (coronary artery disease) or a narrowed heart valve",
+      "Active liver disease",
+      "Porphyria",
+      "Diabetes, cholesterol, or blood pressure that is not well controlled",
+      "Vaginal bleeding that has not been checked by a doctor",
+      "Pregnant or breastfeeding",
+      "Smoking or migraine with aura (tell your provider; pills are not used for smokers)"
+    ],
+    "compounded": true,
+    "pharmacy": ""
+  },
+  {
+    "slug": "progesterone",
+    "name": "Progesterone",
+    "shortName": "Progesterone",
+    "category": "Women's Hormone Therapy",
+    "form": "Oral capsule",
+    "formatTag": "Nightly oral capsule",
+    "audience": "Women",
+    "audienceNote": "For women with a uterus who take estrogen.",
+    "intake": "#coming-soon",
+    "image": "assets/products/progesterone.jpg",
+    "imageAlt": "Oral micronized progesterone capsule",
+    "subhead": "A nightly capsule that protects the uterus when you take estrogen, and may help you sleep.",
+    "description": "A nightly capsule that protects the uterus when you take estrogen, and may help you sleep.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "Progesterone is part of menopause hormone therapy for women who have a uterus.",
+          "If you have a uterus and take estrogen, you also need progesterone. Its main job is to protect the lining of the uterus.",
+          "Taken at bedtime, it may also help with sleep."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "Estrogen alone can thicken the lining of the uterus and raise the risk of uterine cancer. Progesterone lowers that risk.",
+          "This is oral micronized progesterone, the same hormone your body makes. Creams do not reliably protect the uterus.",
+          "It acts on calming signals in the brain, which is why it can make you drowsy.",
+          "Treatment starts only after a Welli provider approves it based on your symptoms and health history."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "Swallow 1 capsule with a sip of water every night at bedtime.",
+          "Do not drive after you take it. Alcohol and sleep medicines add to the drowsiness.",
+          "If you have a uterus, do not stop progesterone while you still use estrogen. Talk to your provider first."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is filled by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Protects the uterus",
+        "text": "Is used to protect the lining of the uterus while you take estrogen.",
+        "photo": "assets/photos/w/consult-woman.jpg",
+        "alt": "Woman on a video call with her provider"
+      },
+      {
+        "title": "Sleep",
+        "text": "Taken at bedtime, it may help you fall asleep and stay asleep.",
+        "photo": "assets/photos/w/sleep-woman.jpg",
+        "alt": "Woman sleeping in bed in soft morning light"
+      },
+      {
+        "title": "Same as your own",
+        "text": "Micronized progesterone is the same hormone your body makes.",
+        "photo": "assets/photos/w/yoga-group.jpg",
+        "alt": "Group doing yoga together"
+      }
+    ],
+    "usage": {
+      "route": "Capsule by mouth",
+      "frequency": "Every night at bedtime",
+      "where": "At home",
+      "included": "Ships discreetly to your door"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "Some progesterone capsules contain peanut oil. Tell your provider if you have a peanut allergy. Morning grogginess, dizziness, or low mood can happen early and usually settle by week 8.",
+    "contraindications": [
+      "Breast cancer, or cancer of the uterus or ovaries",
+      "A blood clot (DVT or PE), a stroke, or a clotting disorder",
+      "Heart disease (coronary artery disease) or a narrowed heart valve",
+      "Active liver disease",
+      "Porphyria",
+      "Diabetes, cholesterol, or blood pressure that is not well controlled",
+      "Vaginal bleeding that has not been checked by a doctor",
+      "Pregnant or breastfeeding",
+      "Peanut allergy (tell your provider)"
+    ],
+    "compounded": true,
+    "pharmacy": ""
+  },
+  {
+    "slug": "testosterone-women",
+    "name": "Testosterone for Women",
+    "shortName": "Testosterone for women",
+    "category": "Women's Hormone Therapy",
+    "form": "Low-dose cream",
+    "formatTag": "Low-dose nightly cream",
+    "audience": "Women",
+    "audienceNote": "For women.",
+    "intake": "#coming-soon",
+    "image": "assets/products/testosterone-women.jpg",
+    "imageAlt": "Low-dose testosterone cream for women",
+    "subhead": "A low-dose nightly cream used for low sex drive that is distressing and has lasted more than 6 months.",
+    "description": "A low-dose nightly cream used for low sex drive that is distressing and has lasted more than 6 months.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "Testosterone for women is used for low sex drive that is distressing to you or your relationship and has lasted more than 6 months.",
+          "It may also be offered after 3 months on estrogen and progesterone if energy, muscle, or sleep have not improved.",
+          "It is not a first treatment for tiredness. Results vary and can take 3 to 6 months."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "Testosterone is a hormone women make too. A small amount of cream is rubbed into the skin each night.",
+          "It passes through the skin into the blood.",
+          "Too much can cause unwanted hair, acne, a deeper voice, or changes to the clitoris. Some of these may not go away, so the dose stays low.",
+          "Treatment starts only after a Welli provider approves it based on your symptoms and health history."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "Rub the cream into clean, dry skin every night, often on the upper outer buttock. If you also use estrogen cream, use a different spot.",
+          "Never put it on the vulva, inside the vagina, or on the breasts. Do not add more on your own.",
+          "Wash your hands and avoid skin contact with others for at least an hour."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is compounded by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Sex drive",
+        "text": "Is used for low sex drive that is distressing and has lasted more than 6 months.",
+        "photo": "assets/photos/w/couple-close.jpg",
+        "alt": "Couple embracing close together"
+      },
+      {
+        "title": "Followed by a provider",
+        "text": "Your provider checks in on how you feel and watches for signs the dose is too high.",
+        "photo": "assets/photos/w/consult-woman.jpg",
+        "alt": "Woman on a video call with her provider"
+      },
+      {
+        "title": "Low dose",
+        "text": "A small nightly amount of cream, rubbed into the skin.",
+        "photo": "assets/photos/w/couple-home.jpg",
+        "alt": "Couple relaxing together at home"
+      }
+    ],
+    "usage": {
+      "route": "Cream on the skin",
+      "frequency": "Every night",
+      "where": "At home",
+      "included": "Ships discreetly to your door"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "Testosterone can pass to a partner or child who touches the skin before it dries. Cover the area or let it dry fully, and wash your hands. Tell your provider right away about new hair on your face or body, a deeper voice, or changes to your clitoris.",
+    "contraindications": [
+      "Breast, uterine, ovarian, or any other hormone-dependent cancer",
+      "Pregnant, breastfeeding, or wanting to become pregnant now or in the future",
+      "Active liver disease (cirrhosis or liver failure)",
+      "Coronary artery disease or a past heart attack",
+      "Diabetes, cholesterol, or blood pressure that is not well controlled",
+      "A blood clot, stroke, DVT, or a clotting disorder"
+    ],
+    "compounded": true,
+    "pharmacy": ""
+  },
+  {
+    "slug": "vaginal-estrogen",
+    "name": "Vaginal Estrogen",
+    "shortName": "Vaginal estrogen",
+    "category": "Women's Hormone Therapy",
+    "form": "Local cream or insert",
+    "formatTag": "Low-dose vaginal cream",
+    "audience": "Women",
+    "audienceNote": "For women.",
+    "intake": "#coming-soon",
+    "image": "assets/products/vaginal-estrogen.jpg",
+    "imageAlt": "Low-dose vaginal estrogen cream",
+    "subhead": "A low-dose cream used twice a week for dryness, painful sex, and bladder symptoms.",
+    "description": "A low-dose cream used twice a week for dryness, painful sex, and bladder symptoms.",
+    "accordions": [
+      {
+        "title": "Goals of Treatment",
+        "body": [
+          "Vaginal estrogen is used for dryness, painful sex, and thinning of the vagina and vulva.",
+          "It is also used for urgency, frequent peeing, and burning that can feel like a bladder infection. It lowers the risk of bladder infections that keep coming back.",
+          "It is appropriate for most women, including many who cannot take other hormones."
+        ]
+      },
+      {
+        "title": "How It Works",
+        "body": [
+          "It puts a very small dose of estradiol right on the tissue. Very little reaches the rest of your body.",
+          "That is why you do not need progesterone for vaginal estrogen on its own.",
+          "Tissue takes 3 to 6 months to rebuild. The dose does not go up. The time on it does.",
+          "Treatment starts only after a Welli provider approves it based on your symptoms and health history."
+        ]
+      },
+      {
+        "title": "How to Use It",
+        "body": [
+          "Use it 2 nights a week at bedtime, about 3 days apart. Apply a fingertip of cream just inside the vagina, then around the vulva.",
+          "Wash your hands before and after. A little leaking overnight is normal.",
+          "Keep using it after you feel better. Twice a week keeps the tissue healthy. If you are given an insert, follow your label."
+        ]
+      },
+      {
+        "title": "The Welli Difference",
+        "body": [
+          "A licensed clinician reviews your health history before anything is prescribed.",
+          "Your plan is based on your goals, your health history, and what is safe for you.",
+          "Your medication is compounded by a licensed US pharmacy and shipped to your door.",
+          "Our care team is here for questions while you are on treatment."
+        ]
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Comfort during sex",
+        "text": "Is used to ease dryness and pain during sex.",
+        "photo": "assets/photos/w/couple-close.jpg",
+        "alt": "Couple embracing close together"
+      },
+      {
+        "title": "Bladder health",
+        "text": "May lower the risk of bladder infections that keep coming back.",
+        "photo": "assets/photos/w/calm-woman.jpg",
+        "alt": "Woman relaxing by a window in a quiet room"
+      },
+      {
+        "title": "Works where you need it",
+        "text": "Very little reaches the rest of your body, so no progesterone is needed with it.",
+        "photo": "assets/photos/w/run-woman.jpg",
+        "alt": "Woman jogging outdoors in the morning"
+      }
+    ],
+    "usage": {
+      "route": "Cream in and around the vagina",
+      "frequency": "Twice a week at bedtime",
+      "where": "At home",
+      "included": "Ships discreetly to your door"
+    },
+    "safety": "Not for everyone. Your provider reviews your health history before prescribing. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
+    "safetyExtra": "Never use body estrogen cream in the vagina. Only the low-dose vaginal cream goes there. Tell your provider about any bleeding after your periods have stopped.",
+    "contraindications": [
+      "Vaginal bleeding that has not been checked (new bleeding after menopause, or irregular heavy periods)",
+      "A history of cancer of the uterus, ovaries, cervix, vagina, or vulva",
+      "Active estrogen-dependent breast cancer while taking an aromatase inhibitor (anastrozole, letrozole, or exemestane)",
+      "Allergy to estradiol",
+      "Pregnant, breastfeeding, or wanting to become pregnant now or in the future"
+    ],
+    "compounded": true,
+    "pharmacy": ""
+  }
+]

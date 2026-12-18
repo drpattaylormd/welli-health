@@ -1,0 +1,30 @@
+<section class="index-hero on-dark">
+  <div class="wrap">
+    <p class="eyebrow">Treatments</p>
+    <h1>Treatments</h1>
+    <p>Physician-led care for metabolic health, recovery, cellular energy, hormones, and more. Every treatment starts with a clinician review. Pricing is coming soon.</p>
+    <details class="jumpmenu">
+      <summary><span class="burger" aria-hidden="true"><i></i><i></i><i></i></span>Browse treatments</summary>
+      <nav aria-label="Treatment groups">
+{{jump}}
+      </nav>
+    </details>
+  </div>
+</section>
+{{groups}}
+<section class="index-end">
+  <div class="wrap">
+    <h2 style="font-size:clamp(26px,4vw,40px);margin-bottom:12px">Be first in line</h2>
+    <p class="lead" style="color:var(--ink-2);max-width:620px;margin-bottom:24px">Welli Health is opening soon. Join the waitlist and we will let you know when treatments and pricing go live.</p>
+    <form class="waitlist" data-kit-tag="welli-health-waitlist"><input type="email" name="email" placeholder="Your email" aria-label="Email address" required><button class="btn btn-sky" type="submit">Join the waitlist</button></form>
+  </div>
+</section>
+<script>
+/* Close the treatments menu after picking a category, or on a click outside it. */
+(function () {
+  var m = document.querySelector('.jumpmenu');
+  if (!m) return;
+  m.querySelectorAll('nav a').forEach(function (a) { a.addEventListener('click', function () { m.open = false; }); });
+  document.addEventListener('click', function (e) { if (m.open && !m.contains(e.target)) m.open = false; });
+})();
+</script>

@@ -1,0 +1,4 @@
+# Internal working notes and clinical review items stay local (the repo is public for GitHub Pages)
+content/
+.DS_Store
+node_modules/

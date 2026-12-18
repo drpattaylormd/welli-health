@@ -1,0 +1,94 @@
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-media">
+      <img src="{{root}}{{image}}" alt="{{imageAlt}}" width="1024" height="1024">
+      <p class="fineprint">Image for illustration. Packaging and labels from the pharmacy will differ.</p>
+    </div>
+    <div class="hero-copy">
+      <span class="tag">{{formatTag}}</span>
+      <p class="eyebrow">{{category}}</p>
+      <h1>{{name}}</h1>
+{{rxLine}}
+      <p class="subhead">{{subhead}}</p>
+{{price}}
+{{audienceNote}}
+      <div class="cta-row">
+        <a class="btn btn-sky" href="{{intake}}">Start your evaluation</a>
+        <a class="textlink" href="{{consultUrl}}">Book a consult</a>
+      </div>
+{{priceNote}}
+      <div class="accordions">
+{{accordions}}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-mist" aria-labelledby="benefits-h">
+  <div class="wrap">
+    <p class="eyebrow">What it may help with</p>
+    <h2 id="benefits-h">What {{shortName}} may help with</h2>
+    <p class="lead">Goals vary from person to person. Your provider will talk with you about what is realistic.</p>
+    <div class="benefits">
+{{benefits}}
+    </div>
+  </div>
+</section>
+
+{{how}}
+
+{{compare}}
+
+<section class="section section-sky" aria-labelledby="usage-h">
+  <div class="wrap">
+    <p class="eyebrow">Simple usage</p>
+    <h2 id="usage-h">How it fits your routine</h2>
+    <p class="lead">Your provider sets your exact dose and schedule.</p>
+    <dl class="usage">
+{{usage}}
+    </dl>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="safety-h">
+  <div class="wrap safety-grid">
+    <div>
+      <p class="eyebrow">Safety</p>
+      <h2 id="safety-h">Is it right for you?</h2>
+      <p>{{safety}}</p>
+{{safetyExtra}}
+    </div>
+    <div>
+      <h3>Who should not use it</h3>
+      <ul class="no-list">
+{{contraindications}}
+      </ul>
+      <p style="margin-top:16px;font-size:14px;color:var(--muted)">This list is not complete. Your provider will review your full health history and medicines.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band on-dark">
+  <div class="wrap">
+    <p class="eyebrow">Next step</p>
+    <h2>See if {{shortName}} is right for you</h2>
+    <p>Answer a few health questions. A licensed clinician reviews them before anything is prescribed.</p>
+    <div class="cta-row">
+      <a class="btn btn-sky" href="{{intake}}">Start your evaluation</a>
+      <a class="btn btn-ghost-dark" href="{{consultUrl}}">Book a consult</a>
+    </div>
+  </div>
+</section>
+
+<script>
+/* One open section at a time (fallback for browsers without <details name>). */
+(function () {
+  var all = document.querySelectorAll('.accordions details');
+  Array.prototype.forEach.call(all, function (d) {
+    d.addEventListener('toggle', function () {
+      if (!d.open) return;
+      Array.prototype.forEach.call(all, function (o) { if (o !== d && o.open) o.open = false; });
+    });
+  });
+})();
+</script>

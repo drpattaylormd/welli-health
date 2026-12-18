@@ -1,0 +1,163 @@
+<section class="bt-hero">
+  <div class="wrap bt-hero-grid">
+    <div class="bt-hero-copy">
+      <p class="eyebrow">At-home blood testing</p>
+      <h1>The easiest blood test you will ever take</h1>
+      <p class="subhead">Press a button on your upper arm, mail it back, and review your results with your Welli provider. No clinic visit, no lab line, no vein draw.</p>
+      <ul class="bt-facts">
+        <li><strong>{{count}}</strong><span>biomarkers</span></li>
+        <li><strong>At home</strong><span>collected in minutes</span></li>
+        <li><strong>1 on 1</strong><span>reviewed by your provider</span></li>
+      </ul>
+      <div class="cta-row">
+        <a class="btn btn-sky" href="{{consultUrl}}">Order your testing</a>
+        <a class="textlink" href="#biomarkers">See the biomarkers</a>
+      </div>
+    </div>
+    <div class="bt-hero-media">
+      <img src="{{root}}assets/products/blood-testing.jpg" alt="Welli at-home blood collection device with a cobalt W button and a small collection tube" width="1200" height="1200">
+    </div>
+  </div>
+</section>
+
+<div class="bt-trust" aria-label="Standards">
+  <ul class="wrap">
+    <li><strong>HSA/FSA</strong> Eligible</li>
+    <li><strong>HIPAA</strong> Aligned</li>
+    <li><strong>FDA</strong> Cleared device</li>
+    <li><strong>CLIA</strong> Certified lab</li>
+    <li><strong>CAP</strong> Accredited lab</li>
+    <li><strong>Nearly</strong> painless</li>
+  </ul>
+</div>
+
+<section class="section bt-steps-sec" aria-labelledby="bt-how-h">
+  <div class="wrap">
+    <p class="eyebrow">How it works</p>
+    <h2 id="bt-how-h">Three steps from your kitchen table</h2>
+    <ol class="bt-steps">
+      <li><span class="bt-num">1</span><h3>Collect</h3><p>Place the device on your upper arm and press the red button. It collects a small sample in a few minutes.</p></li>
+      <li><span class="bt-num">2</span><h3>Ship</h3><p>Seal the tube in the return packaging and mail it back to the lab.</p></li>
+      <li><span class="bt-num">3</span><h3>Review</h3><p>When your results are ready, your provider goes over them with you and adjusts your plan.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section section-sky" id="biomarkers" aria-labelledby="bt-bio-h">
+  <div class="wrap">
+    <p class="eyebrow">What we can test</p>
+    <h2 id="bt-bio-h">{{count}} biomarkers, ordered for you</h2>
+    <p class="lead">These are all the biomarkers we can check. Not every test includes every one. Your provider orders the markers that fit your treatment, your goals, and where you are in your plan.</p>
+    <div class="bt-groups">
+{{groups}}
+    </div>
+    <script>
+    /* Phones: biomarker groups collapse into tap-to-open dropdowns. Wider screens: always open. */
+    (function () {
+      var mq = window.matchMedia('(max-width: 640px)');
+      var groups = document.querySelectorAll('.bt-group');
+      function sync() { groups.forEach(function (g) { g.open = !mq.matches; }); }
+      groups.forEach(function (g) { g.querySelector('summary').addEventListener('click', function (e) { if (!mq.matches) e.preventDefault(); }); });
+      sync(); (mq.addEventListener ? mq.addEventListener('change', sync) : mq.addListener(sync));
+    })();
+    </script>
+  </div>
+</section>
+
+<section class="section bt-results" aria-labelledby="bt-res-h">
+  <div class="wrap">
+    <div class="bt-rcard on-dark">
+      <div class="bt-rc-grid">
+        <div class="bt-rc-copy">
+          <p class="bt-r-eyebrow">Your results</p>
+          <h2 id="bt-res-h">Optimal, not just normal.</h2>
+          <p class="bt-r-lead">Most lab reports only tell you normal or abnormal. Welli reads every marker against Dr. Taylor's optimal ranges, not the lab's population averages, so you can see what is working and what to improve.</p>
+          <ul class="bt-legend">
+            <li><span class="bt-tag bt-opt">Optimal</span><span>Right where you want it.</span></li>
+            <li><span class="bt-tag bt-sub">Suboptimal</span><span>Within the lab's normal range, but not ideal.</span></li>
+            <li><span class="bt-tag bt-out">Out of optimal range</span><span>Your provider talks with you about next steps.</span></li>
+          </ul>
+        </div>
+        <div class="bt-report">
+          <div class="bt-report-head"><strong>Sample results</strong><span>Illustrative. Not a real patient.</span></div>
+          <ul>
+          <li class="bt-r"><div class="bt-r-top"><span class="bt-r-name">Total testosterone</span><span class="bt-tag bt-opt">Optimal</span></div><p class="bt-r-val">780<span>ng/dL</span></p><div class="bt-track" aria-hidden="true"><b></b><i style="left:78%"></i></div></li>
+          <li class="bt-r"><div class="bt-r-top"><span class="bt-r-name">Estradiol</span><span class="bt-tag bt-opt">Optimal</span></div><p class="bt-r-val">24<span>pg/mL</span></p><div class="bt-track" aria-hidden="true"><b></b><i style="left:62%"></i></div></li>
+          <li class="bt-r"><div class="bt-r-top"><span class="bt-r-name">Hematocrit</span><span class="bt-tag bt-sub">Suboptimal</span></div><p class="bt-r-val">51<span>%</span></p><div class="bt-track" aria-hidden="true"><b></b><i style="left:84%"></i></div></li>
+          <li class="bt-r"><div class="bt-r-top"><span class="bt-r-name">Hemoglobin A1c</span><span class="bt-tag bt-sub">Suboptimal</span></div><p class="bt-r-val">5.6<span>%</span></p><div class="bt-track" aria-hidden="true"><b></b><i style="left:79%"></i></div></li>
+          <li class="bt-r"><div class="bt-r-top"><span class="bt-r-name">ApoB</span><span class="bt-tag bt-out">Out of optimal range</span></div><p class="bt-r-val">112<span>mg/dL</span></p><div class="bt-track" aria-hidden="true"><b></b><i style="left:93%"></i></div></li>
+          <li class="bt-r"><div class="bt-r-top"><span class="bt-r-name">hs-CRP</span><span class="bt-tag bt-opt">Optimal</span></div><p class="bt-r-val">0.6<span>mg/L</span></p><div class="bt-track" aria-hidden="true"><b></b><i style="left:40%"></i></div></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section bt-less" aria-labelledby="bt-less-h">
+  <div class="wrap bt-less-grid">
+    <div class="bt-less-media"><img src="{{root}}assets/blood/arm-welli.jpg" alt="Person at home with the Welli blood collection device on the upper arm" width="1400" height="1050" loading="lazy"></div>
+    <div>
+      <p class="eyebrow">A better way to draw blood</p>
+      <h2 id="bt-less-h">A lot less blood. A lot less hassle.</h2>
+      <p class="lead">The device collects from the skin of your upper arm instead of a vein, so you skip the needle in the arm and the trip to a lab.</p>
+      <ul class="bt-check">
+        <li>Collect at home, on your schedule</li>
+        <li>Designed to be close to painless</li>
+        <li>No fasting needed unless your provider asks for it</li>
+        <li>Processed by a licensed US laboratory</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section section-navy on-dark" aria-labelledby="bt-use-h">
+  <div class="wrap">
+    <p class="eyebrow">Built into your care</p>
+    <h2 id="bt-use-h">Labs that guide your treatment</h2>
+    <div class="bt-uses">
+      <article><h3>Testosterone Replacement Therapy</h3><p>Check testosterone, estradiol, hematocrit, and PSA before you start and while you are on treatment.</p></article>
+      <article><h3>Testosterone Adjunctive Therapy</h3><p>See how your own testosterone production responds over time.</p></article>
+      <article><h3>Heart health</h3><p>Go beyond basic cholesterol with ApoB and Lp(a).</p></article>
+      <article><h3>Metabolic health</h3><p>Track average blood sugar and inflammation as your habits and treatment change.</p></article>
+      <article><h3>Liver and kidneys</h3><p>Keep an eye on the organs that process your medicines.</p></article>
+      <article><h3>Longevity and performance</h3><p>Follow the numbers that matter for energy, strength, and long-term health.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="bt-priv-h">
+  <div class="wrap">
+    <p class="eyebrow">Private and secure</p>
+    <h2 id="bt-priv-h">Your results stay yours</h2>
+    <div class="bt-priv">
+      <article><h3>Protected health information</h3><p>Your results are kept with your medical record and handled under HIPAA.</p></article>
+      <article><h3>Shared with your care team only</h3><p>Only you and the Welli clinicians caring for you see your results.</p></article>
+      <article><h3>Reviewed by a clinician</h3><p>A licensed provider reviews every result. You are never left to read a lab report alone.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-sky" aria-labelledby="bt-faq-h">
+  <div class="wrap bt-faq">
+    <div>
+      <p class="eyebrow">FAQ</p>
+      <h2 id="bt-faq-h">Common questions</h2>
+    </div>
+    <div class="accordions">
+{{faq}}
+    </div>
+  </div>
+</section>
+
+<section class="cta-band on-dark">
+  <div class="wrap">
+    <p class="eyebrow">Next step</p>
+    <h2>Start with your numbers</h2>
+    <p>Talk with a Welli provider about which labs fit your goals.</p>
+    <div class="cta-row">
+      <a class="btn btn-sky" href="{{consultUrl}}">Order a hormone test</a>
+      <a class="btn btn-ghost-dark" href="{{root}}">See treatments</a>
+    </div>
+  </div>
+</section>

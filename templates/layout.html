@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="{{canonical}}">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#F5F1E8">
+<link rel="icon" href="{{root}}assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{root}}assets/site.css">
+<link rel="stylesheet" href="{{root}}assets/welli.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="{{root}}" aria-label="Welli Health home">{{logo}}<span class="brand-sub">Health</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="{{root}}#drivers">Longevity</a>
+      <a class="nav-treat" href="{{root}}treatments/"{{navTreatCurrent}}>Treatments</a>
+      <a class="btn btn-sky btn-sm" href="{{root}}#waitlist">Join the waitlist</a>
+    </nav>
+  </div>
+</header>
+<main>
+{{content}}
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand footer-brand" href="{{root}}" aria-label="Welli Health home">{{logo}}<span class="brand-sub">Health</span></a>
+        <p>Physician-led longevity care by telehealth, with medical direction by Dr. Pat Taylor, MD.</p>
+      </div>
+      <div>
+        <h4>Treatments</h4>
+        <ul>
+{{footerTreatments}}
+        </ul>
+      </div>
+      <div>
+        <h4>Welli Health</h4>
+        <ul>
+          <li><a href="{{root}}#drivers">The four drivers</a></li>
+          <li><a href="{{root}}treatments/">All treatments</a></li>
+          <li><a href="{{root}}#waitlist">Join the waitlist</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="disclaimer">
+      <p>Welli Health connects patients with licensed clinicians by telehealth. Treatment is prescribed only if a clinician decides it is right for you after reviewing your health history. Not all patients qualify, and results vary.</p>
+      <p>Some medications are compounded by licensed US pharmacies. Compounded medications are not FDA-approved, and the FDA does not review them for safety, effectiveness, or quality. Peptides listed here are investigational.</p>
+      <p>This site is for education only and is not medical advice. If you have a medical emergency, call 911. If you are having thoughts of harming yourself, call or text 988.</p>
+      <p>&copy; {{year}} Welli Health. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<script src="{{root}}assets/waitlist.js" defer></script>
+</body>
+</html>
