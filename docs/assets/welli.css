@@ -2,35 +2,36 @@
    Cobalt is the brand colour; navy and cerulean are accents; tans and warm greys for surfaces.
    The page itself is the off-white from the Welli brand sheets. */
 :root {
-  --cobalt: #1B3FBF;
-  --cobalt-2: #1633a3;
-  --navy: #1C2A55;
-  --navy-2: #24366b;
-  --cerulean: #2A86C6;
-  --cream: #F5F1E8;
-  --cream-2: #FBF8F2;
-  --tan: #E8DFCD;
-  --tan-2: #D9CBB0;
-  --tan-ink: #7A6648;
+  --cobalt: #214574; /* heritage (Welli brand guide 2026-12-18; var names kept) */
+  --cobalt-2: #1A385F;
+  --navy: #1A385F;
+  --navy-2: #214574;
+  --cerulean: #7597C5; /* cornflower */
+  --cream: #F7F2E8; /* warm ivory */
+  --cream-2: #FBF8F1;
+  --tan: #EDE6D8;
+  --tan-2: #DDD5C4;
+  --tan-ink: #4A514A;
   --gray: #8A8F98;
-  --ink: #161B33;
-  --ink-2: #3D4357;
-  --muted: #6E7385;
-  --line: #E4DCCB;
+  --ink: #303630; /* charcoal */
+  --ink-2: #4A514A;
+  --muted: #5B625B;
+  --line: #E3DCCD;
   --white: #FFFFFF;
   /* Live Vital token names, re-pointed */
   --sky: var(--cobalt);
-  --sky-soft: #E6EBF8;
+  --sky-soft: #E4EBF8;
   --sky-deep: var(--cobalt);
   --mist: var(--cream-2);
-  --font-head: "Nunito Sans", "Avenir Next", Avenir, system-ui, sans-serif;
-  --font-body: "Nunito Sans", "Avenir Next", Avenir, system-ui, sans-serif;
+  --font-head: "Manrope", "Avenir Next", system-ui, sans-serif;
+  --font-serif: "Source Serif 4", Georgia, serif;
+  --font-body: "Manrope", "Avenir Next", system-ui, sans-serif;
   --radius: 22px;
 }
 body { background: var(--cream); color: var(--ink); font-weight: 400; }
-h1, h2, h3 { font-weight: 800; text-transform: none; letter-spacing: -0.02em; color: inherit; }
+h1, h2, h3 { font-weight: 700; text-transform: none; letter-spacing: -0.02em; color: inherit; }
 .eyebrow { color: var(--cobalt); letter-spacing: .22em; font-weight: 700; }
-.on-dark .eyebrow { color: #B9C8F2; }
+.on-dark .eyebrow { color: #CFDBF4; }
 
 /* Buttons: cobalt pill with cream type */
 .btn-sky { background: var(--cobalt); color: var(--cream); }
@@ -57,12 +58,12 @@ h1, h2, h3 { font-weight: 800; text-transform: none; letter-spacing: -0.02em; co
 
 /* Sections */
 .section-mist { background: var(--navy); color: var(--cream); }
-.section-mist .eyebrow { color: #B9C8F2; }
+.section-mist .eyebrow { color: #CFDBF4; }
 .section-mist .lead, .section-mist .benefit p { color: rgba(245,241,232,.78); }
 .section-mist .benefit { background: rgba(255,255,255,.06); border: 1px solid rgba(185,200,242,.18); }
 .section-sky { background: var(--tan); }
-.section-navy { background: radial-gradient(120% 90% at 50% 40%, var(--navy-2) 0%, var(--navy) 70%); }
-.section-navy .how-eyebrow, .section-navy .how-ico { color: #B9C8F2; stroke: #B9C8F2; }
+.section-navy { background: var(--navy); }
+.section-navy .how-eyebrow, .section-navy .how-ico { color: #CFDBF4; stroke: #CFDBF4; }
 .cta-band { background: var(--cobalt); color: var(--cream); }
 .cta-band p { color: rgba(245,241,232,.82); }
 .index-hero { background: var(--cobalt); color: var(--cream); }
@@ -72,7 +73,7 @@ h1, h2, h3 { font-weight: 800; text-transform: none; letter-spacing: -0.02em; co
 .card-price { color: var(--tan-ink); font-weight: 700; }
 .pricefrom { font-family: var(--font-head); font-weight: 800; font-size: 24px; color: var(--ink); margin: 6px 0 2px; }
 .jumpmenu nav a:hover, .jumpmenu nav a:focus-visible { background: var(--tan); }
-.bt-ico { background: var(--navy); color: #B9C8F2; }
+.bt-ico { background: var(--navy); color: #CFDBF4; }
 .bt-num { background: var(--cobalt); color: var(--cream); }
 .bt-trust { background: var(--navy); }
 .bt-rcard { background: var(--navy); }
@@ -80,7 +81,7 @@ h1, h2, h3 { font-weight: 800; text-transform: none; letter-spacing: -0.02em; co
 /* Footer: navy with cream type */
 .site-footer { background: var(--navy); color: var(--cream); }
 .site-footer a { color: var(--cream); }
-.site-footer h4 { color: #B9C8F2; }
+.site-footer h4 { color: #CFDBF4; }
 .site-footer .disclaimer { color: rgba(245,241,232,.7); border-color: rgba(245,241,232,.15); }
 .site-footer .brand { color: var(--cream); }
 .site-footer .brand .logo-welli { color: var(--cream); }
@@ -101,7 +102,7 @@ h1, h2, h3 { font-weight: 800; text-transform: none; letter-spacing: -0.02em; co
 .wh-hero-media { position: absolute; inset: 0; z-index: -2; }
 .wh-clip { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .9s ease; }
 .wh-clip.is-on { opacity: 1; }
-.wh-hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(28,42,85,.15) 0%, rgba(28,42,85,.35) 45%, rgba(22,27,51,.82) 100%); }
+.wh-hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(26,56,95,.15) 0%, rgba(26,56,95,.35) 45%, rgba(20,41,74,.82) 100%); }
 .wh-hero-copy { max-width: var(--max); }
 .wh-hero h1 { font-size: clamp(36px, 6vw, 68px); max-width: 860px; margin-bottom: 16px; }
 .wh-sub { font-size: clamp(17px, 2vw, 20px); max-width: 620px; color: rgba(245,241,232,.9); margin-bottom: 24px; }
@@ -122,11 +123,11 @@ h1, h2, h3 { font-weight: 800; text-transform: none; letter-spacing: -0.02em; co
 .wh-kicker { font-size: 13px; font-weight: 800; letter-spacing: .2em; color: var(--tan-ink); margin-bottom: 6px; }
 .wh-drivers { background: var(--navy); color: var(--cream); }
 .wh-drivers-head { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 48px; align-items: center; }
-.wh-explainer video { width: 100%; aspect-ratio: 16 / 9; border-radius: var(--radius); background: #121a38; box-shadow: 0 24px 60px rgba(0,0,0,.35); }
+.wh-explainer video { width: 100%; aspect-ratio: 16 / 9; border-radius: var(--radius); background: #1A385F; box-shadow: 0 24px 60px rgba(0,0,0,.35); }
 .wh-driver-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; margin-top: 48px; }
 .wh-driver { background: rgba(255,255,255,.05); border: 1px solid rgba(185,200,242,.18); border-radius: var(--radius); padding: 24px 22px 26px; }
 .wh-driver h3 { font-size: 21px; margin: 14px 0 2px; }
-.wh-dsub { color: #B9C8F2; font-weight: 700; font-size: 14.5px; margin-bottom: 10px; }
+.wh-dsub { color: #CFDBF4; font-weight: 700; font-size: 14.5px; margin-bottom: 10px; }
 .wh-driver p { color: rgba(245,241,232,.82); font-size: 15px; }
 .wh-driver ul { margin: 14px 0 0; padding: 0; list-style: none; display: grid; gap: 8px; font-size: 14px; color: var(--cream); }
 .wh-driver li { padding-left: 18px; position: relative; }
@@ -181,3 +182,7 @@ h1, h2, h3 { font-weight: 800; text-transform: none; letter-spacing: -0.02em; co
   .bt-tag, .bt-r-name { font-size: 12px !important; }
   .textlink { display: inline-block; padding: 8px 0; }
 }
+
+/* Welli brand guide (2026-12-18): Manrope throughout, Source Serif 4 Italic for small editorial accents. */
+h1, h2 { letter-spacing: -0.03em; }
+.wh-hero .lead, .brand-sub + p { font-family: var(--font-body); }

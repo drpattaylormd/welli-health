@@ -39,9 +39,9 @@ export function renderHow(p, how, src, opts) {
 }
 
 export const HOW_CSS = `
-.how { --how-card: #eaf6fa; --how-ink: #0b2240; --how-muted: #3a3a3a; }
+.how { --how-card: #E4EBF8; --how-ink: #214574; --how-muted: #4A514A; }
 .how-head { display: grid; grid-template-columns: 1.2fr 1fr; gap: 32px; align-items: start; margin-bottom: 28px; }
-.how-eyebrow { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: #6b6b6b; margin: 0 0 10px; }
+.how-eyebrow { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: #4A514A; margin: 0 0 10px; }
 .how-h { font-size: clamp(26px, 3.6vw, 38px); line-height: 1.12; font-weight: 400; margin: 0; color: var(--how-ink); max-width: 14em; }
 .how-intro { font-size: 15px; line-height: 1.6; color: var(--how-muted); margin: 26px 0 0; max-width: 34em; }
 .how-grid { display: grid; grid-template-columns: 1fr 1.05fr 1fr; grid-template-rows: auto auto auto; gap: 18px 28px; align-items: center; }
@@ -54,7 +54,7 @@ export const HOW_CSS = `
 .how-c1 { grid-column: 1; grid-row: 1; align-self: end; }
 .how-c2 { grid-column: 3; grid-row: 2; align-self: start; }
 .how-c3 { grid-column: 2; grid-row: 3; }
-.how-c1::after, .how-c2::before { content: ""; position: absolute; top: 50%; width: 36px; border-top: 1.5px dashed #9fb7c9; }
+.how-c1::after, .how-c2::before { content: ""; position: absolute; top: 50%; width: 36px; border-top: 1.5px dashed #7597C5; }
 .how-c1::after { right: -40px; }
 .how-c2::before { left: -40px; }
 .how-compact .how-head { grid-template-columns: 1fr; gap: 0; margin-bottom: 20px; }
