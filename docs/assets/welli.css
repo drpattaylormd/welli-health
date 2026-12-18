@@ -46,7 +46,7 @@ h1, h2, h3 { font-weight: 700; text-transform: none; letter-spacing: -0.02em; co
 /* Header: cream bar, W mark + Welli wordmark */
 .site-header { background: rgba(245,241,232,.94) !important; backdrop-filter: saturate(1.2) blur(10px); border-bottom: 1px solid var(--line); color: var(--ink); }
 .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--cobalt); text-decoration: none; }
-.brand .logo-welli { height: 26px; width: auto; color: var(--cobalt); }
+.brand img.logo-welli { width: 120px; height: auto; }
 .nav a { color: var(--ink); }
 .nav a[aria-current="page"] { color: var(--cobalt); }
 
@@ -84,7 +84,7 @@ h1, h2, h3 { font-weight: 700; text-transform: none; letter-spacing: -0.02em; co
 .site-footer h4 { color: #CFDBF4; }
 .site-footer .disclaimer { color: rgba(245,241,232,.7); border-color: rgba(245,241,232,.15); }
 .site-footer .brand { color: var(--cream); }
-.site-footer .brand .logo-welli { color: var(--cream); }
+.site-footer .brand img.logo-welli { width: 130px; }
 
 /* Waitlist form (Kit) */
 .waitlist { display: flex; gap: 10px; flex-wrap: wrap; max-width: 520px; }
@@ -226,7 +226,6 @@ h3 { font-weight: 600; letter-spacing: -0.01em; }
 }
 @media (max-width: 400px) {
   .site-header .wrap { gap: 8px; padding: 0 12px; }
-  .brand .logo-welli { height: 22px; }
   .brand-sub { display: none; }
   .site-header .btn-sm { padding: 8px 14px; letter-spacing: .1em; }
 }

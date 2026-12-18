@@ -28,7 +28,6 @@ const TRT_STATES = ["Arizona", "Arkansas", "California", "Colorado", "Connecticu
   "South Dakota", "Tennessee", "Texas", "Utah", "Vermont", "Virginia", "Washington", "West Virginia", "Wisconsin", "Wyoming"];
 const isTRT = (p) => p.category === "Testosterone Replacement Therapy"; // men's TRT only, not testosterone for women
 const CONSULT_BTN = `<a class="btn btn-sky" href="${CONSULT_URL}" target="_blank" rel="noopener">Book a consult</a>`;
-const LOGO = fs.readFileSync(path.join(ROOT, "assets/brand/welli.svg"), "utf8").trim().replace("<svg ", '<svg class="logo-welli" role="img" aria-label="Welli" ');
 
 // Index page groups, in display order. Every product slug must appear once.
 const GROUPS = [
@@ -143,7 +142,7 @@ function page(layout, { root, title, description, canonical, content, isIndex, i
     root, title: esc(title), description: esc(description), canonical: esc(canonical), content, head,
     robotsMeta: unlisted ? '<meta name="robots" content="noindex, nofollow, noarchive">\n' : "",
     ogType, ogImage: esc(`${SITE_URL}/${ogImage}`),
-    consultUrl: CONSULT_URL, logo: LOGO, year: String(new Date().getFullYear()),
+    consultUrl: CONSULT_URL, year: String(new Date().getFullYear()),
     footerTreatments: footerTreatments(root),
     navTreatCurrent: isIndex ? ' aria-current="page"' : "",
     navJournalCurrent: isJournal ? ' aria-current="page"' : "",
@@ -357,7 +356,7 @@ ${live.slice(0, 3).map((p) => postCard(p, "./")).join("\n")}
     title: "Welli Health | Physician-led care for coaching clients",
     description: HOME_DESC, lastmod: maxDate(SOURCE_DATE, live[0] && live[0].date),
     head: [ldScript({ "@context": "https://schema.org", "@type": "Organization", name: "Welli Health", url: SITE_URL + "/",
-      logo: `${SITE_URL}/assets/brand/favicon.svg`, description: HOME_DESC }),
+      logo: `${SITE_URL}/assets/brand/logo-512.png`, description: HOME_DESC }),
       ldScript({ "@context": "https://schema.org", "@type": "WebSite", name: "Welli Health", url: SITE_URL + "/" })].join("\n"),
     canonical: `${SITE_URL}/`, ogImage: "assets/photos/coach-1.jpg",
     content: fill(read("templates/home.html"), { root: "./", consultUrl: CONSULT_URL, partnerForm: partnerForm(), journalTeaser }),
@@ -546,7 +545,7 @@ ${sameCat.length ? `    <ul>${sameCat.map((o) => `<li><a href="${postUrl(o, root
       "@context": "https://schema.org", "@type": "Article", headline: p.title, description: p.description,
       image: [image], ...(p.date ? { datePublished: p.date, dateModified: modified } : {}),
       author: { "@type": "Person", name: "Dr. Pat Taylor, MD", jobTitle: "Physician" },
-      publisher: { "@type": "Organization", name: "Welli Health", url: SITE_URL, logo: { "@type": "ImageObject", url: `${SITE_URL}/assets/brand/favicon.svg` } },
+      publisher: { "@type": "Organization", name: "Welli Health", url: SITE_URL, logo: { "@type": "ImageObject", url: `${SITE_URL}/assets/brand/logo-512.png` } },
       mainEntityOfPage: { "@type": "WebPage", "@id": canonical }, articleSection: p.catName,
     };
     const head = [
