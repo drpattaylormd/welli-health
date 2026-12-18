@@ -1,6 +1,6 @@
 ---
 title: BPC-157: Big Claims, Early Evidence, and What We Really Know
-date: 2026-12-19
+date: 2026-12-18
 cornerstone: no
 category: Peptides
 description: BPC-157 is popular for injury recovery. Here is what animal studies show, how little human data exist, and how to think about safety before you try it.

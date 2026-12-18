@@ -1,6 +1,6 @@
 ---
 title: Scope of Practice: What Coaches Can and Cannot Advise
-date: 2026-12-20
+date: 2026-12-18
 cornerstone: no
 category: For Coaches
 description: Coaches get asked about diets, labs, supplements, and medicines every day. Here is a clear guide to what is in scope, what is not, and how to answer well.

@@ -1,6 +1,6 @@
 ---
 title: What Happens When You Stop a GLP-1, and How to Plan for It
-date: 2027-01-06
+date: 2027-01-08
 cornerstone: no
 category: Metabolic Health
 description: Most people regain weight after stopping a GLP-1. Here is what the trials show, why it happens, and how to plan a smarter exit or maintenance phase.

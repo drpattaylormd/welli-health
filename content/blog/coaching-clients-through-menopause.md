@@ -1,6 +1,6 @@
 ---
 title: Training Clients Through Menopause: A Coach Guide
-date: 2027-01-08
+date: 2027-01-13
 cornerstone: no
 category: For Coaches
 description: Perimenopause changes recovery, joints, sleep, and bone. Here is how coaches can adjust programming for women in midlife, and why heavy lifting still wins.

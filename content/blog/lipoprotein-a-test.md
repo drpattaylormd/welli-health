@@ -1,6 +1,6 @@
 ---
 title: Lp(a): The Genetic Heart Risk Test Most People Skip
-date: 2027-01-02
+date: 2026-12-30
 cornerstone: no
 category: Labs and Testing
 description: Lp(a) is an inherited heart risk factor that diet and exercise barely touch. Here is why every adult should test it once and what to do if it is high.

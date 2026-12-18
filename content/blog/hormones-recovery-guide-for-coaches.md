@@ -1,6 +1,6 @@
 ---
 title: How Hormones Shape Recovery: A Guide for Coaches
-date: 2027-01-13
+date: 2027-01-25
 cornerstone: no
 category: For Coaches
 description: Cycles, sleep, stress, and under-eating all change how clients recover. Here is what the research says about hormones and training, and what to adjust.

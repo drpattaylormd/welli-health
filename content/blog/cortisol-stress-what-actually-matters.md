@@ -1,6 +1,6 @@
 ---
 title: Cortisol Is Not the Villain: What Chronic Stress Really Does
-date: 2026-12-21
+date: 2026-12-18
 cornerstone: no
 category: Longevity
 description: Cortisol gets blamed for everything online. Here is what this stress hormone really does, why adrenal fatigue is a myth, and what lowers stress load.

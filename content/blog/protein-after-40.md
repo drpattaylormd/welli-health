@@ -1,6 +1,6 @@
 ---
 title: How Much Protein Do You Really Need After 40?
-date: 2026-12-30
+date: 2026-12-23
 cornerstone: no
 category: Strength and Body Composition
 description: Protein needs go up with age, training, and weight loss. Here is what the research says about how much to eat after 40 and how to actually hit it.

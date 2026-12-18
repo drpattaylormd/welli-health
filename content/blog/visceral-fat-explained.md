@@ -1,6 +1,6 @@
 ---
 title: Visceral Fat: Why the Fat You Cannot See Matters Most
-date: 2027-01-09
+date: 2027-01-15
 cornerstone: no
 category: Metabolic Health
 description: Visceral fat wraps around your organs and drives diabetes and heart risk. Here is how to tell if you carry it, how to measure it, and what shrinks it.

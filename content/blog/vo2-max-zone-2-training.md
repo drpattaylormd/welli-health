@@ -1,6 +1,6 @@
 ---
 title: VO2 Max and Zone 2: What Builds Fitness for Life
-date: 2027-01-05
+date: 2027-01-06
 cornerstone: no
 category: Longevity
 description: VO2 max is one of the strongest predictors of how long you live. Here is what it is, what zone 2 can and cannot do, and how to train your fitness up.

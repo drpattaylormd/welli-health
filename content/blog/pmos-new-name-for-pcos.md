@@ -1,6 +1,6 @@
 ---
 title: PMOS: Why This Common Hormone Condition Got a New Name
-date: 2027-01-07
+date: 2027-01-11
 cornerstone: no
 category: Hormone Health
 description: PMOS is the new name for a hormone condition that affects about one in eight women. Learn why it changed and what to check beyond your cycle.

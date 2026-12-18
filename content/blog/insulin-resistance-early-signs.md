@@ -1,6 +1,6 @@
 ---
 title: Insulin Resistance: The Warning Your Glucose Test Misses
-date: 2026-12-23
+date: 2026-12-18
 cornerstone: no
 category: Metabolic Health
 description: Insulin resistance can build for years while blood sugar looks normal. Learn the early signs, the tests that catch it, and the habits that reverse it.

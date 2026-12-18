@@ -1,6 +1,6 @@
 ---
 title: Red Flags: When a Coach Should Refer a Client to a Physician
-date: 2027-01-16
+date: 2027-02-01
 cornerstone: no
 category: For Coaches
 description: Some client symptoms need a doctor, not a new program. Here are the red flags every coach and trainer should know, and how to make a referral that works.

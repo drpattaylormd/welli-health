@@ -1,6 +1,6 @@
 ---
 title: Menopause Brain Fog Is Real. Here Is What Helps.
-date: 2026-12-25
+date: 2026-12-18
 cornerstone: no
 category: Brain Health
 description: Lost words and a foggy memory in your 40s are common in perimenopause. Learn why it happens, why it is usually temporary, and what actually helps.

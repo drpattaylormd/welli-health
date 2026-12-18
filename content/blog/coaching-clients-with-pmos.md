@@ -1,6 +1,6 @@
 ---
 title: Coaching Clients With PMOS: Training, Food, Mindset
-date: 2027-01-11
+date: 2027-01-20
 cornerstone: no
 category: For Coaches
 description: About one in eight women have PMOS. Here is what coaches should know about insulin resistance, training intensity, mood, and food for these clients.

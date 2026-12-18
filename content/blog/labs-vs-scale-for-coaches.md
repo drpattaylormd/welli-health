@@ -1,6 +1,6 @@
 ---
 title: What Lab Results Tell a Coach That a Scale Cannot
-date: 2027-01-14
+date: 2027-01-27
 cornerstone: no
 category: For Coaches
 description: The scale tells coaches how much a client weighs, not how healthy they are. Here is what blood work adds and how coaches can use labs within their scope.

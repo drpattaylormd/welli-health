@@ -1,6 +1,6 @@
 ---
 title: NAD+ and Aging: What the Human Research Actually Shows
-date: 2026-12-27
+date: 2026-12-18
 cornerstone: no
 category: Peptides
 description: NAD+ shots and supplements are sold as anti-aging fuel. Here is what NAD+ does, what human trials show so far, and how to set realistic expectations.

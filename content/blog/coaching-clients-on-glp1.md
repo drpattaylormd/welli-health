@@ -1,6 +1,6 @@
 ---
 title: How to Coach a Client Who Is Taking a GLP-1 Medicine
-date: 2026-12-28
+date: 2026-12-18
 cornerstone: no
 category: For Coaches
 description: More clients are starting GLP-1 medicines. Here is how coaches can adjust training, protein, and conversations to protect muscle and keep results lasting.

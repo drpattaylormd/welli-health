@@ -1,6 +1,6 @@
 ---
 title: Testosterone for Women: What the Evidence Shows
-date: 2027-01-10
+date: 2027-01-18
 cornerstone: no
 category: Hormone Health
 description: Testosterone is having a moment for women. Here is where the evidence is strong, where it is thin, and how to think about it for low desire in menopause.

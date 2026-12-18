@@ -1,6 +1,6 @@
 ---
 title: PMDD Is Not Just Bad PMS: Signs, Causes, and Real Treatment
-date: 2027-01-01
+date: 2026-12-28
 cornerstone: no
 category: Hormone Health
 description: PMDD causes severe mood symptoms before a period. Learn how it differs from PMS, why it happens with normal hormones, and which treatments work.

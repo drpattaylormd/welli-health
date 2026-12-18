@@ -1,6 +1,6 @@
 ---
 title: Vaginal Estrogen: The Low-Risk Hormone Too Few Women Use
-date: 2027-01-12
+date: 2027-01-22
 cornerstone: no
 category: Hormone Health
 description: Dryness, pain with sex, and repeat UTIs after menopause are common and treatable. Here is what vaginal estrogen does, how safe it is, and who it helps.

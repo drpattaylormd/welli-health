@@ -1,6 +1,6 @@
 ---
 title: How Many Steps a Day Do You Really Need to Live Longer?
-date: 2026-12-29
+date: 2026-12-21
 cornerstone: no
 category: Longevity
 description: The 10,000 steps goal is a round number, not a research finding. Here is what large studies show about daily steps and the count that matters most.

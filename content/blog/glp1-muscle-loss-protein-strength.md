@@ -1,6 +1,6 @@
 ---
 title: GLP-1 Medicines and Muscle: What the Research Actually Shows
-date: 2026-12-22
+date: 2026-12-18
 cornerstone: no
 category: Strength and Body Composition
 description: Lean mass loss on a GLP-1 comes from the calorie deficit, not the drug itself. Here is what the research shows and how protein and lifting protect muscle.

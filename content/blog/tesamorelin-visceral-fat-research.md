@@ -1,6 +1,6 @@
 ---
 title: Tesamorelin and Visceral Fat: What the Trials Actually Show
-date: 2027-01-03
+date: 2027-01-01
 cornerstone: no
 category: Peptides
 description: Tesamorelin is one of the few peptides with real human trials. Here is what it does to visceral fat and liver fat, and what we still do not know.

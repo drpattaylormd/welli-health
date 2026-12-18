@@ -1,6 +1,6 @@
 ---
 title: hs-CRP: What Your Inflammation Number Says About Your Heart
-date: 2026-12-26
+date: 2026-12-18
 cornerstone: no
 category: Labs and Testing
 description: hs-CRP measures low-grade inflammation that raises heart risk, even when cholesterol looks fine. Here is how to read it and what brings it down.

@@ -1,6 +1,6 @@
 ---
 title: Clients Asking About Peptides? What Coaches Should Know
-date: 2027-01-15
+date: 2027-01-29
 cornerstone: no
 category: For Coaches
 description: Clients are asking coaches about BPC-157 and other peptides. Here is what the evidence shows, where the risks are, and how to answer without overstepping.

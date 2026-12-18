@@ -1,6 +1,6 @@
 ---
 title: How Short Nights Raise Blood Sugar and Hunger
-date: 2026-12-31
+date: 2026-12-25
 cornerstone: no
 category: Metabolic Health
 description: Short sleep makes blood sugar harder to control, raises hunger, and shifts fat loss toward muscle loss. Here is what research shows and how to fix it.
