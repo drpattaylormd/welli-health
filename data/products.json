@@ -3221,7 +3221,7 @@
       "included": "Ships discreetly to your door"
     },
     "safety": "This is not right for everyone. That is why your provider goes over your health history before prescribing anything. This medication is compounded. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness, or quality.",
-    "safetyExtra": "This blend is a Tier 2 treatment, meaning the data behind it is more limited. Your provider prescribes it only after a careful talk with you about the risks.",
+    "safetyExtra": "The data behind this blend is more limited. Your provider prescribes it only after a careful talk with you about the risks.",
     "contraindications": [
       "Pregnant, breastfeeding, or trying to conceive",
       "Active cancer or current cancer treatment",
