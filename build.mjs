@@ -58,7 +58,7 @@ const GROUPS = [
 const PAGE_CARDS = {
   "blood-testing": { slug: "blood-testing", name: "At-Home Blood Testing", formatTag: "At-home collection",
     image: "assets/products/blood-testing.jpg", imageAlt: "Welli at-home blood collection device",
-    subhead: "Collect at home with one press of a button. Your provider reviews every result with you." },
+    subhead: "Collect at home with one press of the red button. Your provider reviews every result with you." },
 };
 
 let HOW = {};
@@ -305,7 +305,7 @@ function main() {
     const content = fill(read("templates/blood-testing.html"), { root, count: String(count), groups, faq, consultUrl: CONSULT_URL });
     if (/[\u2014\u2013]/.test(content)) throw new Error("blood-testing: em or en dash in copy");
     const btUrl = `${SITE_URL}/treatments/blood-testing/`;
-    const btDesc = fitDesc(`Do your blood test at home with one press of a button. Your provider picks from ${count} biomarkers to fit your care.`,
+    const btDesc = fitDesc(`Do your blood test at home with one press of the red button. Your provider picks from ${count} biomarkers to fit your care.`,
       ["A clinician reviews every result.", "Available nationwide.", "From Welli Health."]);
     const html = page(layout, { root, title: "At-Home Blood Testing | Welli Health", description: btDesc, canonical: btUrl, content,
       ogImage: "assets/products/blood-testing.jpg",
