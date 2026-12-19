@@ -62,11 +62,11 @@ export function renderCompare({ tabs, dims = [], set, bySlug, root, current, int
   <div class="wrap">
     <p class="eyebrow">Compare options</p>
     <h2 id="compare-h">${esc(heading || "Find the right fit")}</h2>
-    <p class="lead">See which option ranks best for what matters to you. Your provider confirms the best fit at your evaluation.</p>
+    <p class="lead">Pick what matters most to you and see how each option ranks. Your provider confirms the right fit at your consult.</p>
     <div class="cmp-tabs" role="tablist">${buttons}</div>
     ${panels}
     <p class="cmp-note">Ratings compare the ingredients, doses and how long each option lasts within our lineup. They are not from head-to-head studies.</p>
-    <div class="cmp-cta"><p>Not sure which fits? Your provider recommends an option based on your answers.</p>${intake ? `<a class="btn btn-sky" href="${esc(intake)}">Start your evaluation</a>` : ""}</div>
+    <div class="cmp-cta"><p>Still not sure? That is what the consult is for. Your provider recommends an option based on your answers.</p>${intake ? `<a class="btn btn-sky" href="${esc(intake)}">Start your evaluation</a>` : ""}</div>
   </div>
 </section>
 <script>

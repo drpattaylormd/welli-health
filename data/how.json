@@ -1,23 +1,23 @@
 {
   "_note": "How-it-works panel (product pages + intake checkout) and likely starting dose (intake checkout only). Each card is [title, icon, mechanism text]; the text explains how the drug works (Pat: don't repeat the How It Works dropdown). dose: v = big number, u = unit, f = how often. v null means the provider sets the dose from labs.",
   "testosterone-injections": {
-    "h": "Restores testosterone to a healthy range.",
-    "intro": "Testosterone injections replace the hormone your body is not making enough of. Your dose is based on your blood tests and checked with follow-up labs.",
+    "h": "Brings testosterone back to a healthy range.",
+    "intro": "These shots replace the testosterone your body is not making enough of. Your dose comes from your blood work, and follow-up labs check it.",
     "cards": [
       [
         "Binds androgen receptors",
         "dna",
-        "Restores the hormone signal in muscle, bone and brain."
+        "Turns the hormone signal back on in muscle, bone and brain."
       ],
       [
         "Slow-release form",
         "chart",
-        "Weekly cypionate keeps levels steady, not spiky."
+        "Weekly cypionate keeps levels steady instead of spiky."
       ],
       [
-        "Monitored with labs",
+        "Checked with labs",
         "chart",
-        "Labs track levels, blood count and fertility effects."
+        "Labs track your levels, blood count and fertility effects."
       ]
     ],
     "dose": {
@@ -26,23 +26,23 @@
     }
   },
   "testosterone-cream": {
-    "h": "Restores testosterone through the skin.",
-    "intro": "Testosterone cream replaces the hormone your body is not making enough of. Your dose is based on your blood tests and checked with follow-up labs.",
+    "h": "Brings testosterone back up through the skin.",
+    "intro": "The cream replaces the testosterone your body is not making enough of. Your dose comes from your blood work, and follow-up labs check it.",
     "cards": [
       [
         "Absorbed through the skin",
         "drop",
-        "Delivers testosterone into the blood throughout the day."
+        "Moves testosterone into the blood over the course of the day."
       ],
       [
-        "Daily, steady supply",
+        "A steady daily supply",
         "chart",
-        "Daily use avoids peaks and dips."
+        "Using it daily avoids big peaks and dips."
       ],
       [
-        "Monitored with labs",
+        "Checked with labs",
         "chart",
-        "Labs track levels, blood count and fertility effects."
+        "Labs track your levels, blood count and fertility effects."
       ]
     ],
     "dose": {
@@ -52,22 +52,22 @@
   },
   "enclomiphene": {
     "h": "Helps your body make its own testosterone.",
-    "intro": "Enclomiphene works on the signals between your brain and testes. It raises your own testosterone instead of replacing it.",
+    "intro": "Enclomiphene works on the signals between your brain and your testes. It raises your own testosterone instead of replacing it.",
     "cards": [
       [
         "Blocks estrogen at the brain",
         "brain",
-        "Tells the pituitary that more testosterone is needed."
+        "Tells the pituitary that the body needs more testosterone."
       ],
       [
         "Raises LH and FSH",
         "bolt",
-        "Boosts the brain's natural signals to the testes."
+        "Turns up the brain's natural signals to the testes."
       ],
       [
         "Your own testosterone",
         "dna",
-        "Raises levels while preserving sperm production."
+        "Raises levels and keeps sperm production going."
       ]
     ],
     "dose": {
@@ -76,18 +76,18 @@
     }
   },
   "hcg": {
-    "h": "Keeps the testes active.",
-    "intro": "HCG copies a natural signal from the brain that tells the testes to work. It helps protect testicle size and sperm production.",
+    "h": "Keeps your testes working.",
+    "intro": "HCG copies a natural brain signal that tells your testes to do their job. That helps protect testicle size and sperm production.",
     "cards": [
       [
         "Mimics LH",
         "link",
-        "Acts like the brain's natural signal to the testes."
+        "Acts like the brain's own signal to the testes."
       ],
       [
         "Keeps the testes working",
         "bolt",
-        "Maintains testosterone made inside the testes."
+        "Keeps testosterone production going inside the testes."
       ],
       [
         "Protects fertility on TRT",
@@ -101,13 +101,13 @@
     }
   },
   "tadalafil": {
-    "h": "Improves blood flow for firmer erections.",
-    "intro": "Tadalafil relaxes blood vessels so more blood can reach the penis when you are aroused. A small daily dose means you are ready any time.",
+    "h": "Better blood flow for firmer erections.",
+    "intro": "Tadalafil relaxes blood vessels, so more blood can reach the penis when you are aroused. A small daily dose means you are ready any time.",
     "cards": [
       [
         "Blocks PDE5",
         "shield",
-        "Keeps the vessel-relaxing signal (cGMP) active longer."
+        "Keeps the signal that relaxes vessels (cGMP) active longer."
       ],
       [
         "More blood flow",
@@ -115,9 +115,9 @@
         "Relaxed arteries let more blood in during arousal."
       ],
       [
-        "Steady daily level",
+        "A steady daily level",
         "clock",
-        "Ready any time, no planning around sex."
+        "Ready any time, with no planning around sex."
       ]
     ],
     "dose": {
@@ -127,13 +127,13 @@
     }
   },
   "sildenafil": {
-    "h": "Improves blood flow for firmer erections.",
-    "intro": "Sildenafil relaxes blood vessels so more blood can reach the penis when you are aroused. You take it before sex, only when you need it.",
+    "h": "Better blood flow for firmer erections.",
+    "intro": "Sildenafil relaxes blood vessels, so more blood can reach the penis when you are aroused. You take it before sex, only when you need it.",
     "cards": [
       [
         "Blocks PDE5",
         "shield",
-        "Keeps the vessel-relaxing signal (cGMP) active longer."
+        "Keeps the signal that relaxes vessels (cGMP) active longer."
       ],
       [
         "More blood flow",
@@ -143,7 +143,7 @@
       [
         "Works with arousal",
         "heart",
-        "Amplifies your natural response for about 4 hours."
+        "Boosts your natural response for about 4 hours."
       ]
     ],
     "dose": {
@@ -154,22 +154,22 @@
   },
   "olympus-max": {
     "h": "A stronger dose for desire and closeness.",
-    "intro": "Olympus Max combines oxytocin and PT-141 in one tablet for desire and closeness, without an erection medicine.",
+    "intro": "Olympus Max puts oxytocin and PT-141 in one tablet for desire and closeness. There is no erection medicine in it.",
     "cards": [
       [
-        "Higher-dose desire signal",
+        "Stronger desire signal",
         "brain",
         "Twice the PT-141 for a stronger MC4 effect."
       ],
       [
         "Bonding signal",
         "heart",
-        "Acts on brain receptors for trust and closeness."
+        "Acts on brain receptors tied to trust and closeness."
       ],
       [
         "Absorbed under the tongue",
         "drop",
-        "Enters the blood directly, skipping the stomach."
+        "Goes straight into the blood and skips the stomach."
       ]
     ],
     "dose": {
@@ -180,22 +180,22 @@
   },
   "olympus-peak": {
     "h": "Desire and erections in one tablet.",
-    "intro": "Olympus Peak combines medicines for desire and closeness with tadalafil for blood flow. It works in the brain and the body at the same time.",
+    "intro": "Olympus Peak pairs medicines for desire and closeness with tadalafil for blood flow. It works in your brain and your body at the same time.",
     "cards": [
       [
-        "Activates desire pathways",
+        "Turns on desire pathways",
         "brain",
         "Works on MC4 receptors in the brain's desire circuit."
       ],
       [
         "Bonding signal",
         "heart",
-        "Acts on brain receptors for trust and closeness."
+        "Acts on brain receptors tied to trust and closeness."
       ],
       [
         "Lasts up to 36 hours",
         "clock",
-        "Long-acting PDE5 blocker for reliable blood flow."
+        "A long-acting PDE5 blocker for reliable blood flow."
       ]
     ],
     "dose": {
@@ -206,22 +206,22 @@
   },
   "olympus-max-peak": {
     "h": "Our strongest tablet for desire and erections.",
-    "intro": "Olympus Peak Max has the highest oxytocin and PT-141 strength, plus tadalafil for blood flow.",
+    "intro": "Olympus Peak Max has our highest strength of oxytocin and PT-141, plus tadalafil for blood flow.",
     "cards": [
       [
-        "Higher-dose desire signal",
+        "Stronger desire signal",
         "brain",
         "Twice the PT-141 for a stronger MC4 effect."
       ],
       [
         "Bonding signal",
         "heart",
-        "Acts on brain receptors for trust and closeness."
+        "Acts on brain receptors tied to trust and closeness."
       ],
       [
         "Lasts up to 36 hours",
         "clock",
-        "Long-acting PDE5 blocker for reliable blood flow."
+        "A long-acting PDE5 blocker for reliable blood flow."
       ]
     ],
     "dose": {
@@ -232,7 +232,7 @@
   },
   "vast": {
     "h": "Three medicines for stronger erections.",
-    "intro": "VAST combines two blood flow medicines with apomorphine, which acts on the brain to help start an erection.",
+    "intro": "VAST pairs two blood flow medicines with apomorphine, which works on the brain to help start an erection.",
     "cards": [
       [
         "Two PDE5 blockers",
@@ -242,12 +242,12 @@
       [
         "Starts the erection signal",
         "bolt",
-        "Dopamine signal from the brain that starts an erection."
+        "A dopamine signal from the brain that starts an erection."
       ],
       [
         "Absorbed under the tongue",
         "drop",
-        "Enters the blood directly, skipping the stomach."
+        "Goes straight into the blood and skips the stomach."
       ]
     ],
     "dose": {
@@ -271,7 +271,7 @@
         "Daily tadalafil keeps blood flow steady."
       ],
       [
-        "Promotes calm",
+        "Helps you stay calm",
         "leaf",
         "L-theanine supports relaxed focus."
       ]
@@ -283,23 +283,23 @@
     }
   },
   "pt-141": {
-    "h": "Activates brain pathways linked to desire.",
-    "intro": "PT-141 (bremelanotide) works in the brain, not on blood flow or hormones. It acts on the pathways that drive sexual desire.",
+    "h": "Works on the brain pathways behind desire.",
+    "intro": "PT-141 (bremelanotide) does not act on blood flow or hormones. It works in the brain, on the pathways that drive sexual desire.",
     "cards": [
       [
         "Activates MC4 receptors",
         "bolt",
-        "Targets the brain's sexual desire circuit."
+        "Turns on the brain's sexual desire circuit."
       ],
       [
-        "Works on desire, not blood flow",
+        "Desire, not blood flow",
         "brain",
-        "Acts upstream, where desire starts."
+        "Acts where desire starts, in the brain."
       ],
       [
         "Fast nasal absorption",
         "spray",
-        "Absorbed through the nose for a quicker start."
+        "Taken in through the nose for a quicker start."
       ]
     ],
     "dose": {
@@ -308,23 +308,23 @@
     }
   },
   "pt-141-troche": {
-    "h": "Activates brain pathways linked to desire.",
-    "intro": "PT-141 (bremelanotide) works in the brain, not on blood flow or hormones. The troche lets you start at half a dose and step up if you need to.",
+    "h": "Works on the brain pathways behind desire.",
+    "intro": "PT-141 (bremelanotide) does not act on blood flow or hormones. It works in the brain. The troche lets you start low and step up.",
     "cards": [
       [
         "Activates MC4 receptors",
         "bolt",
-        "Targets the brain's sexual desire circuit."
+        "Turns on the brain's sexual desire circuit."
       ],
       [
-        "Works on desire, not blood flow",
+        "Desire, not blood flow",
         "brain",
-        "Acts upstream, where desire starts."
+        "Acts where desire starts, in the brain."
       ],
       [
         "Adjustable dose",
         "drop",
-        "Start at 1 mg, step up to 2 mg."
+        "Start with half a troche, then step up."
       ]
     ],
     "dose": {
@@ -334,23 +334,23 @@
     }
   },
   "pt-141-injection": {
-    "h": "Activates brain pathways linked to desire.",
-    "intro": "Bremelanotide (PT-141) works in the brain, not on blood flow or hormones. An injection under the skin is the form it was studied in.",
+    "h": "Works on the brain pathways behind desire.",
+    "intro": "Bremelanotide (PT-141) does not act on blood flow or hormones. It works in the brain. A shot under the skin is the form it was studied in.",
     "cards": [
       [
         "Activates MC4 receptors",
         "bolt",
-        "Targets the brain's sexual desire circuit."
+        "Turns on the brain's sexual desire circuit."
       ],
       [
-        "Works on desire, not blood flow",
+        "Desire, not blood flow",
         "brain",
-        "Acts upstream, where desire starts."
+        "Acts where desire starts, in the brain."
       ],
       [
         "Under-the-skin dose",
         "drop",
-        "Reliable absorption with a small needle."
+        "Steady absorption with a small needle."
       ]
     ],
     "dose": {
@@ -360,22 +360,22 @@
   },
   "oxytocin": {
     "h": "Supports closeness and connection.",
-    "intro": "Oxytocin is a hormone your body already makes during touch and intimacy. A nasal spray adds a small amount before intimacy.",
+    "intro": "Your body makes oxytocin during touch and intimacy. The spray adds a small amount before you are together.",
     "cards": [
       [
         "Binds oxytocin receptors",
         "heart",
-        "The same signal your body releases with touch."
+        "The same signal your body sends with touch."
       ],
       [
         "Eases stress signals",
         "leaf",
-        "Helps closeness feel easier."
+        "Can help closeness feel easier."
       ],
       [
         "Fast nasal absorption",
         "spray",
-        "Absorbed through the nose for a quicker start."
+        "Taken in through the nose for a quicker start."
       ]
     ],
     "dose": {
@@ -385,7 +385,7 @@
   },
   "rapid-response": {
     "h": "Strong, reliable erections.",
-    "intro": "Rapid Response pairs sildenafil for blood flow with apomorphine, which acts on the brain to help start an erection.",
+    "intro": "Rapid Response pairs sildenafil for blood flow with apomorphine, which works on the brain to help start an erection.",
     "cards": [
       [
         "Fast PDE5 block",
@@ -395,12 +395,12 @@
       [
         "Starts the erection signal",
         "bolt",
-        "Dopamine signal from the brain that starts an erection."
+        "A dopamine signal from the brain that starts an erection."
       ],
       [
         "Absorbed under the tongue",
         "drop",
-        "Enters the blood directly, skipping the stomach."
+        "Goes straight into the blood and skips the stomach."
       ]
     ],
     "dose": {
@@ -411,22 +411,22 @@
   },
   "deep-connect": {
     "h": "Erections and closeness together.",
-    "intro": "Deep Connect combines tadalafil and apomorphine for erections with oxytocin for closeness.",
+    "intro": "Deep Connect pairs tadalafil and apomorphine for erections with oxytocin for closeness.",
     "cards": [
       [
         "Lasts up to 36 hours",
         "clock",
-        "Long-acting PDE5 blocker for reliable blood flow."
+        "A long-acting PDE5 blocker for reliable blood flow."
       ],
       [
         "Starts the erection signal",
         "bolt",
-        "Dopamine signal from the brain that starts an erection."
+        "A dopamine signal from the brain that starts an erection."
       ],
       [
         "Bonding signal",
         "heart",
-        "Acts on brain receptors for trust and closeness."
+        "Acts on brain receptors tied to trust and closeness."
       ]
     ],
     "dose": {
@@ -437,22 +437,22 @@
   },
   "desire-plus": {
     "h": "Erections and desire together.",
-    "intro": "Desire Plus combines tadalafil for blood flow with PT-141 for desire and oxytocin for closeness.",
+    "intro": "Desire Plus pairs tadalafil for blood flow with PT-141 for desire and oxytocin for closeness.",
     "cards": [
       [
         "Lasts up to 36 hours",
         "clock",
-        "Long-acting PDE5 blocker for reliable blood flow."
+        "A long-acting PDE5 blocker for reliable blood flow."
       ],
       [
-        "Activates desire pathways",
+        "Turns on desire pathways",
         "brain",
         "Works on MC4 receptors in the brain's desire circuit."
       ],
       [
         "Bonding signal",
         "heart",
-        "Acts on brain receptors for trust and closeness."
+        "Acts on brain receptors tied to trust and closeness."
       ]
     ],
     "dose": {
@@ -463,12 +463,12 @@
   },
   "spark-spray": {
     "h": "Desire and closeness in one spray.",
-    "intro": "Spark Spray combines PT-141, which acts on desire in the brain, with oxytocin for closeness.",
+    "intro": "Spark Spray pairs PT-141, which works on desire in the brain, with oxytocin, the hormone tied to closeness.",
     "cards": [
       [
         "Activates desire pathways",
         "brain",
-        "Works on MC4 receptors in the brain's desire circuit."
+        "Acts on MC4 receptors in the brain's desire circuit."
       ],
       [
         "Bonding signal",
@@ -478,7 +478,7 @@
       [
         "Fast nasal absorption",
         "spray",
-        "Absorbed through the nose for a quicker start."
+        "Taken in through the nose for a quicker start."
       ]
     ],
     "dose": {
@@ -488,7 +488,7 @@
   },
   "tirzepatide": {
     "h": "Quiets hunger and steadies blood sugar.",
-    "intro": "Tirzepatide copies two gut hormones that tell your brain you are full. Most people eat less without feeling deprived.",
+    "intro": "Tirzepatide copies two gut hormones that tell your brain you are full. Most people eat less and do not feel deprived.",
     "cards": [
       [
         "Dual GLP-1 and GIP action",
@@ -503,7 +503,7 @@
       [
         "Steadier blood sugar",
         "chart",
-        "Releases insulin only when glucose runs high."
+        "Releases insulin only when sugar runs high."
       ]
     ],
     "dose": {
@@ -513,7 +513,7 @@
   },
   "semaglutide": {
     "h": "Quiets hunger and steadies blood sugar.",
-    "intro": "Semaglutide copies a gut hormone that tells your brain you are full. Most people eat less without feeling deprived.",
+    "intro": "Semaglutide copies a gut hormone that tells your brain you are full. Most people eat less and do not feel deprived.",
     "cards": [
       [
         "GLP-1 action",
@@ -528,7 +528,7 @@
       [
         "Steadier blood sugar",
         "chart",
-        "Releases insulin only when glucose runs high."
+        "Releases insulin only when sugar runs high."
       ]
     ],
     "dose": {
@@ -538,7 +538,7 @@
   },
   "tirzepatide-microdose": {
     "h": "A smaller dose for quieter food noise.",
-    "intro": "A microdose uses compounded tirzepatide at a much lower weekly dose. The goal is long-term metabolic health, not weight loss.",
+    "intro": "A microdose uses compounded tirzepatide at a much lower weekly dose. The goal is long-term metabolic health and holding your progress.",
     "cards": [
       [
         "Dual GLP-1 and GIP action",
@@ -553,28 +553,28 @@
       [
         "Long-term metabolic health",
         "chart",
-        "To help decrease inflammation and promote insulin sensitivity."
+        "Aims to lower inflammation and improve insulin sensitivity."
       ]
     ]
   },
   "bpc-157": {
     "h": "Studied for tissue repair.",
-    "intro": "BPC-157 is a peptide studied for healing in muscles, tendons and the gut. Most of the research so far is in the lab.",
+    "intro": "BPC-157 is studied for healing in muscle, tendon and the gut. The reality is that most of the research so far is in the lab.",
     "cards": [
       [
-        "Supports new blood vessels",
+        "More blood supply",
         "flow",
-        "Studied for boosting blood supply to injured tissue."
+        "Studied for bringing more blood to injured tissue."
       ],
       [
         "Tendon and gut repair",
         "cell",
-        "Studied for faster healing in animal models."
+        "Healed faster in animal studies."
       ],
       [
         "Early evidence",
         "chart",
-        "Research is mostly lab and animal studies."
+        "Most of the data is from lab and animal work."
       ]
     ],
     "dose": {
@@ -583,23 +583,23 @@
     }
   },
   "oral-bpc-157": {
-    "h": "Gut support, by mouth.",
-    "intro": "Oral BPC-157 is taken as a capsule, so it reaches the gut directly. It is mainly used for gut health.",
+    "h": "Gut support you take by mouth.",
+    "intro": "Oral BPC-157 comes as a capsule, so it works right where it lands, in your gut. Most people use it for gut health.",
     "cards": [
       [
-        "Stable in the stomach",
+        "Holds up in the stomach",
         "pill",
-        "Acts directly on the gut when taken by mouth."
+        "Works on the gut directly when you swallow it."
       ],
       [
         "Protects the gut lining",
         "shield",
-        "Studied for gut-lining repair."
+        "Studied for repair of the gut lining."
       ],
       [
         "Early evidence",
         "chart",
-        "Research is mostly lab and animal studies."
+        "Most of the data is from lab and animal work."
       ]
     ],
     "dose": {
@@ -609,22 +609,22 @@
   },
   "tb-500": {
     "h": "Studied for recovery.",
-    "intro": "TB-500 is a lab-made piece of a protein your body uses to repair tissue. It is mostly studied for recovery after strain or injury.",
+    "intro": "Your body already uses this protein to fix damaged tissue. TB-500 is a small lab-made piece of it, studied mostly for recovery after strain or injury.",
     "cards": [
       [
-        "Moves repair cells",
+        "Guides repair cells",
         "cell",
-        "Helps repair cells reach injured tissue."
+        "Helps repair cells find hurt tissue."
       ],
       [
         "Builds blood supply",
         "flow",
-        "Studied for new blood vessel growth."
+        "Studied for growing new blood vessels."
       ],
       [
         "Limited human data",
         "chart",
-        "Research is mostly lab and animal studies."
+        "Most of the data is from lab and animal work."
       ]
     ],
     "dose": {
@@ -634,22 +634,22 @@
   },
   "wolverine": {
     "h": "Two recovery peptides in one shot.",
-    "intro": "Wolverine combines BPC-157 and TB-500. Each is studied for repair in a different way.",
+    "intro": "Wolverine pairs BPC-157 with TB-500. Healing takes more than one step, and each peptide is studied for a different one.",
     "cards": [
       [
         "BPC-157: blood supply",
         "flow",
-        "Studied for blood vessel growth and healing."
+        "Studied for new blood vessels and healing."
       ],
       [
         "TB-500: cell movement",
         "cell",
-        "Helps repair cells reach injured tissue."
+        "Helps repair cells find hurt tissue."
       ],
       [
         "Two paths, one shot",
         "link",
-        "Targets different steps of healing."
+        "Aims at different steps of healing."
       ]
     ],
     "dose": {
@@ -658,21 +658,21 @@
     }
   },
   "cjc-1295-ipamorelin": {
-    "h": "Boosts your own growth hormone.",
-    "intro": "This blend sends two signals to your pituitary gland to release more of your own growth hormone during sleep.",
+    "h": "More of your own growth hormone.",
+    "intro": "This blend sends two signals to your pituitary gland. Both tell it to release more of your own growth hormone while you sleep.",
     "cards": [
       [
         "GHRH signal",
         "brain",
-        "Prompts the pituitary to release growth hormone."
+        "Tells the pituitary to release growth hormone."
       ],
       [
-        "Second release signal",
+        "A second signal",
         "bolt",
-        "Ipamorelin adds a selective second trigger."
+        "Ipamorelin adds a second, targeted trigger."
       ],
       [
-        "Bigger natural pulse",
+        "A bigger natural pulse",
         "moon",
         "Raises IGF-1 for recovery and body composition."
       ]
@@ -683,16 +683,16 @@
     }
   },
   "tesamorelin": {
-    "h": "Growth hormone support that targets belly fat.",
-    "intro": "Tesamorelin signals your pituitary gland to release your own growth hormone, which helps your body burn stored fat.",
+    "h": "Growth hormone support aimed at belly fat.",
+    "intro": "Tesamorelin tells your pituitary gland to release your own growth hormone. That helps your body burn stored fat.",
     "cards": [
       [
         "GHRH signal",
         "brain",
-        "Prompts the pituitary to release growth hormone."
+        "Tells the pituitary to release growth hormone."
       ],
       [
-        "Targets belly fat",
+        "Aims at belly fat",
         "scale",
         "FDA-approved to reduce visceral fat in HIV."
       ],
@@ -708,13 +708,13 @@
     }
   },
   "sermorelin": {
-    "h": "Boosts your own growth hormone.",
-    "intro": "Sermorelin signals your pituitary gland to release more of your own growth hormone, while your body keeps its normal controls.",
+    "h": "A gentle nudge for your own growth hormone.",
+    "intro": "Sermorelin asks your pituitary gland to release more of your own growth hormone. Your body keeps its normal controls the whole time.",
     "cards": [
       [
         "GHRH signal",
         "brain",
-        "Prompts the pituitary to release growth hormone."
+        "Tells the pituitary to release growth hormone."
       ],
       [
         "Raises IGF-1",
@@ -734,17 +734,17 @@
   },
   "mots-c": {
     "h": "Studied for energy and metabolism.",
-    "intro": "MOTS-c is a peptide made by the energy centers of your cells. It is studied for how muscles use sugar.",
+    "intro": "MOTS-c is a peptide your cells already make. Researchers are looking at how it helps muscles use sugar for fuel.",
     "cards": [
       [
-        "Mitochondrial signal",
+        "A signal from your cells",
         "cell",
         "A natural peptide made by your mitochondria."
       ],
       [
-        "Activates AMPK",
+        "Turns on AMPK",
         "bolt",
-        "Switches on the cell's energy sensor."
+        "Flips on the cell's energy sensor."
       ],
       [
         "Early research",
@@ -759,17 +759,17 @@
   },
   "ghk-cu": {
     "h": "Studied for skin, hair and healing.",
-    "intro": "GHK-Cu is a copper peptide found in your blood that drops with age. It is studied for collagen and tissue repair.",
+    "intro": "GHK-Cu is a copper peptide in your blood, and you make less of it with age. Researchers study it for collagen and tissue repair.",
     "cards": [
       [
         "Delivers copper",
         "drop",
-        "Supplies copper for skin and tissue repair."
+        "Brings copper your skin and tissue use to repair."
       ],
       [
         "Collagen signal",
         "skin",
-        "Stimulates collagen and elastin."
+        "Tells skin to make collagen and elastin."
       ],
       [
         "Calms inflammation",
@@ -784,22 +784,22 @@
   },
   "glow": {
     "h": "Skin and recovery support.",
-    "intro": "GLOW combines three peptides studied for collagen, skin repair and tissue healing.",
+    "intro": "GLOW blends three peptides. One is studied for collagen and skin. The other two are studied for tissue healing.",
     "cards": [
       [
         "GHK-Cu: collagen",
         "skin",
-        "Stimulates collagen and elastin."
+        "Tells skin to make collagen and elastin."
       ],
       [
         "BPC-157: blood supply",
         "flow",
-        "Studied for tissue healing."
+        "Studied for healing tissue."
       ],
       [
         "TB-500: cell movement",
         "cell",
-        "Helps repair cells reach damaged areas."
+        "Helps repair cells find hurt areas."
       ]
     ],
     "dose": {
@@ -809,17 +809,17 @@
   },
   "klow": {
     "h": "Skin, gut and recovery support.",
-    "intro": "KLOW is GLOW plus KPV, a peptide studied for calming inflammation, including in the gut.",
+    "intro": "KLOW takes the GLOW blend and adds KPV, a peptide studied for calming inflammation, including in the gut.",
     "cards": [
       [
         "GHK-Cu: collagen",
         "skin",
-        "Stimulates collagen and elastin."
+        "Tells skin to make collagen and elastin."
       ],
       [
         "BPC-157 + TB-500: repair",
         "cell",
-        "Studied for tissue healing."
+        "Studied for healing tissue."
       ],
       [
         "KPV: calms inflammation",
@@ -834,15 +834,15 @@
   },
   "oral-kpv": {
     "h": "Studied for calming gut inflammation.",
-    "intro": "KPV is a tiny piece of a natural hormone. Taken by mouth, it is studied for calming inflammation in the gut.",
+    "intro": "KPV comes from a hormone your body uses to calm inflammation. As a capsule, it is studied for the gut.",
     "cards": [
       [
         "From alpha-MSH",
         "dna",
-        "A fragment of a natural anti-inflammatory hormone."
+        "A piece of a natural anti-inflammatory hormone."
       ],
       [
-        "Enters gut cells",
+        "Gets into gut cells",
         "gut",
         "Absorbed right where gut inflammation happens."
       ],
@@ -859,12 +859,12 @@
   },
   "semax": {
     "h": "Studied for focus and clarity.",
-    "intro": "Semax is a nasal spray peptide studied for focus and memory. Most research comes from outside the US.",
+    "intro": "Semax is a peptide you spray in your nose. It is studied for focus and memory, mostly by researchers outside the US.",
     "cards": [
       [
         "Raises BDNF",
         "brain",
-        "Supports brain cell growth and connection."
+        "Helps brain cells grow and connect."
       ],
       [
         "Supports focus",
@@ -872,7 +872,7 @@
         "Studied for attention and memory."
       ],
       [
-        "Fast nasal absorption",
+        "Fast through the nose",
         "spray",
         "Absorbed through the nose for a quicker start."
       ]
@@ -884,7 +884,7 @@
   },
   "semax-selank": {
     "h": "Studied for focus and calm.",
-    "intro": "This nasal spray combines Semax, studied for focus, with Selank, studied for stress and anxiety.",
+    "intro": "One peptide for focus, one for calm. Semax is studied for attention and memory. Selank is studied for stress and anxiety.",
     "cards": [
       [
         "Semax: focus",
@@ -894,10 +894,10 @@
       [
         "Selank: calm",
         "leaf",
-        "Eases stress without drowsiness."
+        "Eases stress without making you drowsy."
       ],
       [
-        "Fast nasal absorption",
+        "Fast through the nose",
         "spray",
         "Absorbed through the nose for a quicker start."
       ]
@@ -908,13 +908,13 @@
     }
   },
   "nad": {
-    "h": "Supports cellular energy.",
-    "intro": "NAD+ is a molecule every cell uses to make energy and repair DNA. Levels drop as you age.",
+    "h": "Supports energy inside your cells.",
+    "intro": "NAD+ is a molecule every cell uses to make energy and repair DNA. Your levels drop as you age.",
     "cards": [
       [
         "Fuels cell energy",
         "bolt",
-        "Key coenzyme for making cellular energy."
+        "A key helper molecule for making cell energy."
       ],
       [
         "Powers repair enzymes",
@@ -934,12 +934,12 @@
   },
   "glutathione": {
     "h": "Your body's main antioxidant.",
-    "intro": "Glutathione helps protect cells from damage and supports the liver. Levels can drop with age and stress.",
+    "intro": "Your cells take damage every day. Glutathione helps protect them and supports your liver, and your levels can drop with age and stress.",
     "cards": [
       [
         "Neutralizes free radicals",
         "shield",
-        "Your body's master antioxidant."
+        "The body's main antioxidant at work."
       ],
       [
         "Recycles antioxidants",
@@ -949,7 +949,7 @@
       [
         "Supports the liver",
         "cell",
-        "Helps the liver clear toxins."
+        "Helps the liver clear out toxins."
       ]
     ],
     "dose": {
@@ -959,22 +959,22 @@
   },
   "anastrozole": {
     "h": "Keeps estrogen in balance on TRT.",
-    "intro": "Some testosterone turns into estrogen. Anastrozole slows that process when your labs show estrogen is too high.",
+    "intro": "Some of your testosterone turns into estrogen. When your labs show estrogen running too high, anastrozole slows that down.",
     "cards": [
       [
         "Blocks aromatase",
         "shield",
-        "Slows conversion of testosterone to estrogen."
+        "Slows the change of testosterone into estrogen."
       ],
       [
         "Lowers estradiol",
         "chart",
-        "Eases high-estrogen side effects on therapy."
+        "Eases side effects from high estrogen on therapy."
       ],
       [
         "Guided by labs",
         "dna",
-        "Dosed to your estradiol level."
+        "Dosed to your own estradiol level."
       ]
     ],
     "dose": {
@@ -985,7 +985,7 @@
   },
   "oral-minoxidil": {
     "h": "Helps hair grow longer and thicker.",
-    "intro": "Low-dose minoxidil works from the inside to keep hair in its growth phase longer.",
+    "intro": "Low-dose minoxidil works from the inside. It keeps each hair in its growth phase for longer.",
     "cards": [
       [
         "Boosts scalp blood flow",
@@ -1000,7 +1000,7 @@
       [
         "Low dose by mouth",
         "pill",
-        "Reaches every follicle, not just where applied."
+        "Reaches every follicle, wherever it is."
       ]
     ],
     "dose": {
@@ -1010,15 +1010,15 @@
   },
   "topical-minoxidil-finasteride": {
     "h": "Two hair loss medicines, on the scalp.",
-    "intro": "This solution combines minoxidil for growth with finasteride to protect follicles. Applying it to the scalp limits how much reaches the rest of the body.",
+    "intro": "This solution pairs minoxidil for growth with finasteride to protect follicles. Putting it on the scalp limits how much reaches the rest of you.",
     "cards": [
       [
-        "Minoxidil: growth phase",
+        "Minoxidil for growth",
         "hair",
-        "Lengthens the growth phase of hair."
+        "Makes the growth phase of hair last longer."
       ],
       [
-        "Finasteride: lowers DHT",
+        "Finasteride lowers DHT",
         "shield",
         "Blocks the hormone that shrinks follicles."
       ],
@@ -1035,7 +1035,7 @@
   },
   "estradiol": {
     "h": "Replaces the estrogen your body makes less of.",
-    "intro": "Estradiol is the same estrogen your body made before menopause. Through the skin, it enters the blood directly and skips the liver.",
+    "intro": "Estradiol is the same estrogen your body made before menopause. On the skin, it goes right into the blood and skips the liver.",
     "cards": [
       [
         "Same as your own",
@@ -1045,7 +1045,7 @@
       [
         "Skips the liver",
         "shield",
-        "Patch and cream avoid the clot risk that pills carry."
+        "Patch and cream avoid the clot risk pills carry."
       ],
       [
         "Calms hot flashes",
@@ -1075,7 +1075,7 @@
       [
         "Same as your own",
         "dna",
-        "Micronized progesterone matches the hormone your body makes."
+        "Micronized progesterone matches your own hormone."
       ]
     ],
     "dose": {
@@ -1085,7 +1085,7 @@
   },
   "testosterone-women": {
     "h": "A low dose for low desire.",
-    "intro": "Women make testosterone too. A small nightly amount of cream is used when low sex drive is distressing and has lasted more than 6 months.",
+    "intro": "Women make testosterone too. A small nightly amount of cream is used when low sex drive is distressing and has lasted over 6 months.",
     "cards": [
       [
         "Absorbed through the skin",
@@ -1095,12 +1095,12 @@
       [
         "Works on desire",
         "heart",
-        "Is used to support sex drive."
+        "It is used to support sex drive."
       ],
       [
         "Kept low on purpose",
         "shield",
-        "Unwanted hair, acne, or a deeper voice mean the dose is too high."
+        "Unwanted hair, acne, or a deeper voice mean too much."
       ]
     ],
     "dose": {
@@ -1125,7 +1125,7 @@
       [
         "Helps the bladder too",
         "shield",
-        "Is used to lower the risk of repeat bladder infections."
+        "It is used to lower the risk of repeat bladder infections."
       ]
     ],
     "dose": {

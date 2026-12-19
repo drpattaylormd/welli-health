@@ -31,34 +31,34 @@ const CONSULT_BTN = `<a class="btn btn-sky" href="${CONSULT_URL}" target="_blank
 
 // Index page groups, in display order. Every product slug must appear once.
 const GROUPS = [
-  { id: "metabolic", title: "Metabolic health", lead: "Weekly GLP-1 medicines for appetite, blood sugar, and body composition.",
+  { id: "metabolic", title: "Metabolic health", lead: "Weekly GLP-1 medicines that may quiet hunger and food noise, steady blood sugar, and support body composition.",
     slugs: ["tirzepatide", "semaglutide", "tirzepatide-microdose"] },
-  { id: "growth-hormone", title: "Peptides: growth hormone", lead: "Peptides that work with your body's own growth hormone system.",
+  { id: "growth-hormone", title: "Peptides: growth hormone", lead: "Peptides that prompt your body to release more of its own growth hormone.",
     slugs: ["sermorelin", "tesamorelin", "cjc-1295-ipamorelin"] },
-  { id: "recovery", title: "Peptides: recovery", lead: "Investigational peptides studied for tissue repair and recovery.",
+  { id: "recovery", title: "Peptides: recovery", lead: "Investigational peptides studied for tissue repair and recovery. Most of the research so far is in animals.",
     slugs: ["bpc-157", "oral-bpc-157", "tb-500", "wolverine"] },
-  { id: "energy-cognition", title: "Energy and cognitive function", lead: "Support for cellular energy, antioxidant health, focus, and calm.",
+  { id: "energy-cognition", title: "Energy and cognitive function", lead: "Options studied for cell energy, antioxidant support, focus, and calm.",
     slugs: ["nad", "mots-c", "glutathione", "semax", "semax-selank"] },
   { id: "skin-hair-inflammation", title: "Peptides: skin, hair, and inflammation", lead: "Investigational peptides studied for skin, hair, and calming inflammation.",
     slugs: ["ghk-cu", "glow", "klow", "oral-kpv"] },
-  { id: "womens-hormones", title: "Women's hormone therapy", lead: "Menopause hormone therapy, guided by a licensed clinician.",
+  { id: "womens-hormones", title: "Women's hormone therapy", lead: "Menopause hormone therapy for the symptoms too many women are told to live with, guided by a licensed clinician.",
     slugs: ["estradiol", "progesterone", "testosterone-women", "vaginal-estrogen"] },
-  { id: "testosterone", title: "Testosterone therapy for men", lead: "Lab-guided testosterone therapy for men with low testosterone.",
+  { id: "testosterone", title: "Testosterone therapy for men", lead: "Testosterone therapy for men with low testosterone, with your labs guiding every dose.",
     slugs: ["testosterone-injections", "testosterone-cream", "anastrozole"] },
   { id: "tat", title: "Testosterone Adjunctive Therapy", lead: "Options that help a man's body make more of its own testosterone.",
     slugs: ["enclomiphene", "hcg"] },
-  { id: "sexual-health", title: "Sexual health", lead: "Treatments for desire, connection, erections, and timing.",
+  { id: "sexual-health", title: "Sexual health", lead: "Treatments for desire, connection, erections, and lasting longer.",
     slugs: ["pt-141", "pt-141-troche", "pt-141-injection", "oxytocin", "spark-spray", "tadalafil", "sildenafil", "rapid-response", "vast", "deep-connect", "desire-plus", "olympus-max", "olympus-peak", "olympus-max-peak", "endurapro"] },
-  { id: "hair", title: "Hair", lead: "Prescription options for thinning hair.",
+  { id: "hair", title: "Hair", lead: "Prescription options for thinning hair. Most take a few months before you see a difference.",
     slugs: ["oral-minoxidil", "topical-minoxidil-finasteride"] },
-  { id: "lab-testing", title: "Lab testing", lead: "At-home blood testing, reviewed by your Welli provider.",
+  { id: "lab-testing", title: "Lab testing", lead: "At-home blood testing, with every result reviewed by your Welli provider.",
     slugs: ["blood-testing"], pages: true },
 ];
 // Pages in GROUPS that are not products in data/products.json (built separately in main()).
 const PAGE_CARDS = {
   "blood-testing": { slug: "blood-testing", name: "At-Home Blood Testing", formatTag: "At-home collection",
     image: "assets/products/blood-testing.jpg", imageAlt: "Welli at-home blood collection device",
-    subhead: "Collect at home with the press of a button. Your provider reviews every result." },
+    subhead: "Collect at home with one press of a button. Your provider reviews every result with you." },
 };
 
 let HOW = {};
@@ -252,7 +252,7 @@ function main() {
     const canonical = `${SITE_URL}/treatments/${p.slug}/`;
     const title = `${p.name} | Welli Health`;
     const description = fitDesc(p.description || p.subhead, [
-      isTRT(p) ? "Offered in select states after a consult with a licensed clinician." : "Start with a consult with a licensed clinician in your state.",
+      isTRT(p) ? "Offered in select states after a consult with a licensed clinician." : "It starts with a consult with a licensed clinician in your state.",
       "Protocols built by a board-certified physician.", "Care by telehealth.", "From Welli Health.",
     ]);
     const head = [ldScript(webPage("WebPage", p.name, description, canonical)),
@@ -295,17 +295,17 @@ function main() {
     const groups = bio.groups.map((g) => `      <details class="bt-group" open><summary><h3>${icon(g.icon)}<span class="bt-gt">${esc(g.title)}</span> <span class="bt-n">${g.items.length}</span><span class="bt-chev" aria-hidden="true"></span></h3></summary><ul>${
       g.items.map(([n, d]) => `<li><strong>${esc(n)}</strong><span>${esc(d)}</span></li>`).join("")}</ul></details>`).join("\n");
     const faqs = [
-      ["Does every test check all " + count + " biomarkers?", "No. This is the full list of what we can check. Your provider orders the markers that fit your treatment and goals, so each test includes only the ones you need."],
-      ["Does it hurt?", "The device collects from the skin of your upper arm instead of a vein. It is designed to be close to painless."],
-      ["How long does collection take?", "A few minutes. Your kit comes with step-by-step instructions."],
+      ["Does every test check all " + count + " biomarkers?", "No. This is the full list of what we can check. Your provider orders the markers that fit your treatment and goals, so each test checks only what you need."],
+      ["Does it hurt?", "Most people barely feel it. The device collects from the skin of your upper arm, not a vein, and it is designed to be close to painless."],
+      ["How long does collection take?", "A few minutes. Your kit comes with simple step-by-step instructions."],
       ["Do I need to fast?", "Usually not. If your provider wants a fasting sample, they will tell you before you collect."],
-      ["Who reviews my results?", "Your Welli provider reviews every result and goes over it with you."],
+      ["Who reviews my results?", "Your Welli provider reviews every result and goes over it with you. You will not be left to figure out a lab report on your own."],
     ];
     const faq = faqs.map(([q, a]) => `        <details name="bt-faq"><summary>${esc(q)}<span class="plus" aria-hidden="true"></span></summary><div class="acc-body"><p>${esc(a)}</p></div></details>`).join("\n");
     const content = fill(read("templates/blood-testing.html"), { root, count: String(count), groups, faq, consultUrl: CONSULT_URL });
     if (/[\u2014\u2013]/.test(content)) throw new Error("blood-testing: em or en dash in copy");
     const btUrl = `${SITE_URL}/treatments/blood-testing/`;
-    const btDesc = fitDesc(`Collect your blood test at home with the press of a button. Your provider orders from ${count} biomarkers to fit your care.`,
+    const btDesc = fitDesc(`Do your blood test at home with one press of a button. Your provider picks from ${count} biomarkers to fit your care.`,
       ["A clinician reviews every result.", "Available nationwide.", "From Welli Health."]);
     const html = page(layout, { root, title: "At-Home Blood Testing | Welli Health", description: btDesc, canonical: btUrl, content,
       ogImage: "assets/products/blood-testing.jpg",
@@ -316,7 +316,7 @@ function main() {
   }
 
   // Consult page (docs/consult/), so journal posts can link to /consult/
-  const CONSULT_DESC = fitDesc("A physician-led video consult that reviews your goals, health history, and labs. It may or may not lead to a prescription.",
+  const CONSULT_DESC = fitDesc("A physician-led video consult where a licensed clinician goes over your goals, health history, and labs. It may or may not lead to a prescription.",
     ["Available in all 50 states.", "Book online.", "From Welli Health."]);
   {
     const root = "../";
@@ -341,7 +341,7 @@ function main() {
   const journalTeaser = live.length ? `<section class="section wh-journal" aria-labelledby="jt-h">
   <div class="wrap">
     <div class="wh-head-row">
-      <div><p class="eyebrow">The Welli Health Journal</p><h2 id="jt-h">Read with your clients</h2></div>
+      <div><p class="eyebrow">The Welli Health Journal</p><h2 id="jt-h">Articles worth sending your clients</h2></div>
       <a class="textlink" href="journal/">All articles</a>
     </div>
     <div class="jr-grid">
@@ -349,7 +349,7 @@ ${live.slice(0, 3).map((p) => postCard(p, "./")).join("\n")}
     </div>
   </div>
 </section>` : "";
-  const HOME_DESC = fitDesc("Welli Health helps coaches and personal trainers bring physician-led care and at-home labs to their clients.",
+  const HOME_DESC = fitDesc("Welli Health helps coaches and personal trainers give their clients personalized, physician-led care and at-home labs.",
     ["Care in all 50 states.", "Protocols built by a board-certified physician.", "Book a consult."]);
   fs.writeFileSync(path.join(DIST, "index.html"), page(layout, {
     root: "./",
@@ -405,12 +405,12 @@ ${field("pf-email", "Email", '<input id="pf-email" name="email_address" type="em
 ${field("pf-phone", "Phone", '<input id="pf-phone" name="fields[phone]" type="tel" autocomplete="tel">')}
 ${field("pf-biz", "Business or gym name", '<input id="pf-biz" name="fields[business_name]" type="text" autocomplete="organization">')}
 ${field("pf-count", "Number of clients you coach", `<select id="pf-count" name="fields[client_count]"><option value="">Choose one</option>${counts.map((c) => `<option>${c}</option>`).join("")}</select>`)}
-${field("pf-goals", "Your goals for working with Welli Health", '<textarea id="pf-goals" name="fields[partner_goals]" rows="4"></textarea>')}
-${field("pf-expect", "What you expect from a partnership", '<textarea id="pf-expect" name="fields[partner_expectations]" rows="4"></textarea>')}
+${field("pf-goals", "What you hope to get out of working with Welli Health", '<textarea id="pf-goals" name="fields[partner_goals]" rows="4"></textarea>')}
+${field("pf-expect", "What you need from us as a partner", '<textarea id="pf-expect" name="fields[partner_expectations]" rows="4"></textarea>')}
 ${field("pf-ig", "Instagram handle", '<input id="pf-ig" name="fields[instagram]" type="text" placeholder="@yourhandle" autocapitalize="off">')}
 ${field("pf-yt", "YouTube channel", '<input id="pf-yt" name="fields[youtube]" type="text" placeholder="Channel name or link" autocapitalize="off">')}
       <input type="hidden" name="fields[partner_link]" value="">
-      <p class="pf-fine">By applying, you agree that we may contact you by email about the partner program. Coaches never diagnose, prescribe, or give medical advice.</p>
+      <p class="pf-fine">By applying, you agree that we may email you about the partner program. Coaches never diagnose, prescribe, or give medical advice.</p>
       ${pending ? '<p class="btn btn-sky btn-disabled pf-submit" aria-disabled="true">Applications open soon</p>' : '<button class="btn btn-sky pf-submit" type="submit">Apply to partner</button>'}
     </form>`;
 }
@@ -422,14 +422,14 @@ const catSlug = (name) => name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace
 const catUrl = (key, root) => `${root}journal/category/${catSlug(CATEGORIES.find(([, k]) => k === key)[0])}/`;
 // Category page intros (journal/category/<slug>/). Grade 8, no names.
 const CAT_LEADS = {
-  metabolic: "Blood sugar, insulin, belly fat, and GLP-1 medicines, explained in plain language so you can see what the numbers mean.",
-  longevity: "Habits, tests, and research on how to stay strong, sharp, and well for longer, in plain language.",
+  metabolic: "Blood sugar, insulin, belly fat, and GLP-1 medicines, explained in plain language so you know what your numbers mean.",
+  longevity: "The habits, tests, and research that matter for staying strong and sharp for longer, in plain language.",
   labs: "Which blood tests matter, what the results mean, and when to ask for more than a standard panel.",
   strength: "Muscle, protein, and training for a body that stays strong with age, including on GLP-1 medicines.",
   hormones: "Menopause, testosterone, PMOS, and hormone therapy, with what the research shows and what it does not.",
-  peptides: "An honest look at peptides: what they are, what the human research shows, and what is still unknown.",
+  peptides: "An honest look at peptides. What they are, what the human research shows, and what we still do not know.",
   brain: "Brain fog, memory, and dementia risk, with the habits and care that research links to a sharper brain.",
-  coaches: "Guides for coaches and personal trainers on scope of practice, labs, hormones, and working with physicians.",
+  coaches: "Guides for coaches and personal trainers on scope of practice, labs, hormones, and how to work with physicians.",
 };
 const postUrl = (p, root, preview) => `${root}journal/${preview ? `preview/${PREVIEW_TOKEN}/` : ""}${p.slug}/`;
 const dot = '<span class="jr-dot" aria-hidden="true">&middot;</span>';
@@ -460,7 +460,7 @@ function buildJournal(layout, live, pending, today) {
       <a class="jr-chip" href="${root}journal/"${current ? "" : ' aria-current="page"'}>All</a>
 ${liveCats.map(([n, k]) => `      <a class="jr-chip" href="${catUrl(k, root)}"${current === k ? ' aria-current="page"' : ""}>${esc(n)}</a>`).join("\n")}
     </nav>` : "";
-  const JOURNAL_LEAD = "Plain-language articles on metabolic health, labs, hormones, strength, and longevity, from our physician team.";
+  const JOURNAL_LEAD = "Plain-language articles on metabolic health, labs, hormones, strength, and longevity, written by our physician team.";
 
   // Index
   {
@@ -475,10 +475,10 @@ ${feat.map((p, i) => `    <a class="jr-feature${i === 0 ? " jr-feature-lg" : ""}
   </div>
 </section>` : "";
     const content = fill(tpl, {
-      eyebrow: "The Welli Health Journal", heading: "Clear answers on health, from a physician",
+      eyebrow: "The Welli Health Journal", heading: "Straight answers on your health, from a physician",
       lead: JOURNAL_LEAD,
       featured, chips: chipsHtml(root, null), cards: live.filter((p) => !feat.includes(p)).map((p) => postCard(p, root)).join("\n"),
-      emptyHidden: live.length ? " hidden" : "", emptyText: live.length ? "No articles in this category yet." : "The first articles are on their way. Check back soon.",
+      emptyHidden: live.length ? " hidden" : "", emptyText: live.length ? "No articles in this category yet." : "The first articles are on their way.",
       consultUrl: CONSULT_URL, catMap: catMap(root),
     });
     const desc = fitDesc(JOURNAL_LEAD, ["Written for adults and the coaches who train them.", "New articles every day.", "From Welli Health."]);
@@ -518,7 +518,7 @@ ${feat.map((p, i) => `    <a class="jr-feature${i === 0 ? " jr-feature-lg" : ""}
     const cta = `<aside class="post-cta" aria-label="Book a consult">
   <p class="eyebrow">Physician-led care</p>
   <h2>Want a plan built around your own labs?</h2>
-  <p>Book a consult with a licensed clinician. They review your goals, history, and labs. A consult may or may not lead to a prescription.</p>
+  <p>Book a consult with a licensed clinician. They go over your goals, history, and labs with you. A consult may or may not lead to a prescription.</p>
   <a class="btn btn-sky" href="${CONSULT_URL}" target="_blank" rel="noopener">Book a consult</a>
 </aside>`;
     body = body.includes('<section class="sources"') ? body.replace('<section class="sources"', cta + '\n<section class="sources"') : body + "\n" + cta;

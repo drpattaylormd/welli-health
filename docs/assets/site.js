@@ -83,10 +83,10 @@
       var done = function () {
         var box = document.createElement('div');
         box.className = 'partner-done'; box.setAttribute('role', 'status');
-        box.innerHTML = '<h3>Thank you. Your application is in.</h3><p>We review every application and will reach out by email soon.</p>' +
+        box.innerHTML = '<h3>Thanks. We have your application.</h3><p>We read every application ourselves, and we will email you soon.</p>' +
           '<p class="pl-label" id="pl-label">Your partner link</p>' +
           '<div class="pl-row"><input class="pl-link" type="text" readonly aria-labelledby="pl-label"><button class="btn btn-sky btn-sm pl-copy" type="button">Copy</button></div>' +
-          '<p class="pl-note">Save this link. We have it on file too.</p>';
+          '<p class="pl-note">Save this link and start sharing it. We keep a copy on file too.</p>';
         var input = box.querySelector('.pl-link'), copy = box.querySelector('.pl-copy');
         input.value = link;
         input.addEventListener('focus', function () { input.select(); });
