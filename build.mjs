@@ -452,6 +452,7 @@ ${field("bw-a2", "Apartment, suite or unit", '<input id="bw-a2" name="address_li
 ${field("bw-city", req("City"), '<input id="bw-city" name="city" type="text" autocomplete="address-level2" maxlength="100" required>')}
 ${field("bw-state", req("State"), `<select id="bw-state" name="state" autocomplete="address-level1" required><option value="">Choose one</option>${US_STATES.map((s) => `<option>${s}</option>`).join("")}</select>`, " pf-half")}
 ${field("bw-zip", req("ZIP code"), '<input id="bw-zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{5}(-[0-9]{4})?" maxlength="10" required>')}
+      <label class="bw-consent"><input type="checkbox" name="consent_care" required> <span>I give my consent for Welli Health to order my blood work, interpret my results, and contact me to discuss them.</span></label>
       <label class="bw-consent"><input type="checkbox" name="consent" required> <span>The information above is correct, and Welli Health may contact me about my blood test.</span></label>
       <p class="bw-error" role="alert" hidden></p>
       <button class="btn btn-sky pf-submit" type="submit">Send my kit</button>

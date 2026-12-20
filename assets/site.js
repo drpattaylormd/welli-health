@@ -123,7 +123,8 @@
         date_of_birth: v('date_of_birth'), email: v('email'), phone: v('phone'),
         address_line1: v('address_line1'), address_line2: v('address_line2') || null,
         city: v('city'), state: v('state'), zip: v('zip'),
-        coach_ref: currentRef(), consent: f.querySelector('[name="consent"]').checked
+        coach_ref: currentRef(), consent: f.querySelector('[name="consent"]').checked,
+        consent_care: f.querySelector('[name="consent_care"]').checked
       };
       var btn = f.querySelector('button[type=submit]'); btn.disabled = true; btn.textContent = 'Sending...';
       var key = f.getAttribute('data-key');
