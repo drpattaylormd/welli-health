@@ -96,4 +96,42 @@
       fetch(f.action, { method: 'POST', body: new FormData(f), mode: 'no-cors' }).then(done, done);
     });
   });
+
+  /* Blood work order form (/blood-work/): sends the order to Supabase (insert only). */
+  document.querySelectorAll('form.bw-form').forEach(function (f) {
+    var err = f.querySelector('.bw-error');
+    var dob = f.querySelector('[name="date_of_birth"]');
+    if (dob) dob.max = new Date().toISOString().slice(0, 10);
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      err.hidden = true;
+      if (!f.reportValidity()) return;
+      var v = function (n) { var el = f.querySelector('[name="' + n + '"]'); return el ? el.value.trim() : ''; };
+      var order = {
+        coach_name: v('coach_name'), first_name: v('first_name'), last_name: v('last_name'),
+        date_of_birth: v('date_of_birth'), email: v('email'), phone: v('phone'),
+        address_line1: v('address_line1'), address_line2: v('address_line2') || null,
+        city: v('city'), state: v('state'), zip: v('zip'),
+        coach_ref: currentRef(), consent: f.querySelector('[name="consent"]').checked
+      };
+      var btn = f.querySelector('button[type=submit]'); btn.disabled = true; btn.textContent = 'Sending...';
+      var key = f.getAttribute('data-key');
+      fetch(f.action, {
+        method: 'POST',
+        headers: { 'apikey': key, 'Content-Type': 'application/json', 'Prefer': 'return=minimal' },
+        body: JSON.stringify(order)
+      }).then(function (r) {
+        if (!r.ok) throw new Error('status ' + r.status);
+        var box = document.createElement('div');
+        box.className = 'partner-done'; box.setAttribute('role', 'status'); box.tabIndex = -1;
+        box.innerHTML = '<h3>You are all set.</h3><p>We have your order. Your kit ships to the address you gave us, and we will email you if we need anything.</p>';
+        f.parentNode.replaceChild(box, f);
+        box.focus();
+      }).catch(function () {
+        btn.disabled = false; btn.textContent = 'Send my kit';
+        err.textContent = 'Something went wrong and your order did not go through. Please check your details and try again.';
+        err.hidden = false;
+      });
+    });
+  });
 })();

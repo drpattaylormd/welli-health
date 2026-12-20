@@ -315,6 +315,20 @@ function main() {
     fs.writeFileSync(path.join(T, "blood-testing", "index.html"), futureCta(html));
   }
 
+  // Blood work order page for coaches' clients (docs/blood-work/, unlisted). Posts to Supabase
+  // (insert-only table blood_work_orders); a database trigger emails each order. Coach pays on the backend.
+  {
+    const root = "../";
+    const BW_DESC = "Order your at-home blood test kit. Your coach has it covered. We ship the kit to your door.";
+    fs.mkdirSync(path.join(DIST, "blood-work"), { recursive: true });
+    const content = fill(read("templates/blood-work.html"), { root, form: bloodWorkForm() });
+    if (/[\u2014\u2013]/.test(content)) throw new Error("blood-work: em or en dash in copy");
+    fs.writeFileSync(path.join(DIST, "blood-work", "index.html"), page(layout, {
+      root, title: "Order your blood test kit | Welli Health", description: BW_DESC, unlisted: true,
+      ogImage: "assets/products/blood-testing.jpg", canonical: `${SITE_URL}/blood-work/`, content,
+    }));
+  }
+
   // Consult page (docs/consult/), so journal posts can link to /consult/
   const CONSULT_DESC = fitDesc("A physician-led video consult where a licensed clinician goes over your goals, health history, and labs. It may or may not lead to a prescription.",
     ["Available in all 50 states.", "Book online.", "From Welli Health."]);
@@ -381,8 +395,8 @@ ${SITEMAP.filter((e) => !seen.has(e.url) && seen.add(e.url)).map((e) => `  <url>
   const all = html.map(([, h]) => h).join("");
   if (/Live Vital|livevital|Club Welli/i.test(all)) throw new Error("Live Vital or Club Welli wording left in the output");
   for (const [f, h] of html) {
-    if (/Pat Taylor|Dr\. Taylor|dr-pat-taylor/.test(h) && !/^journal\/(?!category\/)[^/]+\/index\.html$/.test(f) && !f.startsWith("journal/preview/")) throw new Error(`${f}: names the physician outside a journal post`);
-    if (/<meta name="robots"[^>]*noindex/.test(h) && !f.startsWith("journal/preview/")) throw new Error(`${f}: noindex on a public page`);
+    if (/Pat Taylor|Dr\. Taylor|dr-pat-taylor/.test(h) && !/^journal\/(?!category\/)[^/]+\/index\.html$/.test(f) && !f.startsWith("journal/preview/") && f !== "blood-work/index.html") throw new Error(`${f}: names the physician outside a journal post`);
+    if (/<meta name="robots"[^>]*noindex/.test(h) && !f.startsWith("journal/preview/") && f !== "blood-work/index.html") throw new Error(`${f}: noindex on a public page`);
     if (f.startsWith("journal")) continue;
     if (/[\u2014\u2013]/.test(h)) throw new Error(`${f}: em or en dash in copy`);
     if (/coming soon|waitlist/i.test(h.replace(/<script[\s\S]*?<\/script>/g, ""))) throw new Error(`${f}: "coming soon" or waitlist wording left in the output`);
@@ -412,6 +426,32 @@ ${field("pf-yt", "YouTube channel", '<input id="pf-yt" name="fields[youtube]" ty
       <input type="hidden" name="fields[partner_link]" value="">
       <p class="pf-fine">By applying, you agree that we may email you about the partner program. Coaches never diagnose, prescribe, or give medical advice.</p>
       ${pending ? '<p class="btn btn-sky btn-disabled pf-submit" aria-disabled="true">Applications open soon</p>' : '<button class="btn btn-sky pf-submit" type="submit">Apply to partner</button>'}
+    </form>`;
+}
+
+// ---------- blood work order form (Supabase) ----------
+const SUPABASE_URL = "https://iobynkflurcwezavnptt.supabase.co";
+const SUPABASE_KEY = "sb_publishable_zkeyYxAtz5vhbvJb0aY18Q_IkVMd_Rh"; // publishable: insert-only on blood_work_orders
+const US_STATES = ["AL","AK","AZ","AR","CA","CO","CT","DE","DC","FL","GA","HI","ID","IL","IN","IA","KS","KY","LA","ME","MD","MA","MI","MN","MS","MO","MT","NE","NV","NH","NJ","NM","NY","NC","ND","OH","OK","OR","PA","RI","SC","SD","TN","TX","UT","VT","VA","WA","WV","WI","WY"];
+function bloodWorkForm() {
+  const field = (id, label, input, cls = "") => `      <div class="pf-field${cls}"><label for="${id}">${label}</label>${input}</div>`;
+  const req = (t) => `${t} <span class="pf-req">Required</span>`;
+  return `<form class="partner-form bw-form" action="${SUPABASE_URL}/rest/v1/blood_work_orders" data-key="${SUPABASE_KEY}" method="post" novalidate>
+${field("bw-coach", req("Your coach's name"), '<input id="bw-coach" name="coach_name" type="text" maxlength="150" required>', " pf-wide")}
+${field("bw-first", req("First name"), '<input id="bw-first" name="first_name" type="text" autocomplete="given-name" maxlength="100" required>')}
+${field("bw-last", req("Last name"), '<input id="bw-last" name="last_name" type="text" autocomplete="family-name" maxlength="100" required>')}
+${field("bw-dob", req("Date of birth"), '<input id="bw-dob" name="date_of_birth" type="date" autocomplete="bday" min="1900-01-01" required>')}
+${field("bw-phone", req("Phone"), '<input id="bw-phone" name="phone" type="tel" autocomplete="tel" maxlength="30" required>')}
+${field("bw-email", req("Email"), '<input id="bw-email" name="email" type="email" autocomplete="email" maxlength="254" required>', " pf-wide")}
+      <p class="bw-sub">Where should we ship your kit?</p>
+${field("bw-a1", req("Street address"), '<input id="bw-a1" name="address_line1" type="text" autocomplete="address-line1" maxlength="200" required>', " pf-wide")}
+${field("bw-a2", "Apartment, suite or unit", '<input id="bw-a2" name="address_line2" type="text" autocomplete="address-line2" maxlength="200">', " pf-wide")}
+${field("bw-city", req("City"), '<input id="bw-city" name="city" type="text" autocomplete="address-level2" maxlength="100" required>')}
+${field("bw-state", req("State"), `<select id="bw-state" name="state" autocomplete="address-level1" required><option value="">Choose one</option>${US_STATES.map((s) => `<option>${s}</option>`).join("")}</select>`, " pf-half")}
+${field("bw-zip", req("ZIP code"), '<input id="bw-zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{5}(-[0-9]{4})?" maxlength="10" required>')}
+      <label class="bw-consent"><input type="checkbox" name="consent" required> <span>The information above is correct, and Welli Health may contact me about my blood test.</span></label>
+      <p class="bw-error" role="alert" hidden></p>
+      <button class="btn btn-sky pf-submit" type="submit">Send my kit</button>
     </form>`;
 }
 

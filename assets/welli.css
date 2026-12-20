@@ -500,3 +500,13 @@ a.jr-chip { display: inline-flex; align-items: center; text-decoration: none; }
 .pl-row { display: flex; gap: 10px; flex-wrap: wrap; }
 .pl-link { flex: 1 1 220px; min-width: 0; font: inherit; font-size: 16px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--cream); color: var(--ink); }
 .pl-note { margin-top: 10px; font-size: 14px; color: var(--muted); }
+
+/* Blood work order page (/blood-work/) */
+.bw-order h1 { font-size: clamp(36px, 5vw, 56px); }
+.bw-photo { aspect-ratio: 1 / 1; max-width: 420px; }
+.partner-form .pf-wide { grid-column: 1 / -1; }
+.partner-form .pf-field.pf-half:has(select) { grid-column: auto; }
+.bw-sub { grid-column: 1 / -1; margin: 8px 0 -6px; font-size: 18px; color: var(--ink); }
+.bw-consent { grid-column: 1 / -1; display: flex; gap: 12px; align-items: flex-start; font-size: 15px; color: var(--ink-2); }
+.partner-form .bw-consent input { width: 20px; height: 20px; min-height: 0; margin-top: 2px; flex: none; accent-color: var(--cobalt); }
+.bw-error { grid-column: 1 / -1; margin: 0; color: #b3261e; font-size: 15px; }
