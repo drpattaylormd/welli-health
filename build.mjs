@@ -416,7 +416,7 @@ function partnerForm() {
   const counts = ["1 to 10", "11 to 25", "26 to 50", "51 to 100", "100+"];
   const field = (id, label, input, note = "") => `      <div class="pf-field"><label for="${id}">${label}${note}</label>${input}</div>`;
   const req = ' <span class="pf-req">Required</span>';
-  return `<form class="partner-form" action="https://app.kit.com/forms/${pending ? "PENDING" : KIT_PARTNER_FORM_ID}/subscriptions" method="post"${pending ? " data-pending" : ""}>
+  return `<form class="partner-form" action="https://app.kit.com/forms/${pending ? "PENDING" : KIT_PARTNER_FORM_ID}/subscriptions" method="post" data-sb="${SUPABASE_URL}/rest/v1/coach_partners" data-key="${SUPABASE_KEY}"${pending ? " data-pending" : ""}>
 ${field("pf-name", "Full name", '<input id="pf-name" name="fields[first_name]" type="text" autocomplete="name" required>', req)}
 ${field("pf-email", "Email", '<input id="pf-email" name="email_address" type="email" autocomplete="email" required>', req)}
 ${field("pf-phone", "Phone", '<input id="pf-phone" name="fields[phone]" type="tel" autocomplete="tel">')}

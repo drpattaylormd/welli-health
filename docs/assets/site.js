@@ -75,7 +75,7 @@
       e.preventDefault();
       if (!f.reportValidity()) return;
       var nameEl = f.querySelector('[name="fields[first_name]"]');
-      var link = 'https://welli.health/?ref=' + partnerCode(nameEl && nameEl.value);
+      var code = partnerCode(nameEl && nameEl.value), link = 'https://welli.health/?ref=' + code;
       var hidden = f.querySelector('[name="fields[partner_link]"]');
       if (!hidden) { hidden = document.createElement('input'); hidden.type = 'hidden'; hidden.name = 'fields[partner_link]'; f.appendChild(hidden); }
       hidden.value = link;
@@ -93,7 +93,18 @@
         copy.addEventListener('click', function () { copyText(link, input, copy); });
         f.parentNode.replaceChild(box, f);
       };
-      fetch(f.action, { method: 'POST', body: new FormData(f), mode: 'no-cors' }).then(done, done);
+      /* Also save the application in Supabase (insert only), the master coach list. Best effort. */
+      var sbUrl = f.getAttribute('data-sb'), sbKey = f.getAttribute('data-key');
+      var fv = function (n) { var el = f.querySelector('[name="' + n + '"]'); return el && el.value.trim() ? el.value.trim() : null; };
+      var saveSb = sbUrl ? fetch(sbUrl, {
+        method: 'POST', headers: { 'apikey': sbKey, 'Content-Type': 'application/json', 'Prefer': 'return=minimal' },
+        body: JSON.stringify({ full_name: fv('fields[first_name]'), email: fv('email_address'), phone: fv('fields[phone]'),
+          business_name: fv('fields[business_name]'), client_count: fv('fields[client_count]'),
+          partner_goals: fv('fields[partner_goals]'), partner_expectations: fv('fields[partner_expectations]'),
+          instagram: fv('fields[instagram]'), youtube: fv('fields[youtube]'), partner_code: code })
+      }).catch(function () {}) : Promise.resolve();
+      var toKit = fetch(f.action, { method: 'POST', body: new FormData(f), mode: 'no-cors' }).catch(function () {});
+      Promise.all([saveSb, toKit]).then(done, done);
     });
   });
 
