@@ -48,7 +48,7 @@ const GROUPS = [
   { id: "tat", title: "Testosterone Adjunctive Therapy", lead: "Options that help a man's body make more of its own testosterone.",
     slugs: ["enclomiphene", "hcg"] },
   { id: "sexual-health", title: "Sexual health", lead: "Treatments for desire, connection, erections, and lasting longer.",
-    slugs: ["pt-141", "pt-141-troche", "pt-141-injection", "oxytocin", "spark-spray", "tadalafil", "sildenafil", "rapid-response", "vast", "deep-connect", "desire-plus", "olympus-max", "olympus-peak", "olympus-max-peak", "endurapro"] },
+    slugs: ["pt-141", "pt-141-troche", "pt-141-injection", "oxytocin", "spark-spray", "vast", "desire-plus", "olympus-max", "olympus-peak", "olympus-max-peak", "endurapro"] },
   { id: "hair", title: "Hair", lead: "Prescription options for thinning hair. Most take a few months before you see a difference.",
     slugs: ["oral-minoxidil", "topical-minoxidil-finasteride"] },
   { id: "lab-testing", title: "Lab testing", lead: "At-home blood testing, with every result reviewed by your Welli provider.",

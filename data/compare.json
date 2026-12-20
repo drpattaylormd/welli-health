@@ -5,18 +5,12 @@
       "id": "oral",
       "label": "Oral options",
       "order": [
-        "tadalafil",
-        "sildenafil",
-        "rapid-response",
         "vast",
-        "deep-connect",
         "olympus-max",
         "olympus-peak",
         "olympus-max-peak"
       ],
       "picks": {
-        "speed": "rapid-response",
-        "window": "tadalafil",
         "erection": "vast",
         "desire": "olympus-max-peak"
       }
@@ -25,8 +19,6 @@
       "id": "erections",
       "label": "Erections",
       "picks": {
-        "speed": "rapid-response",
-        "window": "tadalafil",
         "erection": "vast",
         "desire": "olympus-max-peak"
       }
@@ -35,7 +27,6 @@
       "id": "desire",
       "label": "Desire and arousal",
       "picks": {
-        "speed": "deep-connect",
         "window": "olympus-max-peak",
         "desire": "olympus-max-peak"
       },
@@ -49,28 +40,6 @@
     }
   ],
   "launch": {
-    "tadalafil": {
-      "tabs": [
-        "oral",
-        "erections"
-      ],
-      "generic": "Tadalafil 5 mg",
-      "form": "Daily tablet",
-      "when": "Once a day",
-      "lasts": "Always on",
-      "fit": "You want to be ready any time without planning.",
-      "ratings": {
-        "speed": null,
-        "window": 5,
-        "erection": 2,
-        "desire": 0,
-        "timing": 0
-      },
-      "why": [
-        "No timing: one tablet a day keeps you ready.",
-        "A steady low dose, not a large dose before sex."
-      ]
-    },
     "vast": {
       "tabs": [
         "oral",
@@ -264,73 +233,6 @@
       "why": [
         "Daily tablet for finishing too soon.",
         "Low-dose tadalafil for firmness, too."
-      ]
-    },
-    "sildenafil": {
-      "tabs": [
-        "oral",
-        "erections"
-      ],
-      "generic": "Sildenafil 20, 50 or 100 mg",
-      "form": "Tablet",
-      "when": "30 to 60 minutes before",
-      "lasts": "About 4 hours",
-      "fit": "You want a simple, proven option for planned sex.",
-      "ratings": {
-        "speed": 3,
-        "window": 2,
-        "erection": 3,
-        "desire": 0,
-        "timing": 0
-      },
-      "why": [
-        "Short-acting: effects fade in about 4 hours.",
-        "Widely used, with 3 strengths to choose from."
-      ]
-    },
-    "rapid-response": {
-      "tabs": [
-        "oral",
-        "erections"
-      ],
-      "generic": "Sildenafil 100 mg / apomorphine 6 mg",
-      "form": "Troche",
-      "when": "30 to 60 minutes before",
-      "lasts": "About 4 hours",
-      "fit": "You want a fast-acting option for planned sex.",
-      "ratings": {
-        "speed": 5,
-        "window": 2,
-        "erection": 4,
-        "desire": 0,
-        "timing": 0
-      },
-      "why": [
-        "Apomorphine starts the erection signal in the brain.",
-        "Dissolves under the tongue for a fast start."
-      ]
-    },
-    "deep-connect": {
-      "tabs": [
-        "oral",
-        "erections",
-        "desire"
-      ],
-      "generic": "Oxytocin 100 IU / tadalafil 20 mg / apomorphine 6 mg",
-      "form": "Troche",
-      "when": "30 to 60 minutes before",
-      "lasts": "Up to 36 hours",
-      "fit": "You want strong erections and a deeper sense of connection.",
-      "ratings": {
-        "speed": 5,
-        "window": 5,
-        "erection": 4,
-        "desire": 1,
-        "timing": 0
-      },
-      "why": [
-        "Erection support plus oxytocin for closeness.",
-        "Fast start, with a window up to 36 hours."
       ]
     }
   },

@@ -445,7 +445,8 @@
     ],
     "compounded": false,
     "pharmacy": "Hillstone",
-    "rxLine": "Tadalafil 5 mg tablet for men"
+    "rxLine": "Tadalafil 5 mg tablet for men",
+    "hidden": true
   },
   {
     "slug": "sildenafil",
@@ -536,7 +537,8 @@
     ],
     "compounded": false,
     "pharmacy": "Hillstone",
-    "rxLine": "Sildenafil 20 mg, 50 mg or 100 mg tablet for men"
+    "rxLine": "Sildenafil 20 mg, 50 mg or 100 mg tablet for men",
+    "hidden": true
   },
   {
     "slug": "olympus-max",
@@ -1430,7 +1432,8 @@
     ],
     "compounded": true,
     "pharmacy": "Hillstone",
-    "rxLine": "Compounded sildenafil 100 mg / apomorphine 6 mg troche for men"
+    "rxLine": "Compounded sildenafil 100 mg / apomorphine 6 mg troche for men",
+    "hidden": true
   },
   {
     "slug": "deep-connect",
@@ -1522,7 +1525,8 @@
     ],
     "compounded": true,
     "pharmacy": "Hillstone",
-    "rxLine": "Compounded oxytocin 100 IU / tadalafil 20 mg / apomorphine 6 mg troche for men"
+    "rxLine": "Compounded oxytocin 100 IU / tadalafil 20 mg / apomorphine 6 mg troche for men",
+    "hidden": true
   },
   {
     "slug": "desire-plus",
