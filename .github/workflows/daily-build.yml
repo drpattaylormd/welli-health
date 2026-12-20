@@ -14,6 +14,10 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      # Keeps the free Supabase project (blood work orders) from pausing for inactivity.
+      - name: Ping Supabase
+        continue-on-error: true
+        run: curl -fsS -X POST https://iobynkflurcwezavnptt.supabase.co/rest/v1/rpc/ping -H "apikey: sb_publishable_zkeyYxAtz5vhbvJb0aY18Q_IkVMd_Rh"
       - uses: actions/checkout@v4
         with:
           # Full history so build.mjs can date sitemap lastmod from the last source commit.
