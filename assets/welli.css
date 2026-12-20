@@ -510,3 +510,7 @@ a.jr-chip { display: inline-flex; align-items: center; text-decoration: none; }
 .bw-consent { grid-column: 1 / -1; display: flex; gap: 12px; align-items: flex-start; font-size: 15px; color: var(--ink-2); }
 .partner-form .bw-consent input { width: 20px; height: 20px; min-height: 0; margin-top: 2px; flex: none; accent-color: var(--cobalt); }
 .bw-error { grid-column: 1 / -1; margin: 0; color: #b3261e; font-size: 15px; }
+
+.footer-contact { margin-top: 18px; line-height: 1.7; }
+.footer-contact strong { font-weight: 600; letter-spacing: .04em; }
+.footer-contact a { color: inherit; text-decoration: underline; }
