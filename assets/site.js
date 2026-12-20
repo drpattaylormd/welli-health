@@ -66,7 +66,7 @@
   }
 
   /* Coach partner application: posts to the Kit form in the action URL, with the new partner link. */
-  document.querySelectorAll('form.partner-form').forEach(function (f) {
+  document.querySelectorAll('form.partner-form:not(.bw-form)').forEach(function (f) {
     if (f.hasAttribute('data-pending')) {
       f.addEventListener('submit', function (e) { e.preventDefault(); });
       return;

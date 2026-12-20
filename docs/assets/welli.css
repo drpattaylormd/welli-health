@@ -502,7 +502,7 @@ a.jr-chip { display: inline-flex; align-items: center; text-decoration: none; }
 .pl-note { margin-top: 10px; font-size: 14px; color: var(--muted); }
 
 /* Blood work order page (/blood-work/) */
-.bw-order h1 { font-size: clamp(36px, 5vw, 56px); }
+.bw-order h1 { font-size: clamp(36px, 5vw, 56px); margin-bottom: 20px; }
 .bw-photo { aspect-ratio: 1 / 1; max-width: 420px; }
 .partner-form .pf-wide { grid-column: 1 / -1; }
 .partner-form .pf-field.pf-half:has(select) { grid-column: auto; }
