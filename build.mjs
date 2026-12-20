@@ -6,6 +6,7 @@ import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
 import { execFileSync } from "child_process";
+import crypto from "crypto";
 import { renderHow, HOW_CSS } from "./scripts/how.mjs";
 import { renderCompare, COMPARE_CSS } from "./scripts/compare.mjs";
 import { loadPosts, isPublished, denverToday, fmtDate, renderMarkdown, brokenLinks, CATEGORIES } from "./scripts/journal.mjs";
@@ -132,6 +133,8 @@ function fitDesc(base, extras) {
   }
   const cut = base.slice(0, 157); return cut.slice(0, cut.lastIndexOf(" ")).replace(/[,.;:]$/, "") + "...";
 }
+// Cache-busting tag for site.js / CSS, from their source contents
+const ASSET_VER = crypto.createHash("sha1").update(["assets/site.js", "assets/site.css", "assets/welli.css", "scripts/compare.mjs", "scripts/how.mjs"].map((f) => fs.readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)), f))).join("")).digest("hex").slice(0, 8);
 function page(layout, { root, title, description, canonical, content, isIndex, isJournal, head = "", ogType = "website", ogImage = "assets/video/hero-poster.jpg", unlisted, lastmod = SOURCE_DATE }) {
   if (!unlisted) {
     SITEMAP.push({ url: canonical, lastmod });
@@ -142,7 +145,7 @@ function page(layout, { root, title, description, canonical, content, isIndex, i
     root, title: esc(title), description: esc(description), canonical: esc(canonical), content, head,
     robotsMeta: unlisted ? '<meta name="robots" content="noindex, nofollow, noarchive">\n' : "",
     ogType, ogImage: esc(`${SITE_URL}/${ogImage}`),
-    consultUrl: CONSULT_URL, year: String(new Date().getFullYear()),
+    consultUrl: CONSULT_URL, year: String(new Date().getFullYear()), assetVer: ASSET_VER,
     footerTreatments: footerTreatments(root),
     navTreatCurrent: isIndex ? ' aria-current="page"' : "",
     navJournalCurrent: isJournal ? ' aria-current="page"' : "",
