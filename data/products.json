@@ -1707,7 +1707,8 @@
     "compounded": true,
     "pharmacy": "Hillstone / Strive",
     "rxLine": "Compounded bremelanotide (PT-141) / oxytocin nasal spray",
-    "future": true
+    "future": true,
+    "hidden": true
   },
   {
     "slug": "tirzepatide",
