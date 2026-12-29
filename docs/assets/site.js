@@ -84,6 +84,8 @@
     }
     f.addEventListener('submit', function (e) {
       e.preventDefault();
+      /* Spaces alone do not count as an answer */
+      f.querySelectorAll('input[required], textarea[required]').forEach(function (el) { if (!el.value.trim()) el.value = ''; });
       if (!f.reportValidity()) return;
       var flagged = botCheck(f);
       var nameEl = f.querySelector('[name="fields[first_name]"]');

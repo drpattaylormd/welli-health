@@ -419,13 +419,13 @@ function partnerForm() {
   return `<form class="partner-form" action="https://app.kit.com/forms/${pending ? "PENDING" : KIT_PARTNER_FORM_ID}/subscriptions" method="post" data-sb="${SUPABASE_URL}/rest/v1/coach_partners" data-key="${SUPABASE_KEY}"${pending ? " data-pending" : ""}>
 ${field("pf-name", "Full name", '<input id="pf-name" name="fields[first_name]" type="text" autocomplete="name" required>', req)}
 ${field("pf-email", "Email", '<input id="pf-email" name="email_address" type="email" autocomplete="email" required>', req)}
-${field("pf-phone", "Phone", '<input id="pf-phone" name="fields[phone]" type="tel" autocomplete="tel">')}
-${field("pf-biz", "Business or gym name", '<input id="pf-biz" name="fields[business_name]" type="text" autocomplete="organization">')}
-${field("pf-count", "Number of clients you coach", `<select id="pf-count" name="fields[client_count]"><option value="">Choose one</option>${counts.map((c) => `<option>${c}</option>`).join("")}</select>`)}
-${field("pf-goals", "What you hope to get out of working with Welli Health", '<textarea id="pf-goals" name="fields[partner_goals]" rows="4"></textarea>')}
-${field("pf-expect", "What you need from us as a partner", '<textarea id="pf-expect" name="fields[partner_expectations]" rows="4"></textarea>')}
-${field("pf-ig", "Instagram handle", '<input id="pf-ig" name="fields[instagram]" type="text" placeholder="@yourhandle" autocapitalize="off">')}
-${field("pf-yt", "YouTube channel", '<input id="pf-yt" name="fields[youtube]" type="text" placeholder="Channel name or link" autocapitalize="off">')}
+${field("pf-phone", "Phone", '<input id="pf-phone" name="fields[phone]" type="tel" autocomplete="tel" required>', req)}
+${field("pf-biz", "Business or gym name", '<input id="pf-biz" name="fields[business_name]" type="text" autocomplete="organization" required>', req)}
+${field("pf-count", "Number of clients you coach", `<select id="pf-count" name="fields[client_count]" required><option value="">Choose one</option>${counts.map((c) => `<option>${c}</option>`).join("")}</select>`, req)}
+${field("pf-goals", "What you hope to get out of working with Welli Health", '<textarea id="pf-goals" name="fields[partner_goals]" rows="4" required></textarea>', req)}
+${field("pf-expect", "What you need from us as a partner", '<textarea id="pf-expect" name="fields[partner_expectations]" rows="4" required></textarea>', req)}
+${field("pf-ig", "Instagram handle", '<input id="pf-ig" name="fields[instagram]" type="text" placeholder="@yourhandle, or none" autocapitalize="off" required>', req)}
+${field("pf-yt", "YouTube channel", '<input id="pf-yt" name="fields[youtube]" type="text" placeholder="Channel name or link, or none" autocapitalize="off" required>', req)}
       <input type="hidden" name="fields[partner_link]" value="">
       <div class="pf-extra" aria-hidden="true"><label for="pf-fax">Leave this box empty</label><input id="pf-fax" name="fax_line" type="text" tabindex="-1" autocomplete="off"></div>
       <p class="pf-fine">By applying, you agree that we may email you about the partner program. Coaches never diagnose, prescribe, or give medical advice.</p>
