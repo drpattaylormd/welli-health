@@ -16,8 +16,8 @@ const DIST = path.join(ROOT, "docs");
 const SITE_URL = "https://welli.health"; // used for canonical links only
 // The one booking link for the whole site (product pages, treatments index, /consult/, header, home).
 const CONSULT_URL = "https://cal.com/drpattaylor/welli-consult";
-// Kit form "Welli Health coach partners". Set to "PENDING" to show the form with "Applications open soon".
-const KIT_PARTNER_FORM_ID = "10354254";
+// Coach applications. Set to false to show the form with "Applications open soon".
+const PARTNER_FORM_OPEN = true;
 // Unlisted journal previews (drafts, future and TBD dates) live at journal/preview/<PREVIEW_TOKEN>/.
 const PREVIEW_TOKEN = "28531db8179e2824";
 // IndexNow key for Bing, Yandex and others. docs/<key>.txt holds it; the daily workflow pings new post URLs.
@@ -410,13 +410,13 @@ ${SITEMAP.filter((e) => !seen.has(e.url) && seen.add(e.url)).map((e) => `  <url>
   console.log(`Built ${products.length} product pages + treatments index + blood testing + consult + home + journal (${live.length} published, ${pending.length} in preview, Denver date ${today}) into docs/`);
 }
 
-// ---------- coach partner form (Kit) ----------
+// ---------- coach partner form (Supabase, which has Paubox email the link) ----------
 function partnerForm() {
-  const pending = KIT_PARTNER_FORM_ID === "PENDING";
+  const pending = !PARTNER_FORM_OPEN;
   const counts = ["1 to 10", "11 to 25", "26 to 50", "51 to 100", "100+"];
   const field = (id, label, input, note = "") => `      <div class="pf-field"><label for="${id}">${label}${note}</label>${input}</div>`;
   const req = ' <span class="pf-req">Required</span>';
-  return `<form class="partner-form" action="https://app.kit.com/forms/${pending ? "PENDING" : KIT_PARTNER_FORM_ID}/subscriptions" method="post" data-sb="${SUPABASE_URL}/rest/v1/coach_partners" data-key="${SUPABASE_KEY}"${pending ? " data-pending" : ""}>
+  return `<form class="partner-form" action="${SUPABASE_URL}/rest/v1/coach_partners" method="post" data-key="${SUPABASE_KEY}"${pending ? " data-pending" : ""}>
 ${field("pf-name", "Full name", '<input id="pf-name" name="fields[first_name]" type="text" autocomplete="name" required>', req)}
 ${field("pf-email", "Email", '<input id="pf-email" name="email_address" type="email" autocomplete="email" required>', req)}
 ${field("pf-phone", "Phone", '<input id="pf-phone" name="fields[phone]" type="tel" autocomplete="tel" required>', req)}
@@ -426,9 +426,9 @@ ${field("pf-goals", "What you hope to get out of working with Welli Health", '<t
 ${field("pf-expect", "What you need from us as a partner", '<textarea id="pf-expect" name="fields[partner_expectations]" rows="4" required></textarea>', req)}
 ${field("pf-ig", "Instagram handle", '<input id="pf-ig" name="fields[instagram]" type="text" placeholder="@yourhandle, or none" autocapitalize="off" required>', req)}
 ${field("pf-yt", "YouTube channel", '<input id="pf-yt" name="fields[youtube]" type="text" placeholder="Channel name or link, or none" autocapitalize="off" required>', req)}
-      <input type="hidden" name="fields[partner_link]" value="">
       <div class="pf-extra" aria-hidden="true"><label for="pf-fax">Leave this box empty</label><input id="pf-fax" name="fax_line" type="text" tabindex="-1" autocomplete="off"></div>
       <p class="pf-fine">By applying, you agree that we may email you about the partner program. Coaches never diagnose, prescribe, or give medical advice.</p>
+      <p class="pf-error bw-error" role="alert" hidden></p>
       ${pending ? '<p class="btn btn-sky btn-disabled pf-submit" aria-disabled="true">Applications open soon</p>' : '<button class="btn btn-sky pf-submit" type="submit">Apply to partner</button>'}
     </form>`;
 }

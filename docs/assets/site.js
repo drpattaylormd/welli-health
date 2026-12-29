@@ -1,4 +1,4 @@
-/* Welli Health site script: phone menu, fade-in on scroll, coach partner links (?ref=), coach partner form (Kit). */
+/* Welli Health site script: phone menu, fade-in on scroll, coach partner links (?ref=), coach partner form. */
 (function () {
   /* Phone menu */
   var t = document.querySelector('.nav-toggle'), links = document.getElementById('nav-links');
@@ -73,7 +73,7 @@
     try { if (document.execCommand('copy')) ok(); } catch (e) {}
   }
 
-  /* Spam checks for the coach form. A flagged application skips Kit, and the database files it under blocked. */
+  /* Spam checks for the coach form. The database files a flagged application under blocked and sends no email. */
   var formsReadyAt = Date.now();
   function looksRandom(t) { t = String(t || '').trim(); return /^[A-Za-z]{12,}$/.test(t) && (t.match(/[a-z][A-Z]/g) || []).length >= 3; }
   function botCheck(f) {
@@ -84,7 +84,7 @@
     return random.length >= 2 ? 'random letters' : null;
   }
 
-  /* Coach partner application: posts to the Kit form in the action URL, with the new partner link. */
+  /* Coach partner application: saves to Supabase (insert only). The database has Paubox email the coach their link. */
   document.querySelectorAll('form.partner-form:not(.bw-form)').forEach(function (f) {
     if (f.hasAttribute('data-pending')) {
       f.addEventListener('submit', function (e) { e.preventDefault(); });
@@ -99,8 +99,6 @@
       var nameEl = f.querySelector('[name="fields[first_name]"]');
       var val = function (n) { var el = f.querySelector('[name="' + n + '"]'); return el ? el.value : ''; };
       var base = partnerCode(val('fields[instagram]'), val('fields[youtube]'), nameEl && nameEl.value), code = base, link = 'https://welli.health/?ref=' + code;
-      var hidden = f.querySelector('[name="fields[partner_link]"]');
-      if (!hidden) { hidden = document.createElement('input'); hidden.type = 'hidden'; hidden.name = 'fields[partner_link]'; f.appendChild(hidden); }
       var btn = f.querySelector('button[type=submit]'); if (btn) { btn.disabled = true; btn.textContent = 'Sending...'; }
       var done = function () {
         var box = document.createElement('div');
@@ -115,12 +113,11 @@
         copy.addEventListener('click', function () { copyText(link, input, copy); });
         f.parentNode.replaceChild(box, f);
       };
-      /* Also save the application in Supabase (insert only), the master coach list. Best effort. */
-      var sbUrl = f.getAttribute('data-sb'), sbKey = f.getAttribute('data-key');
+      var sbUrl = f.getAttribute('action'), sbKey = f.getAttribute('data-key'), err = f.querySelector('.pf-error');
+      err.hidden = true;
       var fv = function (n) { var el = f.querySelector('[name="' + n + '"]'); return el && el.value.trim() ? el.value.trim() : null; };
       /* If the handle is already taken (409), try handle-2, handle-3 and so on. */
       var saveSb = function (n) {
-        if (!sbUrl) return Promise.resolve();
         return fetch(sbUrl, {
           method: 'POST', headers: { 'apikey': sbKey, 'Content-Type': 'application/json', 'Prefer': 'return=minimal' },
           body: JSON.stringify({ full_name: fv('fields[first_name]'), email: fv('email_address'), phone: fv('fields[phone]'),
@@ -128,19 +125,17 @@
             partner_goals: fv('fields[partner_goals]'), partner_expectations: fv('fields[partner_expectations]'),
             instagram: fv('fields[instagram]'), youtube: fv('fields[youtube]'), partner_code: code, bot_check: flagged })
         }).then(function (r) {
-          if (r.status !== 409 || n >= 9) return;
+          if (r.ok) return;
+          if (r.status !== 409 || n >= 9) throw new Error('not saved');
           code = base + '-' + (n + 1); link = 'https://welli.health/?ref=' + code;
           return saveSb(n + 1);
-        }).catch(function () {});
+        });
       };
-      /* Kit goes second so it gets the final link. */
-      var toKit = function () {
-        if (flagged) return;
-        hidden.value = link;
-        var kitData = new FormData(f); kitData.delete('fax_line');
-        return fetch(f.action, { method: 'POST', body: kitData, mode: 'no-cors' }).catch(function () {});
-      };
-      saveSb(1).then(toKit).then(done, done);
+      saveSb(1).then(done, function () {
+        btn.disabled = false; btn.textContent = 'Apply to partner';
+        err.textContent = 'That did not go through. Please try again, or email medical@welli.health.';
+        err.hidden = false;
+      });
     });
   });
 
