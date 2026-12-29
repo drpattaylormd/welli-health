@@ -427,6 +427,7 @@ ${field("pf-expect", "What you need from us as a partner", '<textarea id="pf-exp
 ${field("pf-ig", "Instagram handle", '<input id="pf-ig" name="fields[instagram]" type="text" placeholder="@yourhandle" autocapitalize="off">')}
 ${field("pf-yt", "YouTube channel", '<input id="pf-yt" name="fields[youtube]" type="text" placeholder="Channel name or link" autocapitalize="off">')}
       <input type="hidden" name="fields[partner_link]" value="">
+      <div class="pf-extra" aria-hidden="true"><label for="pf-fax">Leave this box empty</label><input id="pf-fax" name="fax_line" type="text" tabindex="-1" autocomplete="off"></div>
       <p class="pf-fine">By applying, you agree that we may email you about the partner program. Coaches never diagnose, prescribe, or give medical advice.</p>
       ${pending ? '<p class="btn btn-sky btn-disabled pf-submit" aria-disabled="true">Applications open soon</p>' : '<button class="btn btn-sky pf-submit" type="submit">Apply to partner</button>'}
     </form>`;

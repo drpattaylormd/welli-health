@@ -65,6 +65,17 @@
     try { if (document.execCommand('copy')) ok(); } catch (e) {}
   }
 
+  /* Spam checks for the coach form. A flagged application skips Kit, and the database files it under blocked. */
+  var formsReadyAt = Date.now();
+  function looksRandom(t) { t = String(t || '').trim(); return /^[A-Za-z]{12,}$/.test(t) && (t.match(/[a-z][A-Z]/g) || []).length >= 3; }
+  function botCheck(f) {
+    var val = function (n) { var el = f.querySelector('[name="' + n + '"]'); return el ? el.value : ''; };
+    if (val('fax_line')) return 'trap field filled';
+    if (Date.now() - formsReadyAt < 5000) return 'sent too fast';
+    var random = ['fields[first_name]', 'fields[partner_goals]', 'fields[partner_expectations]'].filter(function (n) { return looksRandom(val(n)); });
+    return random.length >= 2 ? 'random letters' : null;
+  }
+
   /* Coach partner application: posts to the Kit form in the action URL, with the new partner link. */
   document.querySelectorAll('form.partner-form:not(.bw-form)').forEach(function (f) {
     if (f.hasAttribute('data-pending')) {
@@ -74,6 +85,7 @@
     f.addEventListener('submit', function (e) {
       e.preventDefault();
       if (!f.reportValidity()) return;
+      var flagged = botCheck(f);
       var nameEl = f.querySelector('[name="fields[first_name]"]');
       var code = partnerCode(nameEl && nameEl.value), link = 'https://welli.health/?ref=' + code;
       var hidden = f.querySelector('[name="fields[partner_link]"]');
@@ -101,9 +113,10 @@
         body: JSON.stringify({ full_name: fv('fields[first_name]'), email: fv('email_address'), phone: fv('fields[phone]'),
           business_name: fv('fields[business_name]'), client_count: fv('fields[client_count]'),
           partner_goals: fv('fields[partner_goals]'), partner_expectations: fv('fields[partner_expectations]'),
-          instagram: fv('fields[instagram]'), youtube: fv('fields[youtube]'), partner_code: code })
+          instagram: fv('fields[instagram]'), youtube: fv('fields[youtube]'), partner_code: code, bot_check: flagged })
       }).catch(function () {}) : Promise.resolve();
-      var toKit = fetch(f.action, { method: 'POST', body: new FormData(f), mode: 'no-cors' }).catch(function () {});
+      var kitData = new FormData(f); kitData.delete('fax_line');
+      var toKit = flagged ? Promise.resolve() : fetch(f.action, { method: 'POST', body: kitData, mode: 'no-cors' }).catch(function () {});
       Promise.all([saveSb, toKit]).then(done, done);
     });
   });

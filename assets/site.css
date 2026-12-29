@@ -518,3 +518,6 @@ main { padding-top: var(--head); }
   .bt-chev { display: block; flex: none; width: 10px; height: 10px; border-right: 2px solid var(--ink); border-bottom: 2px solid var(--ink); transform: rotate(45deg); margin: -4px 4px 0 2px; transition: transform .15s ease; }
   .bt-group[open] .bt-chev { transform: rotate(225deg); margin-top: 6px; }
 }
+
+/* Spam trap in the coach form: out of sight for people, still there for bots */
+.pf-extra { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }

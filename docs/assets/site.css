@@ -519,6 +519,9 @@ main { padding-top: var(--head); }
   .bt-group[open] .bt-chev { transform: rotate(225deg); margin-top: 6px; }
 }
 
+/* Spam trap in the coach form: out of sight for people, still there for bots */
+.pf-extra { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
 /* how it works (scripts/how.mjs) */
 .how { --how-card: #E4EBF8; --how-ink: #214574; --how-muted: #4A514A; }
 .how-head { display: grid; grid-template-columns: 1.2fr 1fr; gap: 32px; align-items: start; margin-bottom: 28px; }
