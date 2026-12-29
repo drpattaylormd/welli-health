@@ -24,10 +24,11 @@
   /* Coach partner links. A page opened with ?ref=<code> keeps the code for 90 days, and every
      "Book a consult" link (the booking URL is on <body data-consult>) gets ?metadata[ref]=<code>,
      which cal.com saves with the booking so it shows the coach. */
-  var REF_RE = /^[a-z0-9-]{3,60}$/, REF_KEY = 'welli_ref', REF_DAYS = 90;
+  var REF_RE = /^[a-z0-9._-]{1,60}$/, REF_KEY = 'welli_ref', REF_DAYS = 90;
   function currentRef() {
     var q = null;
     try { q = new URLSearchParams(location.search).get('ref'); } catch (e) {}
+    q = q && q.trim().replace(/^@/, '').toLowerCase();
     if (q && REF_RE.test(q)) {
       try { localStorage.setItem(REF_KEY, JSON.stringify({ code: q, expires: Date.now() + REF_DAYS * 864e5 })); } catch (e) {}
       return q;
@@ -48,16 +49,23 @@
     });
   }
 
-  /* Partner link for a new coach: name as letters, digits and hyphens, plus a 4-character random suffix. */
-  function partnerCode(name) {
-    var base = String(name || '').toLowerCase();
-    if (base.normalize) base = base.normalize('NFKD').replace(/[\u0300-\u036f]/g, '');
-    base = base.replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 50).replace(/-+$/, '') || 'coach';
-    var chars = 'abcdefghjkmnpqrstuvwxyz23456789', out = '', r = new Uint32Array(4);
-    if (window.crypto && crypto.getRandomValues) crypto.getRandomValues(r); else for (var j = 0; j < 4; j++) r[j] = Math.floor(Math.random() * 1e9);
-    for (var i = 0; i < 4; i++) out += chars[r[i] % chars.length];
-    return base + '-' + out;
+  /* Partner link for a new coach: their Instagram handle, or YouTube if they have no Instagram, or their name if neither.
+     Handles keep dots and underscores. Accepts "@handle", "handle" or a profile link. */
+  function slug(t) {
+    t = String(t || '').toLowerCase();
+    if (t.normalize) t = t.normalize('NFKD').replace(/[\u0300-\u036f]/g, '');
+    return t.replace(/[^a-z0-9._]+/g, '-').replace(/^[-.]+|[-.]+$/g, '').slice(0, 50).replace(/[-.]+$/, '');
   }
+  function socialHandle(t) {
+    t = String(t || '').trim();
+    if (/^@?(none|no|nope|n\/?a|null|not applicable|don'?t have one|-+|\.+)[.!]?$/i.test(t)) return '';
+    var url = t.match(/(?:instagram\.com|youtube\.com)\/(?:(?:c|user)\/)?@?([^\/?#\s]+)/i);
+    if (url) return /^(channel|watch|playlist|shorts|p|reel|reels|stories|explore)$/i.test(url[1]) ? '' : slug(url[1]);
+    if (/^https?:|^www\.|youtu\.be\//i.test(t)) return '';
+    var at = t.match(/(?:^|\s)@([a-z0-9._-]+)/i);
+    return slug(at ? at[1] : t);
+  }
+  function partnerCode(ig, yt, name) { return socialHandle(ig) || socialHandle(yt) || slug(name) || 'coach'; }
   function copyText(text, input, btn) {
     var ok = function () { btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = 'Copy'; }, 2000); };
     if (navigator.clipboard && window.isSecureContext) { navigator.clipboard.writeText(text).then(ok, function () { input.select(); }); return; }
@@ -89,10 +97,10 @@
       if (!f.reportValidity()) return;
       var flagged = botCheck(f);
       var nameEl = f.querySelector('[name="fields[first_name]"]');
-      var code = partnerCode(nameEl && nameEl.value), link = 'https://welli.health/?ref=' + code;
+      var val = function (n) { var el = f.querySelector('[name="' + n + '"]'); return el ? el.value : ''; };
+      var base = partnerCode(val('fields[instagram]'), val('fields[youtube]'), nameEl && nameEl.value), code = base, link = 'https://welli.health/?ref=' + code;
       var hidden = f.querySelector('[name="fields[partner_link]"]');
       if (!hidden) { hidden = document.createElement('input'); hidden.type = 'hidden'; hidden.name = 'fields[partner_link]'; f.appendChild(hidden); }
-      hidden.value = link;
       var btn = f.querySelector('button[type=submit]'); if (btn) { btn.disabled = true; btn.textContent = 'Sending...'; }
       var done = function () {
         var box = document.createElement('div');
@@ -110,16 +118,29 @@
       /* Also save the application in Supabase (insert only), the master coach list. Best effort. */
       var sbUrl = f.getAttribute('data-sb'), sbKey = f.getAttribute('data-key');
       var fv = function (n) { var el = f.querySelector('[name="' + n + '"]'); return el && el.value.trim() ? el.value.trim() : null; };
-      var saveSb = sbUrl ? fetch(sbUrl, {
-        method: 'POST', headers: { 'apikey': sbKey, 'Content-Type': 'application/json', 'Prefer': 'return=minimal' },
-        body: JSON.stringify({ full_name: fv('fields[first_name]'), email: fv('email_address'), phone: fv('fields[phone]'),
-          business_name: fv('fields[business_name]'), client_count: fv('fields[client_count]'),
-          partner_goals: fv('fields[partner_goals]'), partner_expectations: fv('fields[partner_expectations]'),
-          instagram: fv('fields[instagram]'), youtube: fv('fields[youtube]'), partner_code: code, bot_check: flagged })
-      }).catch(function () {}) : Promise.resolve();
-      var kitData = new FormData(f); kitData.delete('fax_line');
-      var toKit = flagged ? Promise.resolve() : fetch(f.action, { method: 'POST', body: kitData, mode: 'no-cors' }).catch(function () {});
-      Promise.all([saveSb, toKit]).then(done, done);
+      /* If the handle is already taken (409), try handle-2, handle-3 and so on. */
+      var saveSb = function (n) {
+        if (!sbUrl) return Promise.resolve();
+        return fetch(sbUrl, {
+          method: 'POST', headers: { 'apikey': sbKey, 'Content-Type': 'application/json', 'Prefer': 'return=minimal' },
+          body: JSON.stringify({ full_name: fv('fields[first_name]'), email: fv('email_address'), phone: fv('fields[phone]'),
+            business_name: fv('fields[business_name]'), client_count: fv('fields[client_count]'),
+            partner_goals: fv('fields[partner_goals]'), partner_expectations: fv('fields[partner_expectations]'),
+            instagram: fv('fields[instagram]'), youtube: fv('fields[youtube]'), partner_code: code, bot_check: flagged })
+        }).then(function (r) {
+          if (r.status !== 409 || n >= 9) return;
+          code = base + '-' + (n + 1); link = 'https://welli.health/?ref=' + code;
+          return saveSb(n + 1);
+        }).catch(function () {});
+      };
+      /* Kit goes second so it gets the final link. */
+      var toKit = function () {
+        if (flagged) return;
+        hidden.value = link;
+        var kitData = new FormData(f); kitData.delete('fax_line');
+        return fetch(f.action, { method: 'POST', body: kitData, mode: 'no-cors' }).catch(function () {});
+      };
+      saveSb(1).then(toKit).then(done, done);
     });
   });
 
